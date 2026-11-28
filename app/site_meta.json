@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-11-27T17:00:14+09:00",
+  "generatedAt": "2026-11-29T02:08:18+09:00",
   "source": "master-db",
   "ccData": {
     "seasonStart": 2616,
-    "seasonEnd": 2652,
-    "games": 48951
+    "seasonEnd": 2653,
+    "games": 50274
   }
 }
