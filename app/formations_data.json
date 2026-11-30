@@ -23,16 +23,16 @@
       "guardEvidence": {
         "artifactsDir": "/Users/gigagigo/Codex/websoccer/websoccer-player-search/local/team_agent_analysis/team_agent_match_guard",
         "available": true,
-        "filesRead": 2073,
-        "evidenceRows": 294,
-        "uniqueMatches": 293,
+        "filesRead": 2093,
+        "evidenceRows": 297,
+        "uniqueMatches": 296,
         "reasons": {
           "cc_group_rank_priorities": 13,
           "manual_one_time_override": 10,
-          "same_agent_cc_group_top2_expectation": 63,
+          "same_agent_cc_group_top2_expectation": 65,
           "same_agent_cc_matchday3_clinched_team_hides": 3,
           "same_agent_cc_preliminary_lower_rank_hides": 67,
-          "special_opponent": 138
+          "special_opponent": 139
         }
       },
       "guardExcludedMatches": 293,
@@ -774826,16 +774826,16 @@
       "guardEvidence": {
         "artifactsDir": "/Users/gigagigo/Codex/websoccer/websoccer-player-search/local/team_agent_analysis/team_agent_match_guard",
         "available": true,
-        "filesRead": 2073,
-        "evidenceRows": 294,
-        "uniqueMatches": 293,
+        "filesRead": 2093,
+        "evidenceRows": 297,
+        "uniqueMatches": 296,
         "reasons": {
           "cc_group_rank_priorities": 13,
           "manual_one_time_override": 10,
-          "same_agent_cc_group_top2_expectation": 63,
+          "same_agent_cc_group_top2_expectation": 65,
           "same_agent_cc_matchday3_clinched_team_hides": 3,
           "same_agent_cc_preliminary_lower_rank_hides": 67,
-          "special_opponent": 138
+          "special_opponent": 139
         }
       },
       "guardExcludedMatches": 222,
