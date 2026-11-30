@@ -1,12 +1,12 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-11-30T01:31:01+09:00",
-  "publishedAt": "2026-11-30T01:31:02+09:00",
+  "generatedAt": "2026-12-01T01:30:56+09:00",
+  "publishedAt": "2026-12-01T01:30:57+09:00",
   "latestSeason": 2654,
   "seasonCount": 20,
   "seasons": [
     {
-      "generatedAt": "2026-11-30T01:31:01+09:00",
+      "generatedAt": "2026-12-01T01:30:56+09:00",
       "source": {
         "worldId": 20,
         "worldName": "ホーク",
@@ -24,8 +24,8 @@
         "tournamentRoundCount": 0,
         "tournamentMatchCount": 0,
         "allMatchCount": 48,
-        "completedMatchCount": 16,
-        "scheduledMatchCount": 32,
+        "completedMatchCount": 32,
+        "scheduledMatchCount": 16,
         "managedTeamCount": 24
       },
       "groups": [
@@ -35,6 +35,23 @@
             {
               "rank": 1,
               "team": {
+                "name": "口臭のマツオカ",
+                "leagueName": "ヘレニウム",
+                "leagueClass": "A",
+                "managedKey": "Q",
+                "isOwnTeam": false
+              },
+              "wins": 1,
+              "draws": 1,
+              "losses": 0,
+              "goalsFor": 6,
+              "goalsAgainst": 3,
+              "goalDifference": 3,
+              "points": 4
+            },
+            {
+              "rank": 2,
+              "team": {
                 "name": "ピッ！トゥトゥトゥ栄",
                 "leagueName": "シラー",
                 "leagueClass": "A",
@@ -43,14 +60,31 @@
               },
               "wins": 1,
               "draws": 0,
-              "losses": 0,
-              "goalsFor": 4,
-              "goalsAgainst": 0,
-              "goalDifference": 4,
+              "losses": 1,
+              "goalsFor": 6,
+              "goalsAgainst": 5,
+              "goalDifference": 1,
               "points": 3
             },
             {
-              "rank": 2,
+              "rank": 3,
+              "team": {
+                "name": "RCblueイーグル",
+                "leagueName": "フレッティー",
+                "leagueClass": "A",
+                "managedKey": "R",
+                "isOwnTeam": false
+              },
+              "wins": 1,
+              "draws": 0,
+              "losses": 1,
+              "goalsFor": 4,
+              "goalsAgainst": 6,
+              "goalDifference": -2,
+              "points": 3
+            },
+            {
+              "rank": 4,
               "team": {
                 "name": "にうにうFC",
                 "leagueName": "ポリアンサ",
@@ -60,45 +94,11 @@
               },
               "wins": 0,
               "draws": 1,
-              "losses": 0,
-              "goalsFor": 1,
-              "goalsAgainst": 1,
-              "goalDifference": 0,
-              "points": 1
-            },
-            {
-              "rank": 3,
-              "team": {
-                "name": "口臭のマツオカ",
-                "leagueName": "ヘレニウム",
-                "leagueClass": "A",
-                "managedKey": "Q",
-                "isOwnTeam": false
-              },
-              "wins": 0,
-              "draws": 1,
-              "losses": 0,
-              "goalsFor": 1,
-              "goalsAgainst": 1,
-              "goalDifference": 0,
-              "points": 1
-            },
-            {
-              "rank": 4,
-              "team": {
-                "name": "RCblueイーグル",
-                "leagueName": "フレッティー",
-                "leagueClass": "A",
-                "managedKey": "R",
-                "isOwnTeam": false
-              },
-              "wins": 0,
-              "draws": 0,
               "losses": 1,
-              "goalsFor": 0,
-              "goalsAgainst": 4,
-              "goalDifference": -4,
-              "points": 0
+              "goalsFor": 3,
+              "goalsAgainst": 5,
+              "goalDifference": -2,
+              "points": 1
             }
           ],
           "matches": [
@@ -169,8 +169,11 @@
               "matchday": 2,
               "matchNumber": 0,
               "kickoff": "2026-12-01 01:00:00",
-              "completed": false,
-              "score": null,
+              "completed": true,
+              "score": [
+                4,
+                2
+              ],
               "home": {
                 "name": "RCblueイーグル",
                 "leagueName": "フレッティー",
@@ -195,8 +198,11 @@
               "matchday": 2,
               "matchNumber": 0,
               "kickoff": "2026-12-01 01:00:00",
-              "completed": false,
-              "score": null,
+              "completed": true,
+              "score": [
+                2,
+                5
+              ],
               "home": {
                 "name": "ピッ！トゥトゥトゥ栄",
                 "leagueName": "シラー",
@@ -278,13 +284,13 @@
                 "managedKey": "",
                 "isOwnTeam": false
               },
-              "wins": 1,
+              "wins": 2,
               "draws": 0,
               "losses": 0,
-              "goalsFor": 4,
-              "goalsAgainst": 0,
-              "goalDifference": 4,
-              "points": 3
+              "goalsFor": 7,
+              "goalsAgainst": 2,
+              "goalDifference": 5,
+              "points": 6
             },
             {
               "rank": 2,
@@ -297,10 +303,10 @@
               },
               "wins": 1,
               "draws": 0,
-              "losses": 0,
-              "goalsFor": 4,
-              "goalsAgainst": 2,
-              "goalDifference": 2,
+              "losses": 1,
+              "goalsFor": 6,
+              "goalsAgainst": 5,
+              "goalDifference": 1,
               "points": 3
             },
             {
@@ -313,12 +319,12 @@
                 "isOwnTeam": false
               },
               "wins": 0,
-              "draws": 0,
+              "draws": 1,
               "losses": 1,
-              "goalsFor": 2,
-              "goalsAgainst": 4,
+              "goalsFor": 4,
+              "goalsAgainst": 6,
               "goalDifference": -2,
-              "points": 0
+              "points": 1
             },
             {
               "rank": 4,
@@ -330,12 +336,12 @@
                 "isOwnTeam": false
               },
               "wins": 0,
-              "draws": 0,
+              "draws": 1,
               "losses": 1,
-              "goalsFor": 0,
-              "goalsAgainst": 4,
+              "goalsFor": 2,
+              "goalsAgainst": 6,
               "goalDifference": -4,
-              "points": 0
+              "points": 1
             }
           ],
           "matches": [
@@ -406,8 +412,11 @@
               "matchday": 2,
               "matchNumber": 0,
               "kickoff": "2026-12-01 01:00:00",
-              "completed": false,
-              "score": null,
+              "completed": true,
+              "score": [
+                2,
+                2
+              ],
               "home": {
                 "name": "ー本糞SP",
                 "leagueName": "デュランタ",
@@ -432,8 +441,11 @@
               "matchday": 2,
               "matchNumber": 0,
               "kickoff": "2026-12-01 01:00:00",
-              "completed": false,
-              "score": null,
+              "completed": true,
+              "score": [
+                2,
+                3
+              ],
               "home": {
                 "name": "FCコウシダ",
                 "leagueName": "ランベル",
@@ -509,6 +521,23 @@
             {
               "rank": 1,
               "team": {
+                "name": "金田一んげ剛毛くん",
+                "leagueName": "ランベル",
+                "leagueClass": "A",
+                "managedKey": "K",
+                "isOwnTeam": false
+              },
+              "wins": 2,
+              "draws": 0,
+              "losses": 0,
+              "goalsFor": 4,
+              "goalsAgainst": 0,
+              "goalDifference": 4,
+              "points": 6
+            },
+            {
+              "rank": 2,
+              "team": {
                 "name": "バナナでバナナです",
                 "leagueName": "シネラリア",
                 "leagueClass": "A",
@@ -517,27 +546,10 @@
               },
               "wins": 1,
               "draws": 0,
-              "losses": 0,
-              "goalsFor": 5,
-              "goalsAgainst": 0,
-              "goalDifference": 5,
-              "points": 3
-            },
-            {
-              "rank": 2,
-              "team": {
-                "name": "金田一んげ剛毛くん",
-                "leagueName": "ランベル",
-                "leagueClass": "A",
-                "managedKey": "K",
-                "isOwnTeam": false
-              },
-              "wins": 1,
-              "draws": 0,
-              "losses": 0,
-              "goalsFor": 1,
-              "goalsAgainst": 0,
-              "goalDifference": 1,
+              "losses": 1,
+              "goalsFor": 6,
+              "goalsAgainst": 2,
+              "goalDifference": 4,
               "points": 3
             },
             {
@@ -549,13 +561,13 @@
                 "managedKey": "",
                 "isOwnTeam": false
               },
-              "wins": 0,
+              "wins": 1,
               "draws": 0,
               "losses": 1,
-              "goalsFor": 0,
-              "goalsAgainst": 1,
-              "goalDifference": -1,
-              "points": 0
+              "goalsFor": 2,
+              "goalsAgainst": 2,
+              "goalDifference": 0,
+              "points": 3
             },
             {
               "rank": 4,
@@ -568,10 +580,10 @@
               },
               "wins": 0,
               "draws": 0,
-              "losses": 1,
+              "losses": 2,
               "goalsFor": 0,
-              "goalsAgainst": 5,
-              "goalDifference": -5,
+              "goalsAgainst": 8,
+              "goalDifference": -8,
               "points": 0
             }
           ],
@@ -643,8 +655,11 @@
               "matchday": 2,
               "matchNumber": 0,
               "kickoff": "2026-12-01 01:00:00",
-              "completed": false,
-              "score": null,
+              "completed": true,
+              "score": [
+                0,
+                3
+              ],
               "home": {
                 "name": "李忠成",
                 "leagueName": "カランコエ",
@@ -669,8 +684,11 @@
               "matchday": 2,
               "matchNumber": 0,
               "kickoff": "2026-12-01 01:00:00",
-              "completed": false,
-              "score": null,
+              "completed": true,
+              "score": [
+                1,
+                2
+              ],
               "home": {
                 "name": "バナナでバナナです",
                 "leagueName": "シネラリア",
@@ -753,12 +771,12 @@
                 "isOwnTeam": false
               },
               "wins": 1,
-              "draws": 0,
+              "draws": 1,
               "losses": 0,
-              "goalsFor": 3,
-              "goalsAgainst": 0,
+              "goalsFor": 4,
+              "goalsAgainst": 1,
               "goalDifference": 3,
-              "points": 3
+              "points": 4
             },
             {
               "rank": 2,
@@ -771,14 +789,31 @@
               },
               "wins": 1,
               "draws": 0,
-              "losses": 0,
-              "goalsFor": 3,
-              "goalsAgainst": 2,
-              "goalDifference": 1,
+              "losses": 1,
+              "goalsFor": 4,
+              "goalsAgainst": 4,
+              "goalDifference": 0,
               "points": 3
             },
             {
               "rank": 3,
+              "team": {
+                "name": "イオFC",
+                "leagueName": "スカビオサ",
+                "leagueClass": "A",
+                "managedKey": "I",
+                "isOwnTeam": false
+              },
+              "wins": 1,
+              "draws": 0,
+              "losses": 1,
+              "goalsFor": 2,
+              "goalsAgainst": 4,
+              "goalDifference": -2,
+              "points": 3
+            },
+            {
+              "rank": 4,
               "team": {
                 "name": "ジェフフ",
                 "leagueName": "シネラリア",
@@ -787,29 +822,12 @@
                 "isOwnTeam": false
               },
               "wins": 0,
-              "draws": 0,
+              "draws": 1,
               "losses": 1,
-              "goalsFor": 2,
-              "goalsAgainst": 3,
+              "goalsFor": 3,
+              "goalsAgainst": 4,
               "goalDifference": -1,
-              "points": 0
-            },
-            {
-              "rank": 4,
-              "team": {
-                "name": "イオFC",
-                "leagueName": "スカビオサ",
-                "leagueClass": "A",
-                "managedKey": "I",
-                "isOwnTeam": false
-              },
-              "wins": 0,
-              "draws": 0,
-              "losses": 1,
-              "goalsFor": 0,
-              "goalsAgainst": 3,
-              "goalDifference": -3,
-              "points": 0
+              "points": 1
             }
           ],
           "matches": [
@@ -880,8 +898,11 @@
               "matchday": 2,
               "matchNumber": 0,
               "kickoff": "2026-12-01 01:00:00",
-              "completed": false,
-              "score": null,
+              "completed": true,
+              "score": [
+                1,
+                1
+              ],
               "home": {
                 "name": "ふくひで手掴みFC",
                 "leagueName": "ダスティーミラー",
@@ -906,8 +927,11 @@
               "matchday": 2,
               "matchNumber": 0,
               "kickoff": "2026-12-01 01:00:00",
-              "completed": false,
-              "score": null,
+              "completed": true,
+              "score": [
+                2,
+                1
+              ],
               "home": {
                 "name": "イオFC",
                 "leagueName": "スカビオサ",
@@ -990,12 +1014,12 @@
                 "isOwnTeam": false
               },
               "wins": 1,
-              "draws": 0,
+              "draws": 1,
               "losses": 0,
-              "goalsFor": 2,
-              "goalsAgainst": 0,
+              "goalsFor": 4,
+              "goalsAgainst": 2,
               "goalDifference": 2,
-              "points": 3
+              "points": 4
             },
             {
               "rank": 2,
@@ -1007,12 +1031,12 @@
                 "isOwnTeam": false
               },
               "wins": 0,
-              "draws": 1,
+              "draws": 2,
               "losses": 0,
-              "goalsFor": 2,
-              "goalsAgainst": 2,
+              "goalsFor": 4,
+              "goalsAgainst": 4,
               "goalDifference": 0,
-              "points": 1
+              "points": 2
             },
             {
               "rank": 3,
@@ -1024,12 +1048,12 @@
                 "isOwnTeam": true
               },
               "wins": 0,
-              "draws": 1,
+              "draws": 2,
               "losses": 0,
-              "goalsFor": 2,
-              "goalsAgainst": 2,
+              "goalsFor": 3,
+              "goalsAgainst": 3,
               "goalDifference": 0,
-              "points": 1
+              "points": 2
             },
             {
               "rank": 4,
@@ -1041,12 +1065,12 @@
                 "isOwnTeam": false
               },
               "wins": 0,
-              "draws": 0,
+              "draws": 1,
               "losses": 1,
-              "goalsFor": 0,
-              "goalsAgainst": 2,
+              "goalsFor": 1,
+              "goalsAgainst": 3,
               "goalDifference": -2,
-              "points": 0
+              "points": 1
             }
           ],
           "matches": [
@@ -1117,8 +1141,11 @@
               "matchday": 2,
               "matchNumber": 0,
               "kickoff": "2026-12-01 01:00:00",
-              "completed": false,
-              "score": null,
+              "completed": true,
+              "score": [
+                2,
+                2
+              ],
               "home": {
                 "name": "TOYOTA",
                 "leagueName": "ポインセチア",
@@ -1143,8 +1170,11 @@
               "matchday": 2,
               "matchNumber": 0,
               "kickoff": "2026-12-01 01:00:00",
-              "completed": false,
-              "score": null,
+              "completed": true,
+              "score": [
+                1,
+                1
+              ],
               "home": {
                 "name": "はしばっちUTD",
                 "leagueName": "マレイン",
@@ -1227,12 +1257,12 @@
                 "isOwnTeam": false
               },
               "wins": 1,
-              "draws": 0,
+              "draws": 1,
               "losses": 0,
-              "goalsFor": 4,
-              "goalsAgainst": 2,
+              "goalsFor": 6,
+              "goalsAgainst": 4,
               "goalDifference": 2,
-              "points": 3
+              "points": 4
             },
             {
               "rank": 2,
@@ -1244,12 +1274,12 @@
                 "isOwnTeam": false
               },
               "wins": 1,
-              "draws": 0,
+              "draws": 1,
               "losses": 0,
-              "goalsFor": 2,
-              "goalsAgainst": 0,
+              "goalsFor": 4,
+              "goalsAgainst": 2,
               "goalDifference": 2,
-              "points": 3
+              "points": 4
             },
             {
               "rank": 3,
@@ -1260,13 +1290,13 @@
                 "managedKey": "T",
                 "isOwnTeam": false
               },
-              "wins": 0,
+              "wins": 1,
               "draws": 0,
               "losses": 1,
-              "goalsFor": 2,
+              "goalsFor": 3,
               "goalsAgainst": 4,
-              "goalDifference": -2,
-              "points": 0
+              "goalDifference": -1,
+              "points": 3
             },
             {
               "rank": 4,
@@ -1279,10 +1309,10 @@
               },
               "wins": 0,
               "draws": 0,
-              "losses": 1,
+              "losses": 2,
               "goalsFor": 0,
-              "goalsAgainst": 2,
-              "goalDifference": -2,
+              "goalsAgainst": 3,
+              "goalDifference": -3,
               "points": 0
             }
           ],
@@ -1354,8 +1384,11 @@
               "matchday": 2,
               "matchNumber": 0,
               "kickoff": "2026-12-01 01:00:00",
-              "completed": false,
-              "score": null,
+              "completed": true,
+              "score": [
+                2,
+                2
+              ],
               "home": {
                 "name": "MSHY",
                 "leagueName": "ヘレニウム",
@@ -1380,8 +1413,11 @@
               "matchday": 2,
               "matchNumber": 0,
               "kickoff": "2026-12-01 01:00:00",
-              "completed": false,
-              "score": null,
+              "completed": true,
+              "score": [
+                0,
+                1
+              ],
               "home": {
                 "name": "鬼嫁の祟り棒読糞坊主",
                 "leagueName": "ブーゲンビリア",
@@ -1463,16 +1499,33 @@
                 "managedKey": "",
                 "isOwnTeam": true
               },
-              "wins": 1,
+              "wins": 2,
               "draws": 0,
               "losses": 0,
-              "goalsFor": 5,
+              "goalsFor": 8,
               "goalsAgainst": 0,
-              "goalDifference": 5,
-              "points": 3
+              "goalDifference": 8,
+              "points": 6
             },
             {
               "rank": 2,
+              "team": {
+                "name": "屁こいでけんのり",
+                "leagueName": "マレイン",
+                "leagueClass": "A",
+                "managedKey": "H",
+                "isOwnTeam": false
+              },
+              "wins": 1,
+              "draws": 0,
+              "losses": 1,
+              "goalsFor": 3,
+              "goalsAgainst": 6,
+              "goalDifference": -3,
+              "points": 3
+            },
+            {
+              "rank": 3,
               "team": {
                 "name": "栄町FC",
                 "leagueName": "クルクマ",
@@ -1482,14 +1535,14 @@
               },
               "wins": 0,
               "draws": 1,
-              "losses": 0,
-              "goalsFor": 3,
-              "goalsAgainst": 3,
-              "goalDifference": 0,
+              "losses": 1,
+              "goalsFor": 4,
+              "goalsAgainst": 6,
+              "goalDifference": -2,
               "points": 1
             },
             {
-              "rank": 3,
+              "rank": 4,
               "team": {
                 "name": "Chaud代表角田悠",
                 "leagueName": "ガザニア",
@@ -1499,28 +1552,11 @@
               },
               "wins": 0,
               "draws": 1,
-              "losses": 0,
-              "goalsFor": 3,
-              "goalsAgainst": 3,
-              "goalDifference": 0,
-              "points": 1
-            },
-            {
-              "rank": 4,
-              "team": {
-                "name": "屁こいでけんのり",
-                "leagueName": "マレイン",
-                "leagueClass": "A",
-                "managedKey": "H",
-                "isOwnTeam": false
-              },
-              "wins": 0,
-              "draws": 0,
               "losses": 1,
-              "goalsFor": 0,
-              "goalsAgainst": 5,
-              "goalDifference": -5,
-              "points": 0
+              "goalsFor": 3,
+              "goalsAgainst": 6,
+              "goalDifference": -3,
+              "points": 1
             }
           ],
           "matches": [
@@ -1591,8 +1627,11 @@
               "matchday": 2,
               "matchNumber": 0,
               "kickoff": "2026-12-01 01:00:00",
-              "completed": false,
-              "score": null,
+              "completed": true,
+              "score": [
+                3,
+                1
+              ],
               "home": {
                 "name": "屁こいでけんのり",
                 "leagueName": "マレイン",
@@ -1617,8 +1656,11 @@
               "matchday": 2,
               "matchNumber": 0,
               "kickoff": "2026-12-01 01:00:00",
-              "completed": false,
-              "score": null,
+              "completed": true,
+              "score": [
+                3,
+                0
+              ],
               "home": {
                 "name": "イタリアンサンドF",
                 "leagueName": "フレッティー",
@@ -1694,6 +1736,23 @@
             {
               "rank": 1,
               "team": {
+                "name": "あつひろまじサンキュ",
+                "leagueName": "ヘンルーダ",
+                "leagueClass": "A",
+                "managedKey": "A",
+                "isOwnTeam": false
+              },
+              "wins": 1,
+              "draws": 1,
+              "losses": 0,
+              "goalsFor": 6,
+              "goalsAgainst": 3,
+              "goalDifference": 3,
+              "points": 4
+            },
+            {
+              "rank": 2,
+              "team": {
                 "name": "ジャイアンズ監督",
                 "leagueName": "カランコエ",
                 "leagueClass": "A",
@@ -1701,15 +1760,15 @@
                 "isOwnTeam": false
               },
               "wins": 1,
-              "draws": 0,
+              "draws": 1,
               "losses": 0,
-              "goalsFor": 3,
-              "goalsAgainst": 0,
+              "goalsFor": 4,
+              "goalsAgainst": 1,
               "goalDifference": 3,
-              "points": 3
+              "points": 4
             },
             {
-              "rank": 2,
+              "rank": 3,
               "team": {
                 "name": "ガメッツ",
                 "leagueName": "ダスティーミラー",
@@ -1718,29 +1777,12 @@
                 "isOwnTeam": false
               },
               "wins": 0,
-              "draws": 1,
+              "draws": 2,
               "losses": 0,
-              "goalsFor": 2,
-              "goalsAgainst": 2,
+              "goalsFor": 3,
+              "goalsAgainst": 3,
               "goalDifference": 0,
-              "points": 1
-            },
-            {
-              "rank": 3,
-              "team": {
-                "name": "あつひろまじサンキュ",
-                "leagueName": "ヘンルーダ",
-                "leagueClass": "A",
-                "managedKey": "A",
-                "isOwnTeam": false
-              },
-              "wins": 0,
-              "draws": 1,
-              "losses": 0,
-              "goalsFor": 2,
-              "goalsAgainst": 2,
-              "goalDifference": 0,
-              "points": 1
+              "points": 2
             },
             {
               "rank": 4,
@@ -1753,10 +1795,10 @@
               },
               "wins": 0,
               "draws": 0,
-              "losses": 1,
-              "goalsFor": 0,
-              "goalsAgainst": 3,
-              "goalDifference": -3,
+              "losses": 2,
+              "goalsFor": 1,
+              "goalsAgainst": 7,
+              "goalDifference": -6,
               "points": 0
             }
           ],
@@ -1828,8 +1870,11 @@
               "matchday": 2,
               "matchNumber": 0,
               "kickoff": "2026-12-01 01:00:00",
-              "completed": false,
-              "score": null,
+              "completed": true,
+              "score": [
+                4,
+                1
+              ],
               "home": {
                 "name": "あつひろまじサンキュ",
                 "leagueName": "ヘンルーダ",
@@ -1854,8 +1899,11 @@
               "matchday": 2,
               "matchNumber": 0,
               "kickoff": "2026-12-01 01:00:00",
-              "completed": false,
-              "score": null,
+              "completed": true,
+              "score": [
+                1,
+                1
+              ],
               "home": {
                 "name": "ガメッツ",
                 "leagueName": "ダスティーミラー",
@@ -1935,10 +1983,10 @@
             "group": "A",
             "rank": 1,
             "team": {
-              "name": "ピッ！トゥトゥトゥ栄",
-              "leagueName": "シラー",
+              "name": "口臭のマツオカ",
+              "leagueName": "ヘレニウム",
               "leagueClass": "A",
-              "managedKey": "P",
+              "managedKey": "Q",
               "isOwnTeam": false
             },
             "provisional": true,
@@ -1983,10 +2031,10 @@
             "group": "C",
             "rank": 2,
             "team": {
-              "name": "金田一んげ剛毛くん",
-              "leagueName": "ランベル",
+              "name": "バナナでバナナです",
+              "leagueName": "シネラリア",
               "leagueClass": "A",
-              "managedKey": "K",
+              "managedKey": "V",
               "isOwnTeam": false
             },
             "provisional": true,
@@ -2034,10 +2082,10 @@
             "group": "H",
             "rank": 1,
             "team": {
-              "name": "ジャイアンズ監督",
-              "leagueName": "カランコエ",
+              "name": "あつひろまじサンキュ",
+              "leagueName": "ヘンルーダ",
               "leagueClass": "A",
-              "managedKey": "G",
+              "managedKey": "A",
               "isOwnTeam": false
             },
             "provisional": true,
@@ -2049,14 +2097,14 @@
             "group": "G",
             "rank": 2,
             "team": {
-              "name": "栄町FC",
-              "leagueName": "クルクマ",
+              "name": "屁こいでけんのり",
+              "leagueName": "マレイン",
               "leagueClass": "A",
-              "managedKey": "",
+              "managedKey": "H",
               "isOwnTeam": false
             },
             "provisional": true,
-            "tied": true,
+            "tied": false,
             "beforeKickoff": false
           }
         },
@@ -2082,14 +2130,14 @@
             "group": "A",
             "rank": 2,
             "team": {
-              "name": "にうにうFC",
-              "leagueName": "ポリアンサ",
+              "name": "ピッ！トゥトゥトゥ栄",
+              "leagueName": "シラー",
               "leagueClass": "A",
-              "managedKey": "",
+              "managedKey": "P",
               "isOwnTeam": false
             },
             "provisional": true,
-            "tied": true,
+            "tied": false,
             "beforeKickoff": false
           }
         },
@@ -2100,10 +2148,10 @@
             "group": "C",
             "rank": 1,
             "team": {
-              "name": "バナナでバナナです",
-              "leagueName": "シネラリア",
+              "name": "金田一んげ剛毛くん",
+              "leagueName": "ランベル",
               "leagueClass": "A",
-              "managedKey": "V",
+              "managedKey": "K",
               "isOwnTeam": false
             },
             "provisional": true,
@@ -2155,7 +2203,7 @@
               "isOwnTeam": false
             },
             "provisional": true,
-            "tied": true,
+            "tied": false,
             "beforeKickoff": false
           }
         },
@@ -2181,14 +2229,14 @@
             "group": "H",
             "rank": 2,
             "team": {
-              "name": "ガメッツ",
-              "leagueName": "ダスティーミラー",
+              "name": "ジャイアンズ監督",
+              "leagueName": "カランコエ",
               "leagueClass": "A",
-              "managedKey": "",
+              "managedKey": "G",
               "isOwnTeam": false
             },
             "provisional": true,
-            "tied": true,
+            "tied": false,
             "beforeKickoff": false
           }
         }
