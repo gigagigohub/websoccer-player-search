@@ -89,13 +89,25 @@ function closeMenuPanel() {
   if (els.menuPanel) els.menuPanel.classList.remove("is-open");
 }
 
+function stockBusinessDate(date) {
+  // JST business date rolls at 07:00, when Sunday maintenance ends.
+  return new Date(date.getTime() + 2 * 60 * 60 * 1000).toISOString().slice(0, 10);
+}
+
 function renderMeta() {
   if (!payload || !els.metaText) return;
   const source = payload.source || {};
-  els.metaText.innerHTML = [
-    `<span class="meta-line">Inventory: ${escapeHtml(formatJst(source.syncedAt || payload.generatedAt))}</span>`,
+  const lines = [
+    `<span class="meta-line">在庫基準 ${escapeHtml(formatJst(source.syncedAt || payload.generatedAt))}</span>`,
     `<span class="meta-line">Game S${escapeHtml(source.gameSeason)}</span>`,
-  ].join("");
+  ];
+  const basis = new Date(source.syncedAt || payload.generatedAt);
+  if (!Number.isFinite(basis.getTime()) || stockBusinessDate(basis) !== stockBusinessDate(new Date())) {
+    lines.unshift('<span class="meta-line">当日分 未更新</span>');
+  } else if (source.protection === 'before_ax') {
+    lines.unshift('<span class="meta-line">A–X前の在庫</span>');
+  }
+  els.metaText.innerHTML = lines.join("");
 }
 
 function renderSummary() {
