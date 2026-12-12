@@ -6,7 +6,7 @@
 <meta name="referrer" content="no-referrer">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline' 'unsafe-eval' 'wasm-unsafe-eval' blob: data: https://cdnjs.cloudflare.com https://cdn.jsdelivr.net https://esm.sh https://fonts.bunny.net https://fonts.googleapis.com https://fonts.gstatic.com https://unpkg.com; style-src 'unsafe-inline' blob: data: https://cdnjs.cloudflare.com https://cdn.jsdelivr.net https://esm.sh https://fonts.bunny.net https://fonts.googleapis.com https://fonts.gstatic.com https://unpkg.com; img-src blob: data: https://cdnjs.cloudflare.com https://cdn.jsdelivr.net https://esm.sh https://fonts.bunny.net https://fonts.googleapis.com https://fonts.gstatic.com https://unpkg.com; font-src blob: data: https://cdnjs.cloudflare.com https://cdn.jsdelivr.net https://esm.sh https://fonts.bunny.net https://fonts.googleapis.com https://fonts.gstatic.com https://unpkg.com; media-src blob: data: https://cdnjs.cloudflare.com https://cdn.jsdelivr.net https://esm.sh https://fonts.bunny.net https://fonts.googleapis.com https://fonts.gstatic.com https://unpkg.com; worker-src blob:; connect-src blob: data:; frame-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
 <title>Bayern Slot Factor Effects</title>
-<style>:root{color-scheme:light dark;background:light-dark(rgb(255 255 255), rgb(24 24 24))}html,body{margin:0}body{box-sizing:border-box;padding:1rem;background:inherit}iframe{display:block;width:100%;height:calc(100vh - 2rem);margin:0 auto;border:0}</style>
+<style>:root{color-scheme:light dark;background:light-dark(rgb(255 255 255), rgb(24 24 24))}html,body{margin:0}body{box-sizing:border-box;padding:1rem;background:inherit}iframe{display:block;width:100%;height:calc(100vh - 2rem);height:calc(100dvh - 2rem);margin:0 auto;border:0}</style>
 </head>
 <body>
 <iframe sandbox="allow-scripts" referrerpolicy="no-referrer" title="Bayern Slot Factor Effects" srcdoc="&lt;!doctype html&gt;
@@ -923,10 +923,9 @@ html&gt;body{padding:0}&lt;/style&gt;
   --power-fill: linear-gradient(180deg, #ff6542 0%, #b82214 100%);
   position: relative;
   width: 100%;
-  max-width: 920px;
+  max-width: 1240px;
   min-width: 0;
   margin: 0 auto;
-  overflow-x: clip;
   color: var(--ink);
   font-family: -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, &quot;Noto Sans JP&quot;, sans-serif;
   line-height: 1.45;
@@ -1135,6 +1134,11 @@ html&gt;body{padding:0}&lt;/style&gt;
 #bayern-slot-factor-viz .tooltip.on { opacity: 1; transform: translateY(0); }
 #bayern-slot-factor-viz .tooltip strong { display: block; margin-bottom: 3px; }
 #bayern-slot-factor-viz .tooltip span { color: var(--muted); }
+@media (min-width: 900px) {
+  #bayern-slot-factor-viz { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 24px; }
+  #bayern-slot-factor-viz > :not(.analysis-block) { grid-column: 1 / -1; }
+  #bayern-slot-factor-viz [hidden] { display: none; }
+}
 @media (max-width: 520px) {
   #bayern-slot-factor-viz .controls { align-items: stretch; flex-direction: column; }
   #bayern-slot-factor-viz select { width: 100%; min-width: 0; }
@@ -1355,10 +1359,11 @@ html&gt;body{padding:0}&lt;/style&gt;
     container.appendChild(note);
   }
 
-  function drawPanel(svgNode, rows, section, mobile) {
+  function drawPanel(svgNode, rows, section) {
     rows = rowOrder[section].map(key =&gt; rows.find(row =&gt; row.f === key)).filter(Boolean);
     const svg = d3.select(svgNode);
-    const width = Math.max(300, Math.min(root.clientWidth, window.innerWidth));
+    const width = svgNode.parentElement.clientWidth;
+    const mobile = width &lt; 520;
     const margin = {top:4, right:mobile ? 8 : 14, bottom:28, left:mobile ? 86 : 112};
     const rowHeight = mobile ? 62 : 66;
     const height = margin.top + margin.bottom + rows.length * rowHeight;
@@ -1425,19 +1430,18 @@ html&gt;body{padding:0}&lt;/style&gt;
     });
     g.append(&quot;text&quot;).attr(&quot;class&quot;, &quot;axis-title&quot;).attr(&quot;data-axis&quot;, &quot;x&quot;)
       .attr(&quot;x&quot;, innerW / 2).attr(&quot;y&quot;, innerH + 22).attr(&quot;text-anchor&quot;, &quot;middle&quot;)
-      .text(&quot;← 要求方向 ｜ 中心から遠いほど重要度が高い →&quot;);
+      .text(mobile ? &quot;← 中心からの距離＝重要度 →&quot; : &quot;← 要求方向 ｜ 中心から遠いほど重要度が高い →&quot;);
   }
 
   function draw() {
     const datum = DATA.find(row =&gt; row.s === +select.value) || DATA[0];
-    const mobile = root.clientWidth &lt; 520;
     root.querySelector(&quot;#factor-model&quot;).textContent =
       &quot;モデル選手: &quot; + datum.m + &quot; ／ CC n=&quot; + datum.n.cc + &quot; ／ Rohm n=&quot; + datum.n.rh +
       &quot; ／ SS +0.083・CC +0.109補正&quot;;
     root.querySelector(&quot;#stp-summary&quot;).textContent = stpShareSummary(datum.stpShare.co);
     root.querySelector(&quot;#secondary-summary&quot;).textContent = sectionSummary(datum.sections.secondary);
     drawStpShares(root.querySelector(&quot;#stp-numbers&quot;), datum.stpShare);
-    drawPanel(root.querySelector(&quot;#secondary-chart&quot;), datum.sections.secondary, &quot;secondary&quot;, mobile);
+    drawPanel(root.querySelector(&quot;#secondary-chart&quot;), datum.sections.secondary, &quot;secondary&quot;);
     const note = root.querySelector(&quot;#position-note&quot;);
     note.hidden = !datum.note;
     note.textContent = datum.note ? &quot;slot外適性: &quot; + datum.note : &quot;&quot;;

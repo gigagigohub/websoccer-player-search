@@ -111,7 +111,7 @@ function leagueCardHtml(league) {
   const rows = (league.rows || []).map((row) => `
     <tr class="${[row.managedKey ? "is-managed" : "", row.isOwnTeam ? "is-own-team" : ""].filter(Boolean).join(" ")}">
       <td class="league-rank-position"><strong>${escapeHtml(row.rank)}</strong>${league.resultAdjusted ? rankChangeHtml(row) : ""}</td>
-      <td class="league-rank-team">${rowBadgeHtml(row)}<span>${escapeHtml(row.teamName || "-")}</span></td>
+      <td><div class="league-rank-team">${rowBadgeHtml(row)}<span>${escapeHtml(row.teamName || "-")}</span></div></td>
       <td>${formatNumber(row.wins)}-${formatNumber(row.draws)}-${formatNumber(row.losses)}</td>
       <td>${formatNumber(row.goalsFor)}-${formatNumber(row.goalsAgainst)}</td>
       <td class="${Number(row.goalDifference) > 0 ? "is-positive" : Number(row.goalDifference) < 0 ? "is-negative" : ""}">${signed(row.goalDifference)}</td>

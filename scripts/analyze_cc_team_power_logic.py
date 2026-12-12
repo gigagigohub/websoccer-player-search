@@ -424,6 +424,19 @@ def write_html(path, examples, single_rows, formula_rows, team_rows):
     th {{ position:sticky; top:0; background:#13213a; color:#d7e6ff; }}
     .strong {{ color:var(--strong); font-weight:800; }}
     code {{ color:#d9ecff; }}
+    .table-wrap {{ overscroll-behavior-x: contain; }}
+    table {{ min-width: 0; }}
+    th, td {{ white-space: normal; }}
+    .table-wrap:last-child table {{ min-width: 660px; }}
+    @media (min-width: 980px) {{
+      .backtests {{ display: grid; grid-template-columns: 3fr 2fr; gap: 12px; align-items: start; }}
+      .backtests > section {{ min-width: 0; }}
+      .backtests .table-wrap table {{ min-width: 0; }}
+    }}
+    @media (max-width: 520px) {{
+      th, td {{ padding-inline: 5px; }}
+      .formula-table td:nth-child(2) {{ overflow-wrap: anywhere; }}
+    }}
   </style>
 </head>
 <body>
@@ -446,24 +459,31 @@ def write_html(path, examples, single_rows, formula_rows, team_rows):
       </ul>
     </section>
 
-    <h2>Formula Backtest</h2>
-    <div class="table-wrap">
-      <table>
+    <div class="backtests">
+      <section>
+        <h2>Formula Backtest</h2>
+    <div class="table-wrap" tabindex="0" role="region" aria-label="Formula Backtest">
+      <table class="formula-table">
         <thead><tr><th>Formula</th><th>Weights</th><th>LogLoss</th><th>Win Acc</th><th>GD Corr</th><th>Scale</th></tr></thead>
         <tbody>{formula_html}</tbody>
       </table>
     </div>
 
-    <h2>Single Component Backtest</h2>
-    <div class="table-wrap">
+      </section>
+      <section>
+        <h2>Single Component Backtest</h2>
+    <div class="table-wrap" tabindex="0" role="region" aria-label="Single Component Backtest">
       <table>
         <thead><tr><th>Component</th><th>Win Acc</th><th>GD Corr</th><th>Mean Abs Diff</th></tr></thead>
         <tbody>{single_html}</tbody>
       </table>
     </div>
 
+      </section>
+    </div>
+
     <h2>Top TeamPower Samples</h2>
-    <div class="table-wrap">
+    <div class="table-wrap" tabindex="0" role="region" aria-label="Top TeamPower Samples">
       <table>
         <thead><tr><th>#</th><th>Season</th><th>World</th><th>Team</th><th>Power</th><th>Matches</th><th>Formation</th><th>Player</th><th>Slot</th><th>Floor</th><th>Form</th></tr></thead>
         <tbody>{team_html}</tbody>

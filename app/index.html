@@ -12,7 +12,7 @@
   <link rel="icon" type="image/png" sizes="32x32" href="./favicon-32x32.png?v=20260324-013653" />
   <link rel="icon" type="image/png" sizes="16x16" href="./favicon-16x16.png?v=20260324-013653" />
   <link rel="shortcut icon" href="./favicon.ico?v=20260324-013653" />
-  <link rel="stylesheet" href="./style.css?v=20260831-hawk-cc-v8" />
+  <link rel="stylesheet" href="./style.css?v=20261213-adaptive" />
 </head>
 <body>
   <main class="container">
@@ -89,7 +89,9 @@
           <button id="nrSilverOnly" type="button" class="cat-filter-chip" aria-pressed="false"><span class="badge type-badge cat-nr-r56">NR</span></button>
           <button id="nrGoldOnly" type="button" class="cat-filter-chip" aria-pressed="false"><span class="badge type-badge cat-nr-r7">NR</span></button>
           <button id="nrAllOnly" type="button" class="cat-filter-chip all-nr-chip" aria-pressed="false"><span class="all-nr-text">ALL NR</span></button>
-          <button id="ccOnly" type="button" class="cat-filter-chip cat-gap-start" aria-pressed="false"><span class="badge type-badge cat-cc">CC</span></button>
+        </div>
+        <div class="flag-line">
+          <button id="ccOnly" type="button" class="cat-filter-chip" aria-pressed="false"><span class="badge type-badge cat-cc">CC</span></button>
           <button id="ssOnly" type="button" class="cat-filter-chip" aria-pressed="false"><span class="badge type-badge cat-ss">SS</span></button>
           <button id="cmOnly" type="button" class="cat-filter-chip" aria-pressed="false"><span class="badge type-badge cat-cm">CM</span></button>
         </div>
@@ -97,16 +99,22 @@
 
       <div id="scoutFilterWrap" class="scout-filter-wrap" hidden>
         <label class="label" for="scoutEventFilter">Scout List</label>
-        <select id="scoutEventFilter">
-          <option value="">ALL</option>
-        </select>
+        <div class="event-select">
+          <select id="scoutEventFilter">
+            <option value="">ALL</option>
+          </select>
+          <span class="event-selection" aria-hidden="true"></span>
+        </div>
         <div id="scoutEventPreview" class="scout-event-preview" hidden></div>
       </div>
       <div id="cmFilterWrap" class="scout-filter-wrap" hidden>
         <label class="label" for="cmEventFilter">Challenge Match List</label>
-        <select id="cmEventFilter">
-          <option value="">ALL</option>
-        </select>
+        <div class="event-select">
+          <select id="cmEventFilter">
+            <option value="">ALL</option>
+          </select>
+          <span class="event-selection" aria-hidden="true"></span>
+        </div>
       </div>
     </section>
 
@@ -298,6 +306,6 @@
     </div>
   </div>
 
-  <script src="./app.js?v=20260829-ui-unify-v1"></script>
+  <script src="./app.js?v=20261213-adaptive"></script>
 </body>
 </html>

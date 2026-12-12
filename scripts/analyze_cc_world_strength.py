@@ -485,7 +485,7 @@ def write_html(path, world_rows, season_rows, team_entries, strong_cutoff, elite
       <div class="split">
         <div>
           <h3>Season Trend</h3>
-          <div class="table-wrap compact">
+          <div class="table-wrap compact" tabindex="0" role="region" aria-label="Season Trend">
             <table>
               <thead><tr><th>Season</th><th>Strong</th><th>Elite</th><th>P90</th><th>Median</th><th>Top Samples</th></tr></thead>
               <tbody>{season_body}</tbody>
@@ -494,7 +494,7 @@ def write_html(path, world_rows, season_rows, team_entries, strong_cutoff, elite
         </div>
         <div>
           <h3>Top Team Samples</h3>
-          <div class="table-wrap compact">
+          <div class="table-wrap compact" tabindex="0" role="region" aria-label="Top Team Samples">
             <table>
               <thead><tr><th>#</th><th>Season</th><th>Team</th><th>Score</th><th>Matches</th><th>Formation</th><th>Coach</th><th>RankFit</th><th>Form</th></tr></thead>
               <tbody>{team_body}</tbody>
@@ -553,6 +553,16 @@ def write_html(path, world_rows, season_rows, team_entries, strong_cutoff, elite
       table {{ min-width:780px; }}
       .detail-head {{ align-items:stretch; }}
     }}
+    .meta, .meta-line, .top {{ overflow-wrap: anywhere; }}
+    .table-wrap {{ overscroll-behavior-x: contain; }}
+    .split {{ grid-template-columns: minmax(0, 1fr); }}
+    .compact table {{ min-width: 480px; }}
+    .compact th {{ white-space: normal; }}
+    .metric-grid {{ grid-template-columns: repeat(auto-fit, minmax(min(100%, 96px), 1fr)); }}
+    .detail-head {{ flex-wrap: wrap; }}
+    @media (min-width: 1120px) {{
+      .split {{ grid-template-columns: repeat(2, minmax(0, 1fr)); }}
+    }}
   </style>
 </head>
 <body>
@@ -581,7 +591,7 @@ def write_html(path, world_rows, season_rows, team_entries, strong_cutoff, elite
     </section>
     <section>
       <h2>World Ranking</h2>
-      <div class="table-wrap">
+      <div class="table-wrap" tabindex="0" role="region" aria-label="World Ranking">
         <table>
           <thead>
             <tr><th>#</th><th>World</th><th>Seasons</th><th>Teams</th><th>Strong Share</th><th>Elite Share</th><th>Gachi Index</th><th>P90</th><th>Median</th><th>Avg RankFit</th><th>Avg Form</th><th>Strong Formation Mix</th></tr>
@@ -592,7 +602,7 @@ def write_html(path, world_rows, season_rows, team_entries, strong_cutoff, elite
     </section>
     <section>
       <h2>World Season Ranking</h2>
-      <div class="table-wrap">
+      <div class="table-wrap" tabindex="0" role="region" aria-label="Top Season × World">
         <table>
           <thead>
             <tr><th>#</th><th>Season</th><th>World</th><th>Teams</th><th>Strong Share</th><th>Elite Share</th><th>Gachi Index</th><th>P90</th><th>Top Team Samples</th></tr>

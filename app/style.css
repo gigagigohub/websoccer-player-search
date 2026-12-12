@@ -1970,10 +1970,6 @@ select {
   transition: transform 0.12s ease, box-shadow 0.12s ease, opacity 0.12s ease;
 }
 
-.flag-row .cat-filter-chip.cat-gap-start {
-  margin-left: 12px;
-}
-
 .flag-row .cat-filter-chip.is-active .all-nr-text {
   opacity: 1;
   transform: translateY(-1px);
@@ -2465,23 +2461,15 @@ button.ghost {
   flex-direction: column;
 }
 
-.swipe-deck {
-  width: 100%;
-  overflow: hidden;
-}
-
-.swipe-track {
-  width: 300%;
-  display: flex;
-  transform: translateX(calc(var(--mode, 0) * -33.333333%));
-  transition: transform 0.20s ease;
-}
-
 .swipe-pane {
-  width: 33.333333%;
-  flex: 0 0 33.333333%;
   min-width: 0;
   padding-right: 2px;
+}
+
+.card.mode-0 .swipe-pane:not(:nth-child(1)),
+.card.mode-1 .swipe-pane:not(:nth-child(2)),
+.card.mode-2 .swipe-pane:not(:nth-child(3)) {
+  display: none;
 }
 
 .profile-view {
@@ -7204,18 +7192,6 @@ button.danger {
 }
 
 @media (max-width: 720px) {
-  .players-filter-grid {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-  }
-
-  .players-filter-grid > :first-child {
-    grid-column: 1 / -1;
-  }
-
-  .parameter-filter-block {
-    grid-column: auto;
-  }
-
   .area-picker-open {
     padding-inline: 7px;
     font-size: 0.72rem;
@@ -7847,4 +7823,424 @@ button.danger {
   .league-rank-table td:nth-child(4) {
     width: 40px;
   }
+}
+
+/* Keep the header, menus and grids within the available browser width. */
+html {
+  container-type: inline-size;
+}
+
+.container {
+  --page-width: 1440px;
+  width: min(var(--page-width), 100%);
+}
+
+.hawk-cc-page .container {
+  --page-width: 1180px;
+}
+
+.league-rank-page .container {
+  --page-width: 1480px;
+}
+
+:is(.hawk-cc-page, .league-rank-page) .container {
+  width: min(var(--page-width), 100%);
+}
+
+.hero {
+  --header-action-right: max(20px, calc((100cqw - var(--page-width)) / 2 + 20px));
+  margin-inline: calc(50% - 50cqw);
+  padding-inline: var(--header-action-right) calc(var(--header-action-right) + 70px);
+}
+
+.hero h1,
+.hero .meta {
+  overflow-wrap: anywhere;
+}
+
+.menu-panel {
+  top: calc(100% + 4px);
+  max-height: calc(100dvh - 100% - 12px - env(safe-area-inset-bottom, 0px));
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  visibility: hidden;
+}
+
+.menu-panel.is-open {
+  visibility: visible;
+}
+
+.players-filter-panel {
+  grid-template-columns: minmax(0, 1fr);
+}
+
+.formation-filter-grid {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+:is(.players-filter-grid, .formation-filter-grid) > *,
+:is(.players-filter-panel, .formation-filter-grid) :is(input, select) {
+  min-width: 0;
+}
+
+.players-filter-grid {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.players-filter-grid .parameter-filter-block {
+  grid-column: auto;
+}
+
+.category-head,
+.flag-line,
+.result-head {
+  flex-wrap: wrap;
+}
+
+.flag-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 12px;
+  margin-inline-start: 0;
+}
+
+.area-selected-summary {
+  white-space: normal;
+  overflow-wrap: anywhere;
+}
+
+.results {
+  --card-min: 400px;
+}
+
+.coach-list,
+.formation-list,
+.stock-list {
+  --card-min: 370px;
+}
+
+.results,
+.coach-list,
+.formation-list,
+.stock-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, var(--card-min)), 1fr));
+  align-items: start;
+  gap: 10px;
+}
+
+.coach-list .coach-card {
+  margin-top: 0;
+}
+
+:is(.collection-list, .stock-list) > :is(.collection-empty, .stock-empty) {
+  grid-column: 1 / -1;
+}
+
+/* Player details share one card width, with room for each tab's content. */
+.results .card {
+  height: auto;
+  min-width: 0;
+  grid-template-rows: auto 1fr;
+}
+
+.results .card-body {
+  padding-bottom: 40px;
+}
+
+.results .card-head-main {
+  padding-inline-end: 52px;
+}
+
+.results .card-top:has(.scout-list-toggle) .card-head-main {
+  padding-inline-end: 106px;
+}
+
+.results .card-name {
+  align-items: center;
+  overflow-wrap: anywhere;
+}
+
+.results .card-name > span {
+  min-width: 0;
+}
+
+.card :is(.media-row, .expanded-media) {
+  display: grid;
+  grid-template-columns: minmax(0, 186px) minmax(0, 168px);
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+}
+
+.card .thumbs {
+  min-width: 0;
+}
+
+.card .thumbs img {
+  width: calc((100% - 6px) / 2);
+  max-width: 90px;
+}
+
+.card .mind-chart {
+  width: 100%;
+  max-width: 160px;
+  margin: 0 auto;
+  transform: none;
+}
+
+.card .mind-label.left {
+  left: 0;
+}
+
+.card .mind-label.right {
+  right: 0;
+}
+
+.card .mind-relative-chart {
+  max-width: 100%;
+  transform: translateX(-50%);
+}
+
+.card .mind-chart svg {
+  width: max(58%, calc(100% - 76px));
+}
+
+.card .profile-view .profile-side,
+#playerCardHost .profile-view .profile-side {
+  width: 100%;
+  max-width: none;
+  min-width: 0;
+  margin: 0;
+}
+
+.card .profile-item .v,
+.coach-card .profile-item .v {
+  white-space: normal;
+  overflow-wrap: anywhere;
+  word-break: normal;
+}
+
+.card .pos-heatmaps-scroll,
+.card .pos-heatmaps-scroll.single {
+  width: 100%;
+  min-width: 0;
+  max-width: none;
+  margin: 0;
+  transform: none;
+  overflow-x: auto;
+}
+
+.card .pos-heatmaps-scroll.single .pos-heatmaps-track {
+  justify-content: center;
+}
+
+.coach-card .profile-side,
+.coach-card .profile-view .profile-side,
+.coach-card .coach-profile-side {
+  width: min(100%, var(--profile-side-width));
+  min-width: 0;
+  max-width: 100%;
+}
+
+.coach-card-body {
+  grid-template-columns: minmax(0, 186px) minmax(0, 168px);
+}
+
+.coach-card .coach-images-btn,
+.coach-card .coach-thumbs {
+  min-width: 0;
+  width: 100%;
+}
+
+.coach-card .coach-thumbs img {
+  max-width: calc((100% - 6px) / 2);
+}
+
+.coach-tab-panel-lead {
+  overflow-y: auto;
+}
+
+.lineup-slots {
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 390px), 1fr));
+  align-items: start;
+}
+
+:where(.season-dialog, .formation-dialog) {
+  max-height: calc(100dvh - 24px);
+}
+
+.season-dialog {
+  overflow-y: auto;
+  overscroll-behavior: contain;
+}
+
+.usage-dialog,
+.aptitude-dialog {
+  max-height: min(84dvh, calc(92dvh - 20px), 720px);
+}
+
+.tpi-champion-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 84px), 1fr));
+  overflow: visible;
+}
+
+.league-rank-summary {
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 78px), 1fr));
+}
+
+.league-rank-summary strong,
+.cc-updated-field strong {
+  white-space: normal;
+  overflow-wrap: anywhere;
+}
+
+@media (max-width: 560px) {
+  .players-filter-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .players-filter-grid > :first-child {
+    grid-column: 1 / -1;
+  }
+}
+
+@media (max-width: 420px) {
+  .hero {
+    --header-action-right: 14px;
+    padding-inline-end: 68px;
+  }
+
+  .menu-button {
+    width: 44px;
+    height: 44px;
+  }
+
+  .card :is(.media-row, .expanded-media) {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .formation-name-wrap {
+    flex-wrap: wrap;
+  }
+}
+
+.coach-lead-table {
+  width: 100%;
+  min-width: 0;
+  table-layout: fixed;
+}
+
+.coach-lead-table :is(th, td) {
+  min-width: 0;
+}
+
+.player-card-wrap > .season-head {
+  position: sticky;
+  top: 0;
+  z-index: 8;
+  background: var(--ui-surface-raised, #172238);
+}
+
+.myteam-page .lineup-slot {
+  container: lineup-slot / inline-size;
+}
+
+.myteam-page .slot-name,
+.myteam-formation-slot .lineup-cc-stat {
+  white-space: normal;
+  overflow-wrap: anywhere;
+}
+
+.myteam-formation-slot .lineup-player-meta {
+  flex: 1 1 auto;
+  margin-left: 0;
+}
+
+@container lineup-slot (max-width: 340px) {
+  .lineup-slot-main:has(.lineup-core) {
+    display: grid;
+    grid-template-columns: auto minmax(0, 1fr);
+    align-items: start;
+    gap: 5px 8px;
+  }
+
+  .lineup-core {
+    grid-column: 1 / -1;
+    width: 100%;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .lineup-cc-row {
+    height: auto;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 2px 5px;
+  }
+
+  .lineup-point-source {
+    position: static;
+    transform: none;
+    white-space: normal;
+    overflow-wrap: anywhere;
+  }
+}
+
+.season-dialog > .season-head,
+.formation-dialog > .season-head {
+  padding-inline-end: 0;
+}
+
+.season-head > .season-close,
+.lineup-head > .lineup-close {
+  position: static;
+  flex: none;
+}
+
+.league-rank-table th,
+.league-rank-table td,
+.league-rank-card-title h3,
+.league-rank-team > span:last-child,
+.cc-match-team > .cc-team-label,
+.cc-team-label,
+.cc-team-cell small {
+  white-space: normal;
+  overflow-wrap: anywhere;
+}
+
+.league-rank-table :is(th, td):nth-child(5) {
+  width: 36px;
+}
+
+/* Native menus stay available while long selected event names can wrap. */
+.event-select {
+  display: grid;
+  min-width: 0;
+}
+
+.event-select > * {
+  grid-area: 1 / 1;
+  min-width: 0;
+}
+
+.event-select:has(.event-selection:not(:empty)) select {
+  color: transparent;
+  align-self: stretch;
+}
+
+.event-select select option {
+  color: var(--text);
+  background: #0f1420;
+}
+
+.event-selection {
+  padding: 11px 35px 11px 12px;
+  line-height: 1.2;
+  overflow-wrap: anywhere;
+  pointer-events: none;
+}
+
+.event-selection:empty {
+  display: none;
 }

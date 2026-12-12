@@ -2828,6 +2828,12 @@ function rerenderSingleCard(playerId) {
 }
 
 function render() {
+  for (const select of [els.scoutEventFilter, els.cmEventFilter]) {
+    const label = select?.nextElementSibling;
+    if (label?.classList.contains("event-selection")) {
+      label.textContent = select.selectedOptions[0]?.label || "";
+    }
+  }
   cancelScheduledRender();
   renderJobToken += 1;
   const filters = getParameterFilters();

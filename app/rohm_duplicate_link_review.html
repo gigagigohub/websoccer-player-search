@@ -162,6 +162,13 @@
       .source-img { height: 96px; }
       .candidate-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
     }
+    .controls { grid-template-columns: minmax(0, 1fr) auto auto; }
+    .card-head > div { min-width: 0; }
+    .candidate-name { white-space: normal; overflow-wrap: anywhere; }
+    @media (max-width: 760px) {
+      .controls { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .controls input { grid-column: 1 / -1; }
+    }
   </style>
 </head>
 <body>

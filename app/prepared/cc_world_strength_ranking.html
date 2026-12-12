@@ -43,6 +43,16 @@
       table { min-width:780px; }
       .detail-head { align-items:stretch; }
     }
+    .meta, .meta-line, .top { overflow-wrap: anywhere; }
+    .table-wrap { overscroll-behavior-x: contain; }
+    .split { grid-template-columns: minmax(0, 1fr); }
+    .compact table { min-width: 480px; }
+    .compact th { white-space: normal; }
+    .metric-grid { grid-template-columns: repeat(auto-fit, minmax(min(100%, 96px), 1fr)); }
+    .detail-head { flex-wrap: wrap; }
+    @media (min-width: 1120px) {
+      .split { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    }
   </style>
 </head>
 <body>
@@ -71,7 +81,7 @@
     </section>
     <section>
       <h2>World Ranking</h2>
-      <div class="table-wrap">
+      <div class="table-wrap" tabindex="0" role="region" aria-label="World Ranking">
         <table>
           <thead>
             <tr><th>#</th><th>World</th><th>Seasons</th><th>Teams</th><th>Strong Share</th><th>Elite Share</th><th>Gachi Index</th><th>P90</th><th>Median</th><th>Avg RankFit</th><th>Avg Form</th><th>Strong Formation Mix</th></tr>
@@ -102,7 +112,7 @@
     </section>
     <section>
       <h2>World Season Ranking</h2>
-      <div class="table-wrap">
+      <div class="table-wrap" tabindex="0" role="region" aria-label="Top Season × World">
         <table>
           <thead>
             <tr><th>#</th><th>Season</th><th>World</th><th>Teams</th><th>Strong Share</th><th>Elite Share</th><th>Gachi Index</th><th>P90</th><th>Top Team Samples</th></tr>
@@ -186,7 +196,7 @@
       <div class="split">
         <div>
           <h3>Season Trend</h3>
-          <div class="table-wrap compact">
+          <div class="table-wrap compact" tabindex="0" role="region" aria-label="Season Trend">
             <table>
               <thead><tr><th>Season</th><th>Strong</th><th>Elite</th><th>P90</th><th>Median</th><th>Top Samples</th></tr></thead>
               <tbody><tr><td>2616</td><td>21.9%</td><td>12.5%</td><td>63.4</td><td>52.7</td><td>FC.URAWA(2616, 69.9); 舞浜レンガパン(2616, 69.6); ファンタジア(2616, 65.3); チーム謀(2616, 63.7); ヤマロク(2616, 61.3)</td></tr>
@@ -202,7 +212,7 @@
         </div>
         <div>
           <h3>Top Team Samples</h3>
-          <div class="table-wrap compact">
+          <div class="table-wrap compact" tabindex="0" role="region" aria-label="Top Team Samples">
             <table>
               <thead><tr><th>#</th><th>Season</th><th>Team</th><th>Score</th><th>Matches</th><th>Formation</th><th>Coach</th><th>RankFit</th><th>Form</th></tr></thead>
               <tbody><tr><td>1</td><td>2621</td><td>FC.URAWA</td><td class='strong'>69.9</td><td>7</td><td>バルセロナ 1999-2000</td><td>ダビーサス</td><td>97.6</td><td>1.062</td></tr>
@@ -250,7 +260,7 @@
       <div class="split">
         <div>
           <h3>Season Trend</h3>
-          <div class="table-wrap compact">
+          <div class="table-wrap compact" tabindex="0" role="region" aria-label="Season Trend">
             <table>
               <thead><tr><th>Season</th><th>Strong</th><th>Elite</th><th>P90</th><th>Median</th><th>Top Samples</th></tr></thead>
               <tbody><tr><td>2616</td><td>21.9%</td><td>9.4%</td><td>61.8</td><td>51.7</td><td>ジデンFC(2616, 67.9); 倶楽部賭郎(2616, 66.1); ペニさんFC(2616, 65.5); ふきげんぱんだ(2616, 61.8); セレッソ蒼天掘(2616, 61.4)</td></tr>
@@ -266,7 +276,7 @@
         </div>
         <div>
           <h3>Top Team Samples</h3>
-          <div class="table-wrap compact">
+          <div class="table-wrap compact" tabindex="0" role="region" aria-label="Top Team Samples">
             <table>
               <thead><tr><th>#</th><th>Season</th><th>Team</th><th>Score</th><th>Matches</th><th>Formation</th><th>Coach</th><th>RankFit</th><th>Form</th></tr></thead>
               <tbody><tr><td>1</td><td>2621</td><td>ジデンFC</td><td class='strong'>70.4</td><td>6</td><td>バイエルン 2000-01</td><td>敏林　浩</td><td>85.5</td><td>2.860</td></tr>
@@ -314,7 +324,7 @@
       <div class="split">
         <div>
           <h3>Season Trend</h3>
-          <div class="table-wrap compact">
+          <div class="table-wrap compact" tabindex="0" role="region" aria-label="Season Trend">
             <table>
               <thead><tr><th>Season</th><th>Strong</th><th>Elite</th><th>P90</th><th>Median</th><th>Top Samples</th></tr></thead>
               <tbody><tr><td>2616</td><td>25.0%</td><td>15.6%</td><td>64.6</td><td>52.5</td><td>ASピジョン(2616, 67.4); タツノオトシゴ(2616, 66.3); 湘南マイティー(2616, 65.1); PSG(2616, 64.8); copeland(2616, 62.9)</td></tr>
@@ -330,7 +340,7 @@
         </div>
         <div>
           <h3>Top Team Samples</h3>
-          <div class="table-wrap compact">
+          <div class="table-wrap compact" tabindex="0" role="region" aria-label="Top Team Samples">
             <table>
               <thead><tr><th>#</th><th>Season</th><th>Team</th><th>Score</th><th>Matches</th><th>Formation</th><th>Coach</th><th>RankFit</th><th>Form</th></tr></thead>
               <tbody><tr><td>1</td><td>2621</td><td>タツノオトシゴ</td><td class='strong'>69.6</td><td>5</td><td>バイエルン 2000-01</td><td>敏林　浩</td><td>83.1</td><td>2.860</td></tr>
@@ -378,7 +388,7 @@
       <div class="split">
         <div>
           <h3>Season Trend</h3>
-          <div class="table-wrap compact">
+          <div class="table-wrap compact" tabindex="0" role="region" aria-label="Season Trend">
             <table>
               <thead><tr><th>Season</th><th>Strong</th><th>Elite</th><th>P90</th><th>Median</th><th>Top Samples</th></tr></thead>
               <tbody><tr><td>2616</td><td>31.2%</td><td>12.5%</td><td>63.6</td><td>53.1</td><td>FC PONTA(2616, 67.2); 7990301(2616, 67.1); FC目黒(2616, 65.5); インチェルミラニ(2616, 63.8); ちわわFC(2616, 62.0)</td></tr>
@@ -394,7 +404,7 @@
         </div>
         <div>
           <h3>Top Team Samples</h3>
-          <div class="table-wrap compact">
+          <div class="table-wrap compact" tabindex="0" role="region" aria-label="Top Team Samples">
             <table>
               <thead><tr><th>#</th><th>Season</th><th>Team</th><th>Score</th><th>Matches</th><th>Formation</th><th>Coach</th><th>RankFit</th><th>Form</th></tr></thead>
               <tbody><tr><td>1</td><td>2616</td><td>FC PONTA</td><td class='strong'>67.2</td><td>3</td><td>ビアンコネーロ 2002-03</td><td>ブリッジス</td><td>78.8</td><td>2.563</td></tr>
@@ -442,7 +452,7 @@
       <div class="split">
         <div>
           <h3>Season Trend</h3>
-          <div class="table-wrap compact">
+          <div class="table-wrap compact" tabindex="0" role="region" aria-label="Season Trend">
             <table>
               <thead><tr><th>Season</th><th>Strong</th><th>Elite</th><th>P90</th><th>Median</th><th>Top Samples</th></tr></thead>
               <tbody><tr><td>2616</td><td>18.8%</td><td>12.5%</td><td>63.4</td><td>49.1</td><td>OMG(2616, 65.9); しもたま軍団(2616, 65.5); 釜玉FC(2616, 63.7); はらたま軍団(2616, 63.7); 最初と最後やでっせ(2616, 61.3)</td></tr>
@@ -458,7 +468,7 @@
         </div>
         <div>
           <h3>Top Team Samples</h3>
-          <div class="table-wrap compact">
+          <div class="table-wrap compact" tabindex="0" role="region" aria-label="Top Team Samples">
             <table>
               <thead><tr><th>#</th><th>Season</th><th>Team</th><th>Score</th><th>Matches</th><th>Formation</th><th>Coach</th><th>RankFit</th><th>Form</th></tr></thead>
               <tbody><tr><td>1</td><td>2621</td><td>OMG</td><td class='strong'>66.8</td><td>5</td><td>バイエルン 2000-01</td><td>敏林　浩</td><td>75.2</td><td>2.860</td></tr>
@@ -506,7 +516,7 @@
       <div class="split">
         <div>
           <h3>Season Trend</h3>
-          <div class="table-wrap compact">
+          <div class="table-wrap compact" tabindex="0" role="region" aria-label="Season Trend">
             <table>
               <thead><tr><th>Season</th><th>Strong</th><th>Elite</th><th>P90</th><th>Median</th><th>Top Samples</th></tr></thead>
               <tbody><tr><td>2616</td><td>15.6%</td><td>6.2%</td><td>61.3</td><td>48.9</td><td>デマ長万部(2616, 66.7); NTB (2616, 62.9); グランアレグリア(2616, 61.7); 翼神竜(2616, 61.3); はさふにやひる(2616, 60.9)</td></tr>
@@ -522,7 +532,7 @@
         </div>
         <div>
           <h3>Top Team Samples</h3>
-          <div class="table-wrap compact">
+          <div class="table-wrap compact" tabindex="0" role="region" aria-label="Top Team Samples">
             <table>
               <thead><tr><th>#</th><th>Season</th><th>Team</th><th>Score</th><th>Matches</th><th>Formation</th><th>Coach</th><th>RankFit</th><th>Form</th></tr></thead>
               <tbody><tr><td>1</td><td>2622</td><td>ざみーとす</td><td class='strong'>67.3</td><td>4</td><td>パルマ 1998-99</td><td>ラクテオノフ</td><td>86.0</td><td>1.619</td></tr>
@@ -570,7 +580,7 @@
       <div class="split">
         <div>
           <h3>Season Trend</h3>
-          <div class="table-wrap compact">
+          <div class="table-wrap compact" tabindex="0" role="region" aria-label="Season Trend">
             <table>
               <thead><tr><th>Season</th><th>Strong</th><th>Elite</th><th>P90</th><th>Median</th><th>Top Samples</th></tr></thead>
               <tbody><tr><td>2616</td><td>18.8%</td><td>15.6%</td><td>63.1</td><td>43.7</td><td>04LS(2616, 67.5); 琥珀ヱビス1890(2616, 66.3); 東京C エスペリオン(2616, 64.8); まいほみ(2616, 63.1); マジョリティ(2616, 63.0)</td></tr>
@@ -586,7 +596,7 @@
         </div>
         <div>
           <h3>Top Team Samples</h3>
-          <div class="table-wrap compact">
+          <div class="table-wrap compact" tabindex="0" role="region" aria-label="Top Team Samples">
             <table>
               <thead><tr><th>#</th><th>Season</th><th>Team</th><th>Score</th><th>Matches</th><th>Formation</th><th>Coach</th><th>RankFit</th><th>Form</th></tr></thead>
               <tbody><tr><td>1</td><td>2620</td><td>04LS</td><td class='strong'>69.3</td><td>6</td><td>バイエルン 2000-01</td><td>敏林　浩</td><td>82.5</td><td>2.860</td></tr>
@@ -634,7 +644,7 @@
       <div class="split">
         <div>
           <h3>Season Trend</h3>
-          <div class="table-wrap compact">
+          <div class="table-wrap compact" tabindex="0" role="region" aria-label="Season Trend">
             <table>
               <thead><tr><th>Season</th><th>Strong</th><th>Elite</th><th>P90</th><th>Median</th><th>Top Samples</th></tr></thead>
               <tbody><tr><td>2616</td><td>9.4%</td><td>6.2%</td><td>58.1</td><td>49.7</td><td>Rコンシェルジュ(2616, 67.9); メガネパンサー(2616, 64.7); -Horiz-(2616, 62.6); Juve0203(2616, 58.1); FCユース(2616, 57.9)</td></tr>
@@ -650,7 +660,7 @@
         </div>
         <div>
           <h3>Top Team Samples</h3>
-          <div class="table-wrap compact">
+          <div class="table-wrap compact" tabindex="0" role="region" aria-label="Top Team Samples">
             <table>
               <thead><tr><th>#</th><th>Season</th><th>Team</th><th>Score</th><th>Matches</th><th>Formation</th><th>Coach</th><th>RankFit</th><th>Form</th></tr></thead>
               <tbody><tr><td>1</td><td>2621</td><td>Rコンシェルジュ</td><td class='strong'>70.0</td><td>7</td><td>バイエルン 2000-01</td><td>敏林　浩</td><td>84.5</td><td>2.860</td></tr>
@@ -698,7 +708,7 @@
       <div class="split">
         <div>
           <h3>Season Trend</h3>
-          <div class="table-wrap compact">
+          <div class="table-wrap compact" tabindex="0" role="region" aria-label="Season Trend">
             <table>
               <thead><tr><th>Season</th><th>Strong</th><th>Elite</th><th>P90</th><th>Median</th><th>Top Samples</th></tr></thead>
               <tbody><tr><td>2616</td><td>15.6%</td><td>12.5%</td><td>62.9</td><td>52.4</td><td>Mambo(2616, 66.3); MARS(2616, 65.5); REAL ONO(2616, 63.8); Spurs(2616, 63.1); アズリ(2616, 61.4)</td></tr>
@@ -714,7 +724,7 @@
         </div>
         <div>
           <h3>Top Team Samples</h3>
-          <div class="table-wrap compact">
+          <div class="table-wrap compact" tabindex="0" role="region" aria-label="Top Team Samples">
             <table>
               <thead><tr><th>#</th><th>Season</th><th>Team</th><th>Score</th><th>Matches</th><th>Formation</th><th>Coach</th><th>RankFit</th><th>Form</th></tr></thead>
               <tbody><tr><td>1</td><td>2620</td><td>ビーグル</td><td class='strong'>67.3</td><td>5</td><td>ウルグアイ 2014</td><td>ダビーサス</td><td>77.5</td><td>2.759</td></tr>
@@ -762,7 +772,7 @@
       <div class="split">
         <div>
           <h3>Season Trend</h3>
-          <div class="table-wrap compact">
+          <div class="table-wrap compact" tabindex="0" role="region" aria-label="Season Trend">
             <table>
               <thead><tr><th>Season</th><th>Strong</th><th>Elite</th><th>P90</th><th>Median</th><th>Top Samples</th></tr></thead>
               <tbody><tr><td>2616</td><td>18.8%</td><td>18.8%</td><td>65.1</td><td>47.3</td><td>Rユース(2616, 70.0); CFC(2616, 67.3); イワキリ(2616, 66.3); びっくえんじぇる‼️(2616, 65.2); 吐露非狩古鬱(2616, 64.0)</td></tr>
@@ -778,7 +788,7 @@
         </div>
         <div>
           <h3>Top Team Samples</h3>
-          <div class="table-wrap compact">
+          <div class="table-wrap compact" tabindex="0" role="region" aria-label="Top Team Samples">
             <table>
               <thead><tr><th>#</th><th>Season</th><th>Team</th><th>Score</th><th>Matches</th><th>Formation</th><th>Coach</th><th>RankFit</th><th>Form</th></tr></thead>
               <tbody><tr><td>1</td><td>2616</td><td>Rユース</td><td class='strong'>70.0</td><td>3</td><td>バイエルン 2000-01</td><td>敏林　浩</td><td>84.5</td><td>2.860</td></tr>
@@ -826,7 +836,7 @@
       <div class="split">
         <div>
           <h3>Season Trend</h3>
-          <div class="table-wrap compact">
+          <div class="table-wrap compact" tabindex="0" role="region" aria-label="Season Trend">
             <table>
               <thead><tr><th>Season</th><th>Strong</th><th>Elite</th><th>P90</th><th>Median</th><th>Top Samples</th></tr></thead>
               <tbody><tr><td>2616</td><td>15.6%</td><td>12.5%</td><td>63.1</td><td>50.7</td><td>ウォッカ(2616, 65.9); ピエモンテ(2616, 64.2); 猫1匹(2616, 63.7); 　いか(2616, 63.4); ヤマト・インダスト(2616, 60.3)</td></tr>
@@ -842,7 +852,7 @@
         </div>
         <div>
           <h3>Top Team Samples</h3>
-          <div class="table-wrap compact">
+          <div class="table-wrap compact" tabindex="0" role="region" aria-label="Top Team Samples">
             <table>
               <thead><tr><th>#</th><th>Season</th><th>Team</th><th>Score</th><th>Matches</th><th>Formation</th><th>Coach</th><th>RankFit</th><th>Form</th></tr></thead>
               <tbody><tr><td>1</td><td>2616</td><td>ウォッカ</td><td class='strong'>65.9</td><td>7</td><td>ビアンコネーロ 2002-03</td><td>ブリッジス</td><td>75.0</td><td>2.563</td></tr>
@@ -890,7 +900,7 @@
       <div class="split">
         <div>
           <h3>Season Trend</h3>
-          <div class="table-wrap compact">
+          <div class="table-wrap compact" tabindex="0" role="region" aria-label="Season Trend">
             <table>
               <thead><tr><th>Season</th><th>Strong</th><th>Elite</th><th>P90</th><th>Median</th><th>Top Samples</th></tr></thead>
               <tbody><tr><td>2616</td><td>21.9%</td><td>12.5%</td><td>63.5</td><td>50.4</td><td>ガンバル部(2616, 67.2); ヴィクトワレ(2616, 66.3); HITACHI(2616, 64.3); 爽やかナ・デ・シココ(2616, 63.7); ゾンビ軍団(2616, 61.5)</td></tr>
@@ -906,7 +916,7 @@
         </div>
         <div>
           <h3>Top Team Samples</h3>
-          <div class="table-wrap compact">
+          <div class="table-wrap compact" tabindex="0" role="region" aria-label="Top Team Samples">
             <table>
               <thead><tr><th>#</th><th>Season</th><th>Team</th><th>Score</th><th>Matches</th><th>Formation</th><th>Coach</th><th>RankFit</th><th>Form</th></tr></thead>
               <tbody><tr><td>1</td><td>2623</td><td>ガンバル部</td><td class='strong'>68.7</td><td>7</td><td>バイエルン 2000-01</td><td>敏林　浩</td><td>80.7</td><td>2.860</td></tr>
@@ -954,7 +964,7 @@
       <div class="split">
         <div>
           <h3>Season Trend</h3>
-          <div class="table-wrap compact">
+          <div class="table-wrap compact" tabindex="0" role="region" aria-label="Season Trend">
             <table>
               <thead><tr><th>Season</th><th>Strong</th><th>Elite</th><th>P90</th><th>Median</th><th>Top Samples</th></tr></thead>
               <tbody><tr><td>2616</td><td>12.5%</td><td>9.4%</td><td>61.9</td><td>47.8</td><td>闘魂軍団(2616, 63.8); 長崎ちゃんぽんず(2616, 63.6); FC  ぐでたま(2616, 63.0); 松阪牛FC(2616, 62.2); FC富士急(2616, 59.3)</td></tr>
@@ -970,7 +980,7 @@
         </div>
         <div>
           <h3>Top Team Samples</h3>
-          <div class="table-wrap compact">
+          <div class="table-wrap compact" tabindex="0" role="region" aria-label="Top Team Samples">
             <table>
               <thead><tr><th>#</th><th>Season</th><th>Team</th><th>Score</th><th>Matches</th><th>Formation</th><th>Coach</th><th>RankFit</th><th>Form</th></tr></thead>
               <tbody><tr><td>1</td><td>2620</td><td>松阪牛FC</td><td class='strong'>68.6</td><td>4</td><td>バイエルン 2000-01</td><td>敏林　浩</td><td>80.4</td><td>2.860</td></tr>
@@ -1018,7 +1028,7 @@
       <div class="split">
         <div>
           <h3>Season Trend</h3>
-          <div class="table-wrap compact">
+          <div class="table-wrap compact" tabindex="0" role="region" aria-label="Season Trend">
             <table>
               <thead><tr><th>Season</th><th>Strong</th><th>Elite</th><th>P90</th><th>Median</th><th>Top Samples</th></tr></thead>
               <tbody><tr><td>2616</td><td>21.9%</td><td>12.5%</td><td>65.7</td><td>52.2</td><td>幻燈 (2616, 67.4); ケントデリカッターズ(2616, 66.8); CHARM(2616, 66.3); ForzaInter(2616, 66.0); アトム(2616, 62.4)</td></tr>
@@ -1034,7 +1044,7 @@
         </div>
         <div>
           <h3>Top Team Samples</h3>
-          <div class="table-wrap compact">
+          <div class="table-wrap compact" tabindex="0" role="region" aria-label="Top Team Samples">
             <table>
               <thead><tr><th>#</th><th>Season</th><th>Team</th><th>Score</th><th>Matches</th><th>Formation</th><th>Coach</th><th>RankFit</th><th>Form</th></tr></thead>
               <tbody><tr><td>1</td><td>2617</td><td>幻燈 </td><td class='strong'>70.2</td><td>7</td><td>バイエルン 2000-01</td><td>敏林　浩</td><td>84.8</td><td>2.860</td></tr>
@@ -1082,7 +1092,7 @@
       <div class="split">
         <div>
           <h3>Season Trend</h3>
-          <div class="table-wrap compact">
+          <div class="table-wrap compact" tabindex="0" role="region" aria-label="Season Trend">
             <table>
               <thead><tr><th>Season</th><th>Strong</th><th>Elite</th><th>P90</th><th>Median</th><th>Top Samples</th></tr></thead>
               <tbody><tr><td>2616</td><td>15.6%</td><td>12.5%</td><td>62.8</td><td>45.8</td><td>ゆるりん(2616, 67.0); アルビセレステ(2616, 65.0); ＡＣ夕べ(2616, 64.5); つやつやアンドルフ2(2616, 62.9); 広島東洋カープ(2616, 61.3)</td></tr>
@@ -1098,7 +1108,7 @@
         </div>
         <div>
           <h3>Top Team Samples</h3>
-          <div class="table-wrap compact">
+          <div class="table-wrap compact" tabindex="0" role="region" aria-label="Top Team Samples">
             <table>
               <thead><tr><th>#</th><th>Season</th><th>Team</th><th>Score</th><th>Matches</th><th>Formation</th><th>Coach</th><th>RankFit</th><th>Form</th></tr></thead>
               <tbody><tr><td>1</td><td>2618</td><td>ゆるりん</td><td class='strong'>68.3</td><td>4</td><td>ビアンコネーロ 2002-03</td><td>コンティ</td><td>81.8</td><td>2.563</td></tr>
@@ -1146,7 +1156,7 @@
       <div class="split">
         <div>
           <h3>Season Trend</h3>
-          <div class="table-wrap compact">
+          <div class="table-wrap compact" tabindex="0" role="region" aria-label="Season Trend">
             <table>
               <thead><tr><th>Season</th><th>Strong</th><th>Elite</th><th>P90</th><th>Median</th><th>Top Samples</th></tr></thead>
               <tbody><tr><td>2616</td><td>15.6%</td><td>0.0%</td><td>60.8</td><td>49.0</td><td>ヴァンディッツ新宿(2616, 61.9); 登録されていません(2616, 61.6); 無敵艦隊北朝鮮(2616, 61.3); レッドホース(2616, 60.8); FCほんでぃ(2616, 60.3)</td></tr>
@@ -1162,7 +1172,7 @@
         </div>
         <div>
           <h3>Top Team Samples</h3>
-          <div class="table-wrap compact">
+          <div class="table-wrap compact" tabindex="0" role="region" aria-label="Top Team Samples">
             <table>
               <thead><tr><th>#</th><th>Season</th><th>Team</th><th>Score</th><th>Matches</th><th>Formation</th><th>Coach</th><th>RankFit</th><th>Form</th></tr></thead>
               <tbody><tr><td>1</td><td>2621</td><td>バナナサブその２</td><td class='strong'>69.6</td><td>3</td><td>バイエルン 2000-01</td><td>敏林　浩</td><td>83.1</td><td>2.860</td></tr>
@@ -1210,7 +1220,7 @@
       <div class="split">
         <div>
           <h3>Season Trend</h3>
-          <div class="table-wrap compact">
+          <div class="table-wrap compact" tabindex="0" role="region" aria-label="Season Trend">
             <table>
               <thead><tr><th>Season</th><th>Strong</th><th>Elite</th><th>P90</th><th>Median</th><th>Top Samples</th></tr></thead>
               <tbody><tr><td>2616</td><td>12.5%</td><td>6.2%</td><td>60.2</td><td>51.0</td><td>まるちゃんFC(2616, 69.6); テンペスト(2616, 62.9); hiraku(2616, 61.3); 新三郷FC(2616, 60.4); 阪急ブレーブズ(2616, 58.2)</td></tr>
@@ -1226,7 +1236,7 @@
         </div>
         <div>
           <h3>Top Team Samples</h3>
-          <div class="table-wrap compact">
+          <div class="table-wrap compact" tabindex="0" role="region" aria-label="Top Team Samples">
             <table>
               <thead><tr><th>#</th><th>Season</th><th>Team</th><th>Score</th><th>Matches</th><th>Formation</th><th>Coach</th><th>RankFit</th><th>Form</th></tr></thead>
               <tbody><tr><td>1</td><td>2619</td><td>まるちゃんFC</td><td class='strong'>70.4</td><td>7</td><td>バイエルン 2000-01</td><td>敏林　浩</td><td>85.5</td><td>2.860</td></tr>
@@ -1274,7 +1284,7 @@
       <div class="split">
         <div>
           <h3>Season Trend</h3>
-          <div class="table-wrap compact">
+          <div class="table-wrap compact" tabindex="0" role="region" aria-label="Season Trend">
             <table>
               <thead><tr><th>Season</th><th>Strong</th><th>Elite</th><th>P90</th><th>Median</th><th>Top Samples</th></tr></thead>
               <tbody><tr><td>2616</td><td>12.5%</td><td>9.4%</td><td>59.5</td><td>52.2</td><td>FCB(2616, 64.9); FC.OGAWA(2616, 64.3); CCS(2616, 63.1); エネゴリFC(2616, 59.5); 矢野貴章(2616, 59.3)</td></tr>
@@ -1290,7 +1300,7 @@
         </div>
         <div>
           <h3>Top Team Samples</h3>
-          <div class="table-wrap compact">
+          <div class="table-wrap compact" tabindex="0" role="region" aria-label="Top Team Samples">
             <table>
               <thead><tr><th>#</th><th>Season</th><th>Team</th><th>Score</th><th>Matches</th><th>Formation</th><th>Coach</th><th>RankFit</th><th>Form</th></tr></thead>
               <tbody><tr><td>1</td><td>2619</td><td>FCB</td><td class='strong'>66.5</td><td>4</td><td>ビアンコネーロ 2002-03</td><td>ブリッジス</td><td>76.5</td><td>2.563</td></tr>
@@ -1338,7 +1348,7 @@
       <div class="split">
         <div>
           <h3>Season Trend</h3>
-          <div class="table-wrap compact">
+          <div class="table-wrap compact" tabindex="0" role="region" aria-label="Season Trend">
             <table>
               <thead><tr><th>Season</th><th>Strong</th><th>Elite</th><th>P90</th><th>Median</th><th>Top Samples</th></tr></thead>
               <tbody><tr><td>2616</td><td>15.6%</td><td>6.2%</td><td>60.7</td><td>48.4</td><td>Ēlysion(2616, 63.5); PPFC(2616, 62.8); コスケFC(2616, 61.3); へたれFC(2616, 60.8); FCフォルテ(2616, 59.7)</td></tr>
@@ -1354,7 +1364,7 @@
         </div>
         <div>
           <h3>Top Team Samples</h3>
-          <div class="table-wrap compact">
+          <div class="table-wrap compact" tabindex="0" role="region" aria-label="Top Team Samples">
             <table>
               <thead><tr><th>#</th><th>Season</th><th>Team</th><th>Score</th><th>Matches</th><th>Formation</th><th>Coach</th><th>RankFit</th><th>Form</th></tr></thead>
               <tbody><tr><td>1</td><td>2620</td><td>Ēlysion</td><td class='strong'>67.1</td><td>5</td><td>チェルシー 2004-05</td><td>フィヨルトフト</td><td>86.8</td><td>1.451</td></tr>
@@ -1402,7 +1412,7 @@
       <div class="split">
         <div>
           <h3>Season Trend</h3>
-          <div class="table-wrap compact">
+          <div class="table-wrap compact" tabindex="0" role="region" aria-label="Season Trend">
             <table>
               <thead><tr><th>Season</th><th>Strong</th><th>Elite</th><th>P90</th><th>Median</th><th>Top Samples</th></tr></thead>
               <tbody><tr><td>2616</td><td>15.6%</td><td>0.0%</td><td>59.8</td><td>46.9</td><td>まりた、た(2616, 61.7); アマード熊本(2616, 61.5); うすた京介(2616, 60.9); 京都サンガF.C.(2616, 59.8); 落武者(2616, 59.7)</td></tr>
@@ -1418,7 +1428,7 @@
         </div>
         <div>
           <h3>Top Team Samples</h3>
-          <div class="table-wrap compact">
+          <div class="table-wrap compact" tabindex="0" role="region" aria-label="Top Team Samples">
             <table>
               <thead><tr><th>#</th><th>Season</th><th>Team</th><th>Score</th><th>Matches</th><th>Formation</th><th>Coach</th><th>RankFit</th><th>Form</th></tr></thead>
               <tbody><tr><td>1</td><td>2618</td><td>雪山特攻隊</td><td class='strong'>65.0</td><td>7</td><td>バイエルン 2013-14</td><td>ブリッジス</td><td>86.0</td><td>0.743</td></tr>
@@ -1466,7 +1476,7 @@
       <div class="split">
         <div>
           <h3>Season Trend</h3>
-          <div class="table-wrap compact">
+          <div class="table-wrap compact" tabindex="0" role="region" aria-label="Season Trend">
             <table>
               <thead><tr><th>Season</th><th>Strong</th><th>Elite</th><th>P90</th><th>Median</th><th>Top Samples</th></tr></thead>
               <tbody><tr><td>2616</td><td>12.5%</td><td>0.0%</td><td>59.5</td><td>51.0</td><td>スヌーピー(2616, 62.1); 花緑青(2616, 60.5); サブ垢(2616, 59.7); MSHY(2616, 59.6); はしばっちFC 99(2616, 59.0)</td></tr>
@@ -1482,7 +1492,7 @@
         </div>
         <div>
           <h3>Top Team Samples</h3>
-          <div class="table-wrap compact">
+          <div class="table-wrap compact" tabindex="0" role="region" aria-label="Top Team Samples">
             <table>
               <thead><tr><th>#</th><th>Season</th><th>Team</th><th>Score</th><th>Matches</th><th>Formation</th><th>Coach</th><th>RankFit</th><th>Form</th></tr></thead>
               <tbody><tr><td>1</td><td>2620</td><td>はしばっちFC 99</td><td class='strong'>70.0</td><td>7</td><td>バイエルン 2000-01</td><td>敏林　浩</td><td>84.5</td><td>2.860</td></tr>

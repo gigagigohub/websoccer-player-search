@@ -22,6 +22,19 @@
     th { position:sticky; top:0; background:#13213a; color:#d7e6ff; }
     .strong { color:var(--strong); font-weight:800; }
     code { color:#d9ecff; }
+    .table-wrap { overscroll-behavior-x: contain; }
+    table { min-width: 0; }
+    th, td { white-space: normal; }
+    .table-wrap:last-child table { min-width: 660px; }
+    @media (min-width: 980px) {
+      .backtests { display: grid; grid-template-columns: 3fr 2fr; gap: 12px; align-items: start; }
+      .backtests > section { min-width: 0; }
+      .backtests .table-wrap table { min-width: 0; }
+    }
+    @media (max-width: 520px) {
+      th, td { padding-inline: 5px; }
+      .formula-table td:nth-child(2) { overflow-wrap: anywhere; }
+    }
   </style>
 </head>
 <body>
@@ -44,9 +57,11 @@
       </ul>
     </section>
 
+    <div class="backtests">
+    <section>
     <h2>Formula Backtest</h2>
-    <div class="table-wrap">
-      <table>
+    <div class="table-wrap" tabindex="0" role="region" aria-label="Formula Backtest">
+      <table class="formula-table">
         <thead><tr><th>Formula</th><th>Weights</th><th>LogLoss</th><th>Win Acc</th><th>GD Corr</th><th>Scale</th></tr></thead>
         <tbody><tr><td>Player only</td><td>1*playerOverall</td><td>0.5892</td><td>68.8%</td><td>0.445</td><td>1.00</td></tr>
 <tr><td>Slot only</td><td>1*slotRank</td><td>0.6005</td><td>68.2%</td><td>0.419</td><td>1.00</td></tr>
@@ -57,8 +72,10 @@
       </table>
     </div>
 
+    </section>
+    <section>
     <h2>Single Component Backtest</h2>
-    <div class="table-wrap">
+    <div class="table-wrap" tabindex="0" role="region" aria-label="Single Component Backtest">
       <table>
         <thead><tr><th>Component</th><th>Win Acc</th><th>GD Corr</th><th>Mean Abs Diff</th></tr></thead>
         <tbody><tr><td>slotRank</td><td>69.1%</td><td>0.419</td><td>26.72</td></tr>
@@ -71,8 +88,11 @@
       </table>
     </div>
 
+    </section>
+    </div>
+
     <h2>Top TeamPower Samples</h2>
-    <div class="table-wrap">
+    <div class="table-wrap" tabindex="0" role="region" aria-label="Top TeamPower Samples">
       <table>
         <thead><tr><th>#</th><th>Season</th><th>World</th><th>Team</th><th>Power</th><th>Matches</th><th>Formation</th><th>Player</th><th>Slot</th><th>Floor</th><th>Form</th></tr></thead>
         <tbody><tr><td>1</td><td>2623</td><td>12</td><td>まるちゃんFC</td><td class='strong'>78.2</td><td>7</td><td>バイエルン 2000-01</td><td>67.8</td><td>86.9</td><td>60.6</td><td>2.961</td></tr>

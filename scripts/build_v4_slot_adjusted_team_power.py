@@ -1090,6 +1090,17 @@ def render_report(metrics: Mapping[str, float], holdout: Sequence[Mapping[str, f
     .metric span {{ display: block; font-size: 11px; color: #667085; }}
     .metric strong {{ display: block; margin-top: 4px; font-size: 18px; }}
     code {{ background: #eef1f5; border-radius: 4px; padding: 1px 4px; }}
+    body {{ margin: clamp(10px, 3vw, 20px); }}
+    section {{ padding: clamp(9px, 2vw, 16px); }}
+    th, td {{ padding-inline: clamp(4px, 1.3vw, 8px); overflow-wrap: anywhere; }}
+    th, td:not(:first-child) {{ white-space: nowrap; }}
+    .grid {{ grid-template-columns: repeat(auto-fit, minmax(min(100%, 124px), 1fr)); }}
+    @media (min-width: 940px) {{
+      main {{ display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; }}
+      main > * {{ grid-column: 1 / -1; margin-block: 0; }}
+      main > section:nth-of-type(-n + 2) {{ grid-column: auto; }}
+      .grid {{ grid-template-columns: repeat(2, minmax(0, 1fr)); }}
+    }}
   </style>
 </head>
 <body>
