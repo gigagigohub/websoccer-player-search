@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T23:45:08+09:00",
-  "standingsCapturedAt": "2027-01-01T23:15:34+09:00",
-  "resultCapturedAt": "2027-01-01T23:45:08+09:00",
-  "targetSlot": "2027-01-02T00:00:00+09:00",
+  "generatedAt": "2027-01-02T11:45:08+09:00",
+  "standingsCapturedAt": "2027-01-02T11:15:18+09:00",
+  "resultCapturedAt": "2027-01-02T11:45:08+09:00",
+  "targetSlot": "2027-01-02T12:00:00+09:00",
   "source": {
     "worldId": 20,
     "season": 2658
@@ -27,7 +27,7 @@
       "managedKeys": [
         "W"
       ],
-      "targetMatchday": 25,
+      "targetMatchday": 26,
       "resultAdjusted": true,
       "rows": [
         {
@@ -37,13 +37,13 @@
           "teamName": "Wheyプロテンイ",
           "managedKey": "W",
           "isOwnTeam": false,
-          "wins": 23,
+          "wins": 24,
           "draws": 2,
           "losses": 0,
-          "goalsFor": 80,
+          "goalsFor": 83,
           "goalsAgainst": 8,
-          "goalDifference": 72,
-          "points": 71
+          "goalDifference": 75,
+          "points": 74
         },
         {
           "rank": 2,
@@ -52,42 +52,42 @@
           "teamName": "指を挟む恐れあり",
           "managedKey": "",
           "isOwnTeam": false,
-          "wins": 22,
+          "wins": 23,
           "draws": 1,
           "losses": 2,
-          "goalsFor": 88,
+          "goalsFor": 92,
           "goalsAgainst": 13,
-          "goalDifference": 75,
-          "points": 67
+          "goalDifference": 79,
+          "points": 70
         },
         {
           "rank": 3,
-          "previousRank": 4,
-          "rankChange": 1,
+          "previousRank": 3,
+          "rankChange": 0,
           "teamName": "BLUEトゥース",
           "managedKey": "",
           "isOwnTeam": false,
-          "wins": 21,
+          "wins": 22,
           "draws": 0,
           "losses": 4,
-          "goalsFor": 82,
-          "goalsAgainst": 17,
-          "goalDifference": 65,
-          "points": 63
+          "goalsFor": 85,
+          "goalsAgainst": 19,
+          "goalDifference": 66,
+          "points": 66
         },
         {
           "rank": 4,
-          "previousRank": 3,
-          "rankChange": -1,
+          "previousRank": 4,
+          "rankChange": 0,
           "teamName": "ラパヌイ",
           "managedKey": "",
           "isOwnTeam": false,
           "wins": 20,
           "draws": 1,
-          "losses": 4,
-          "goalsFor": 80,
-          "goalsAgainst": 23,
-          "goalDifference": 57,
+          "losses": 5,
+          "goalsFor": 82,
+          "goalsAgainst": 26,
+          "goalDifference": 56,
           "points": 61
         },
         {
@@ -97,13 +97,13 @@
           "teamName": "栄町FC",
           "managedKey": "",
           "isOwnTeam": false,
-          "wins": 18,
+          "wins": 19,
           "draws": 2,
           "losses": 5,
-          "goalsFor": 80,
+          "goalsFor": 83,
           "goalsAgainst": 21,
-          "goalDifference": 59,
-          "points": 56
+          "goalDifference": 62,
+          "points": 59
         },
         {
           "rank": 6,
@@ -114,10 +114,10 @@
           "isOwnTeam": false,
           "wins": 16,
           "draws": 1,
-          "losses": 8,
-          "goalsFor": 60,
-          "goalsAgainst": 33,
-          "goalDifference": 27,
+          "losses": 9,
+          "goalsFor": 61,
+          "goalsAgainst": 36,
+          "goalDifference": 25,
           "points": 49
         },
         {
@@ -127,13 +127,13 @@
           "teamName": "InterMilan",
           "managedKey": "",
           "isOwnTeam": false,
-          "wins": 14,
+          "wins": 15,
           "draws": 2,
           "losses": 9,
-          "goalsFor": 56,
-          "goalsAgainst": 41,
-          "goalDifference": 15,
-          "points": 44
+          "goalsFor": 59,
+          "goalsAgainst": 42,
+          "goalDifference": 17,
+          "points": 47
         },
         {
           "rank": 8,
@@ -144,10 +144,10 @@
           "isOwnTeam": false,
           "wins": 14,
           "draws": 1,
-          "losses": 10,
+          "losses": 11,
           "goalsFor": 67,
-          "goalsAgainst": 46,
-          "goalDifference": 21,
+          "goalsAgainst": 49,
+          "goalDifference": 18,
           "points": 43
         },
         {
@@ -159,41 +159,41 @@
           "isOwnTeam": false,
           "wins": 10,
           "draws": 1,
-          "losses": 14,
+          "losses": 15,
           "goalsFor": 26,
-          "goalsAgainst": 39,
-          "goalDifference": -13,
+          "goalsAgainst": 43,
+          "goalDifference": -17,
           "points": 31
         },
         {
           "rank": 10,
-          "previousRank": 11,
-          "rankChange": 1,
+          "previousRank": 10,
+          "rankChange": 0,
           "teamName": "らちらた",
           "managedKey": "",
           "isOwnTeam": false,
           "wins": 9,
-          "draws": 2,
+          "draws": 3,
           "losses": 14,
-          "goalsFor": 32,
-          "goalsAgainst": 49,
+          "goalsFor": 33,
+          "goalsAgainst": 50,
           "goalDifference": -17,
-          "points": 29
+          "points": 30
         },
         {
           "rank": 11,
-          "previousRank": 10,
-          "rankChange": -1,
+          "previousRank": 11,
+          "rankChange": 0,
           "teamName": "はそり",
           "managedKey": "",
           "isOwnTeam": false,
-          "wins": 8,
+          "wins": 9,
           "draws": 3,
           "losses": 14,
-          "goalsFor": 21,
-          "goalsAgainst": 42,
-          "goalDifference": -21,
-          "points": 27
+          "goalsFor": 24,
+          "goalsAgainst": 43,
+          "goalDifference": -19,
+          "points": 30
         },
         {
           "rank": 12,
@@ -203,12 +203,12 @@
           "managedKey": "",
           "isOwnTeam": false,
           "wins": 6,
-          "draws": 3,
+          "draws": 4,
           "losses": 16,
-          "goalsFor": 29,
-          "goalsAgainst": 61,
+          "goalsFor": 30,
+          "goalsAgainst": 62,
           "goalDifference": -32,
-          "points": 21
+          "points": 22
         },
         {
           "rank": 13,
@@ -219,10 +219,10 @@
           "isOwnTeam": false,
           "wins": 4,
           "draws": 0,
-          "losses": 21,
-          "goalsFor": 16,
-          "goalsAgainst": 74,
-          "goalDifference": -58,
+          "losses": 22,
+          "goalsFor": 17,
+          "goalsAgainst": 77,
+          "goalDifference": -60,
           "points": 12
         },
         {
@@ -232,13 +232,13 @@
           "teamName": "jdmx",
           "managedKey": "",
           "isOwnTeam": false,
-          "wins": 3,
+          "wins": 4,
           "draws": 0,
           "losses": 22,
-          "goalsFor": 8,
+          "goalsFor": 11,
           "goalsAgainst": 83,
-          "goalDifference": -75,
-          "points": 9
+          "goalDifference": -72,
+          "points": 12
         },
         {
           "rank": 15,
@@ -249,10 +249,10 @@
           "isOwnTeam": false,
           "wins": 1,
           "draws": 2,
-          "losses": 22,
+          "losses": 23,
           "goalsFor": 4,
-          "goalsAgainst": 87,
-          "goalDifference": -83,
+          "goalsAgainst": 90,
+          "goalDifference": -86,
           "points": 5
         },
         {
@@ -264,10 +264,10 @@
           "isOwnTeam": false,
           "wins": 0,
           "draws": 1,
-          "losses": 24,
+          "losses": 25,
           "goalsFor": 2,
-          "goalsAgainst": 94,
-          "goalDifference": -92,
+          "goalsAgainst": 97,
+          "goalDifference": -95,
           "points": 1
         }
       ]
@@ -281,7 +281,7 @@
         "J",
         "V"
       ],
-      "targetMatchday": 25,
+      "targetMatchday": 26,
       "resultAdjusted": true,
       "rows": [
         {
@@ -291,13 +291,13 @@
           "teamName": "ジェフフ",
           "managedKey": "J",
           "isOwnTeam": false,
-          "wins": 24,
+          "wins": 25,
           "draws": 0,
           "losses": 1,
-          "goalsFor": 101,
+          "goalsFor": 106,
           "goalsAgainst": 6,
-          "goalDifference": 95,
-          "points": 72
+          "goalDifference": 100,
+          "points": 75
         },
         {
           "rank": 2,
@@ -306,13 +306,13 @@
           "teamName": "AEF千葉",
           "managedKey": "",
           "isOwnTeam": false,
-          "wins": 22,
+          "wins": 23,
           "draws": 0,
           "losses": 3,
-          "goalsFor": 81,
+          "goalsFor": 85,
           "goalsAgainst": 11,
-          "goalDifference": 70,
-          "points": 66
+          "goalDifference": 74,
+          "points": 69
         },
         {
           "rank": 3,
@@ -321,13 +321,13 @@
           "teamName": "バナナでバナナです",
           "managedKey": "V",
           "isOwnTeam": false,
-          "wins": 21,
+          "wins": 22,
           "draws": 2,
           "losses": 2,
-          "goalsFor": 65,
+          "goalsFor": 70,
           "goalsAgainst": 9,
-          "goalDifference": 56,
-          "points": 65
+          "goalDifference": 61,
+          "points": 68
         },
         {
           "rank": 4,
@@ -336,13 +336,13 @@
           "teamName": "にかつだまてかな",
           "managedKey": "",
           "isOwnTeam": false,
-          "wins": 20,
+          "wins": 21,
           "draws": 2,
           "losses": 3,
-          "goalsFor": 52,
+          "goalsFor": 54,
           "goalsAgainst": 8,
-          "goalDifference": 44,
-          "points": 62
+          "goalDifference": 46,
+          "points": 65
         },
         {
           "rank": 5,
@@ -351,13 +351,13 @@
           "teamName": "FCサロン",
           "managedKey": "",
           "isOwnTeam": false,
-          "wins": 19,
+          "wins": 20,
           "draws": 0,
           "losses": 6,
-          "goalsFor": 69,
-          "goalsAgainst": 20,
-          "goalDifference": 49,
-          "points": 57
+          "goalsFor": 73,
+          "goalsAgainst": 22,
+          "goalDifference": 51,
+          "points": 60
         },
         {
           "rank": 6,
@@ -368,10 +368,10 @@
           "isOwnTeam": false,
           "wins": 16,
           "draws": 1,
-          "losses": 8,
-          "goalsFor": 47,
-          "goalsAgainst": 26,
-          "goalDifference": 21,
+          "losses": 9,
+          "goalsFor": 49,
+          "goalsAgainst": 30,
+          "goalDifference": 19,
           "points": 49
         },
         {
@@ -382,42 +382,42 @@
           "managedKey": "",
           "isOwnTeam": false,
           "wins": 12,
-          "draws": 3,
+          "draws": 4,
           "losses": 10,
           "goalsFor": 42,
           "goalsAgainst": 37,
           "goalDifference": 5,
-          "points": 39
+          "points": 40
         },
         {
           "rank": 8,
           "previousRank": 9,
           "rankChange": 1,
-          "teamName": "やふゆ",
+          "teamName": "はあはたら",
           "managedKey": "",
           "isOwnTeam": false,
-          "wins": 11,
-          "draws": 3,
-          "losses": 11,
-          "goalsFor": 42,
-          "goalsAgainst": 42,
-          "goalDifference": 0,
-          "points": 36
+          "wins": 12,
+          "draws": 1,
+          "losses": 13,
+          "goalsFor": 51,
+          "goalsAgainst": 40,
+          "goalDifference": 11,
+          "points": 37
         },
         {
           "rank": 9,
           "previousRank": 8,
           "rankChange": -1,
-          "teamName": "はあはたら",
+          "teamName": "やふゆ",
           "managedKey": "",
           "isOwnTeam": false,
           "wins": 11,
-          "draws": 1,
-          "losses": 13,
-          "goalsFor": 46,
-          "goalsAgainst": 40,
-          "goalDifference": 6,
-          "points": 34
+          "draws": 4,
+          "losses": 11,
+          "goalsFor": 42,
+          "goalsAgainst": 42,
+          "goalDifference": 0,
+          "points": 37
         },
         {
           "rank": 10,
@@ -426,13 +426,13 @@
           "teamName": "はこ」ら",
           "managedKey": "",
           "isOwnTeam": false,
-          "wins": 10,
+          "wins": 11,
           "draws": 3,
           "losses": 12,
-          "goalsFor": 23,
-          "goalsAgainst": 45,
-          "goalDifference": -22,
-          "points": 33
+          "goalsFor": 26,
+          "goalsAgainst": 46,
+          "goalDifference": -20,
+          "points": 36
         },
         {
           "rank": 11,
@@ -443,10 +443,10 @@
           "isOwnTeam": false,
           "wins": 8,
           "draws": 2,
-          "losses": 15,
+          "losses": 16,
           "goalsFor": 37,
-          "goalsAgainst": 58,
-          "goalDifference": -21,
+          "goalsAgainst": 60,
+          "goalDifference": -23,
           "points": 26
         },
         {
@@ -458,10 +458,10 @@
           "isOwnTeam": false,
           "wins": 5,
           "draws": 1,
-          "losses": 19,
-          "goalsFor": 11,
-          "goalsAgainst": 52,
-          "goalDifference": -41,
+          "losses": 20,
+          "goalsFor": 12,
+          "goalsAgainst": 55,
+          "goalDifference": -43,
           "points": 16
         },
         {
@@ -473,10 +473,10 @@
           "isOwnTeam": false,
           "wins": 5,
           "draws": 1,
-          "losses": 19,
+          "losses": 20,
           "goalsFor": 14,
-          "goalsAgainst": 68,
-          "goalDifference": -54,
+          "goalsAgainst": 72,
+          "goalDifference": -58,
           "points": 16
         },
         {
@@ -488,10 +488,10 @@
           "isOwnTeam": false,
           "wins": 3,
           "draws": 1,
-          "losses": 21,
+          "losses": 22,
           "goalsFor": 11,
-          "goalsAgainst": 72,
-          "goalDifference": -61,
+          "goalsAgainst": 77,
+          "goalDifference": -66,
           "points": 10
         },
         {
@@ -503,10 +503,10 @@
           "isOwnTeam": false,
           "wins": 2,
           "draws": 2,
-          "losses": 21,
+          "losses": 22,
           "goalsFor": 7,
-          "goalsAgainst": 78,
-          "goalDifference": -71,
+          "goalsAgainst": 83,
+          "goalDifference": -76,
           "points": 8
         },
         {
@@ -518,10 +518,10 @@
           "isOwnTeam": false,
           "wins": 0,
           "draws": 0,
-          "losses": 25,
+          "losses": 26,
           "goalsFor": 3,
-          "goalsAgainst": 79,
-          "goalDifference": -76,
+          "goalsAgainst": 84,
+          "goalDifference": -81,
           "points": 0
         }
       ]
@@ -535,7 +535,7 @@
         "K",
         "S"
       ],
-      "targetMatchday": 25,
+      "targetMatchday": 26,
       "resultAdjusted": true,
       "rows": [
         {
@@ -545,13 +545,13 @@
           "teamName": "FCコウシダ",
           "managedKey": "",
           "isOwnTeam": false,
-          "wins": 23,
+          "wins": 24,
           "draws": 1,
           "losses": 1,
-          "goalsFor": 88,
-          "goalsAgainst": 30,
-          "goalDifference": 58,
-          "points": 70
+          "goalsFor": 92,
+          "goalsAgainst": 32,
+          "goalDifference": 60,
+          "points": 73
         },
         {
           "rank": 2,
@@ -560,13 +560,13 @@
           "teamName": "金田一んげ剛毛くん",
           "managedKey": "K",
           "isOwnTeam": false,
-          "wins": 21,
+          "wins": 22,
           "draws": 0,
           "losses": 4,
-          "goalsFor": 76,
-          "goalsAgainst": 13,
-          "goalDifference": 63,
-          "points": 63
+          "goalsFor": 79,
+          "goalsAgainst": 14,
+          "goalDifference": 65,
+          "points": 66
         },
         {
           "rank": 3,
@@ -575,13 +575,13 @@
           "teamName": "すかしっぺヘイパ",
           "managedKey": "S",
           "isOwnTeam": false,
-          "wins": 19,
+          "wins": 20,
           "draws": 4,
           "losses": 2,
-          "goalsFor": 77,
+          "goalsFor": 82,
           "goalsAgainst": 28,
-          "goalDifference": 49,
-          "points": 61
+          "goalDifference": 54,
+          "points": 64
         },
         {
           "rank": 4,
@@ -590,43 +590,43 @@
           "teamName": "ACモナカ",
           "managedKey": "",
           "isOwnTeam": false,
-          "wins": 18,
+          "wins": 19,
           "draws": 2,
           "losses": 5,
-          "goalsFor": 71,
-          "goalsAgainst": 19,
-          "goalDifference": 52,
-          "points": 56
+          "goalsFor": 78,
+          "goalsAgainst": 20,
+          "goalDifference": 58,
+          "points": 59
         },
         {
           "rank": 5,
-          "previousRank": 6,
-          "rankChange": 1,
+          "previousRank": 5,
+          "rankChange": 0,
           "teamName": "アーセナル",
           "managedKey": "",
           "isOwnTeam": false,
           "wins": 18,
-          "draws": 0,
+          "draws": 1,
           "losses": 7,
-          "goalsFor": 48,
-          "goalsAgainst": 19,
+          "goalsFor": 49,
+          "goalsAgainst": 20,
           "goalDifference": 29,
-          "points": 54
+          "points": 55
         },
         {
           "rank": 6,
-          "previousRank": 5,
-          "rankChange": -1,
+          "previousRank": 6,
+          "rankChange": 0,
           "teamName": "Mr.14",
           "managedKey": "",
           "isOwnTeam": false,
           "wins": 17,
-          "draws": 0,
+          "draws": 1,
           "losses": 8,
-          "goalsFor": 61,
-          "goalsAgainst": 32,
+          "goalsFor": 62,
+          "goalsAgainst": 33,
           "goalDifference": 29,
-          "points": 51
+          "points": 52
         },
         {
           "rank": 7,
@@ -635,13 +635,13 @@
           "teamName": "すぽると",
           "managedKey": "",
           "isOwnTeam": false,
-          "wins": 13,
+          "wins": 14,
           "draws": 3,
           "losses": 9,
-          "goalsFor": 68,
+          "goalsFor": 73,
           "goalsAgainst": 43,
-          "goalDifference": 25,
-          "points": 42
+          "goalDifference": 30,
+          "points": 45
         },
         {
           "rank": 8,
@@ -650,13 +650,13 @@
           "teamName": "NewJeans",
           "managedKey": "",
           "isOwnTeam": false,
-          "wins": 11,
+          "wins": 12,
           "draws": 5,
           "losses": 9,
-          "goalsFor": 47,
+          "goalsFor": 51,
           "goalsAgainst": 40,
-          "goalDifference": 7,
-          "points": 38
+          "goalDifference": 11,
+          "points": 41
         },
         {
           "rank": 9,
@@ -667,10 +667,10 @@
           "isOwnTeam": false,
           "wins": 10,
           "draws": 5,
-          "losses": 10,
-          "goalsFor": 50,
-          "goalsAgainst": 47,
-          "goalDifference": 3,
+          "losses": 11,
+          "goalsFor": 52,
+          "goalsAgainst": 51,
+          "goalDifference": 1,
           "points": 35
         },
         {
@@ -682,10 +682,10 @@
           "isOwnTeam": false,
           "wins": 9,
           "draws": 2,
-          "losses": 14,
+          "losses": 15,
           "goalsFor": 29,
-          "goalsAgainst": 51,
-          "goalDifference": -22,
+          "goalsAgainst": 56,
+          "goalDifference": -27,
           "points": 29
         },
         {
@@ -697,10 +697,10 @@
           "isOwnTeam": false,
           "wins": 8,
           "draws": 2,
-          "losses": 15,
-          "goalsFor": 26,
-          "goalsAgainst": 51,
-          "goalDifference": -25,
+          "losses": 16,
+          "goalsFor": 27,
+          "goalsAgainst": 54,
+          "goalDifference": -27,
           "points": 26
         },
         {
@@ -710,13 +710,13 @@
           "teamName": "ACファーレンハイト",
           "managedKey": "",
           "isOwnTeam": false,
-          "wins": 7,
+          "wins": 8,
           "draws": 1,
           "losses": 17,
-          "goalsFor": 20,
+          "goalsFor": 23,
           "goalsAgainst": 53,
-          "goalDifference": -33,
-          "points": 22
+          "goalDifference": -30,
+          "points": 25
         },
         {
           "rank": 13,
@@ -727,10 +727,10 @@
           "isOwnTeam": false,
           "wins": 3,
           "draws": 5,
-          "losses": 17,
-          "goalsFor": 13,
-          "goalsAgainst": 61,
-          "goalDifference": -48,
+          "losses": 18,
+          "goalsFor": 14,
+          "goalsAgainst": 68,
+          "goalDifference": -54,
           "points": 14
         },
         {
@@ -742,10 +742,10 @@
           "isOwnTeam": false,
           "wins": 2,
           "draws": 3,
-          "losses": 20,
+          "losses": 21,
           "goalsFor": 12,
-          "goalsAgainst": 69,
-          "goalDifference": -57,
+          "goalsAgainst": 74,
+          "goalDifference": -62,
           "points": 9
         },
         {
@@ -757,10 +757,10 @@
           "isOwnTeam": false,
           "wins": 2,
           "draws": 2,
-          "losses": 21,
+          "losses": 22,
           "goalsFor": 6,
-          "goalsAgainst": 67,
-          "goalDifference": -61,
+          "goalsAgainst": 71,
+          "goalDifference": -65,
           "points": 8
         },
         {
@@ -772,10 +772,10 @@
           "isOwnTeam": false,
           "wins": 0,
           "draws": 3,
-          "losses": 22,
+          "losses": 23,
           "goalsFor": 0,
-          "goalsAgainst": 69,
-          "goalDifference": -69,
+          "goalsAgainst": 72,
+          "goalDifference": -72,
           "points": 3
         }
       ]
@@ -788,7 +788,7 @@
       "managedKeys": [
         "T"
       ],
-      "targetMatchday": 25,
+      "targetMatchday": 26,
       "resultAdjusted": true,
       "rows": [
         {
@@ -798,13 +798,13 @@
           "teamName": "大分トリニータ",
           "managedKey": "",
           "isOwnTeam": false,
-          "wins": 24,
+          "wins": 25,
           "draws": 0,
           "losses": 1,
-          "goalsFor": 84,
+          "goalsFor": 89,
           "goalsAgainst": 8,
-          "goalDifference": 76,
-          "points": 72
+          "goalDifference": 81,
+          "points": 75
         },
         {
           "rank": 2,
@@ -813,13 +813,13 @@
           "teamName": "ー本糞SP",
           "managedKey": "",
           "isOwnTeam": false,
-          "wins": 23,
+          "wins": 24,
           "draws": 1,
           "losses": 1,
-          "goalsFor": 78,
-          "goalsAgainst": 7,
-          "goalDifference": 71,
-          "points": 70
+          "goalsFor": 84,
+          "goalsAgainst": 8,
+          "goalDifference": 76,
+          "points": 73
         },
         {
           "rank": 3,
@@ -828,13 +828,13 @@
           "teamName": "立松ブラウン",
           "managedKey": "T",
           "isOwnTeam": false,
-          "wins": 22,
+          "wins": 23,
           "draws": 1,
           "losses": 2,
-          "goalsFor": 84,
+          "goalsFor": 89,
           "goalsAgainst": 16,
-          "goalDifference": 68,
-          "points": 67
+          "goalDifference": 73,
+          "points": 70
         },
         {
           "rank": 4,
@@ -843,13 +843,13 @@
           "teamName": "昆布 2007",
           "managedKey": "",
           "isOwnTeam": false,
-          "wins": 18,
+          "wins": 19,
           "draws": 1,
           "losses": 6,
-          "goalsFor": 75,
+          "goalsFor": 78,
           "goalsAgainst": 23,
-          "goalDifference": 52,
-          "points": 55
+          "goalDifference": 55,
+          "points": 58
         },
         {
           "rank": 5,
@@ -858,13 +858,13 @@
           "teamName": "FCひよこ",
           "managedKey": "",
           "isOwnTeam": false,
-          "wins": 17,
+          "wins": 18,
           "draws": 0,
           "losses": 8,
-          "goalsFor": 75,
+          "goalsFor": 78,
           "goalsAgainst": 30,
-          "goalDifference": 45,
-          "points": 51
+          "goalDifference": 48,
+          "points": 54
         },
         {
           "rank": 6,
@@ -875,10 +875,10 @@
           "isOwnTeam": false,
           "wins": 15,
           "draws": 2,
-          "losses": 8,
+          "losses": 9,
           "goalsFor": 79,
-          "goalsAgainst": 43,
-          "goalDifference": 36,
+          "goalsAgainst": 48,
+          "goalDifference": 31,
           "points": 47
         },
         {
@@ -890,10 +890,10 @@
           "isOwnTeam": false,
           "wins": 15,
           "draws": 1,
-          "losses": 9,
+          "losses": 10,
           "goalsFor": 54,
-          "goalsAgainst": 40,
-          "goalDifference": 14,
+          "goalsAgainst": 43,
+          "goalDifference": 11,
           "points": 46
         },
         {
@@ -905,10 +905,10 @@
           "isOwnTeam": false,
           "wins": 13,
           "draws": 3,
-          "losses": 9,
-          "goalsFor": 57,
-          "goalsAgainst": 51,
-          "goalDifference": 6,
+          "losses": 10,
+          "goalsFor": 58,
+          "goalsAgainst": 57,
+          "goalDifference": 1,
           "points": 42
         },
         {
@@ -919,12 +919,12 @@
           "managedKey": "",
           "isOwnTeam": false,
           "wins": 11,
-          "draws": 3,
+          "draws": 4,
           "losses": 11,
-          "goalsFor": 47,
-          "goalsAgainst": 41,
+          "goalsFor": 50,
+          "goalsAgainst": 44,
           "goalDifference": 6,
-          "points": 36
+          "points": 37
         },
         {
           "rank": 10,
@@ -934,12 +934,12 @@
           "managedKey": "",
           "isOwnTeam": false,
           "wins": 6,
-          "draws": 8,
+          "draws": 9,
           "losses": 11,
-          "goalsFor": 38,
-          "goalsAgainst": 61,
+          "goalsFor": 41,
+          "goalsAgainst": 64,
           "goalDifference": -23,
-          "points": 26
+          "points": 27
         },
         {
           "rank": 11,
@@ -950,10 +950,10 @@
           "isOwnTeam": false,
           "wins": 7,
           "draws": 2,
-          "losses": 16,
+          "losses": 17,
           "goalsFor": 31,
-          "goalsAgainst": 63,
-          "goalDifference": -32,
+          "goalsAgainst": 68,
+          "goalDifference": -37,
           "points": 23
         },
         {
@@ -963,43 +963,43 @@
           "teamName": "なはやら",
           "managedKey": "",
           "isOwnTeam": false,
-          "wins": 4,
+          "wins": 5,
           "draws": 3,
           "losses": 18,
-          "goalsFor": 20,
+          "goalsFor": 22,
           "goalsAgainst": 63,
-          "goalDifference": -43,
-          "points": 15
+          "goalDifference": -41,
+          "points": 18
         },
         {
           "rank": 13,
+          "previousRank": 14,
+          "rankChange": 1,
+          "teamName": "チャーハン",
+          "managedKey": "",
+          "isOwnTeam": false,
+          "wins": 4,
+          "draws": 3,
+          "losses": 19,
+          "goalsFor": 21,
+          "goalsAgainst": 77,
+          "goalDifference": -56,
+          "points": 15
+        },
+        {
+          "rank": 14,
           "previousRank": 13,
-          "rankChange": 0,
+          "rankChange": -1,
           "teamName": "あんぼち",
           "managedKey": "",
           "isOwnTeam": false,
           "wins": 3,
           "draws": 5,
-          "losses": 17,
+          "losses": 18,
           "goalsFor": 21,
-          "goalsAgainst": 75,
-          "goalDifference": -54,
+          "goalsAgainst": 78,
+          "goalDifference": -57,
           "points": 14
-        },
-        {
-          "rank": 14,
-          "previousRank": 14,
-          "rankChange": 0,
-          "teamName": "チャーハン",
-          "managedKey": "",
-          "isOwnTeam": false,
-          "wins": 3,
-          "draws": 3,
-          "losses": 19,
-          "goalsFor": 18,
-          "goalsAgainst": 76,
-          "goalDifference": -58,
-          "points": 12
         },
         {
           "rank": 15,
@@ -1010,10 +1010,10 @@
           "isOwnTeam": false,
           "wins": 1,
           "draws": 2,
-          "losses": 22,
-          "goalsFor": 16,
-          "goalsAgainst": 103,
-          "goalDifference": -87,
+          "losses": 23,
+          "goalsFor": 17,
+          "goalsAgainst": 106,
+          "goalDifference": -89,
           "points": 5
         },
         {
@@ -1025,10 +1025,10 @@
           "isOwnTeam": false,
           "wins": 0,
           "draws": 1,
-          "losses": 24,
+          "losses": 25,
           "goalsFor": 4,
-          "goalsAgainst": 81,
-          "goalDifference": -77,
+          "goalsAgainst": 83,
+          "goalDifference": -79,
           "points": 1
         }
       ]
@@ -1041,7 +1041,7 @@
       "managedKeys": [
         "F"
       ],
-      "targetMatchday": 25,
+      "targetMatchday": 26,
       "resultAdjusted": true,
       "rows": [
         {
@@ -1051,13 +1051,13 @@
           "teamName": "ふくひで手掴みFC",
           "managedKey": "F",
           "isOwnTeam": false,
-          "wins": 25,
+          "wins": 26,
           "draws": 0,
           "losses": 0,
-          "goalsFor": 101,
+          "goalsFor": 108,
           "goalsAgainst": 2,
-          "goalDifference": 99,
-          "points": 75
+          "goalDifference": 106,
+          "points": 78
         },
         {
           "rank": 2,
@@ -1067,12 +1067,12 @@
           "managedKey": "",
           "isOwnTeam": false,
           "wins": 22,
-          "draws": 1,
+          "draws": 2,
           "losses": 2,
           "goalsFor": 75,
           "goalsAgainst": 7,
           "goalDifference": 68,
-          "points": 67
+          "points": 68
         },
         {
           "rank": 3,
@@ -1081,13 +1081,13 @@
           "teamName": "カイザース",
           "managedKey": "",
           "isOwnTeam": false,
-          "wins": 21,
+          "wins": 22,
           "draws": 0,
           "losses": 4,
-          "goalsFor": 81,
+          "goalsFor": 84,
           "goalsAgainst": 18,
-          "goalDifference": 63,
-          "points": 63
+          "goalDifference": 66,
+          "points": 66
         },
         {
           "rank": 4,
@@ -1096,13 +1096,13 @@
           "teamName": "よいち茉莉花",
           "managedKey": "",
           "isOwnTeam": false,
-          "wins": 18,
+          "wins": 19,
           "draws": 3,
           "losses": 4,
-          "goalsFor": 47,
+          "goalsFor": 50,
           "goalsAgainst": 16,
-          "goalDifference": 31,
-          "points": 57
+          "goalDifference": 34,
+          "points": 60
         },
         {
           "rank": 5,
@@ -1112,12 +1112,12 @@
           "managedKey": "",
           "isOwnTeam": false,
           "wins": 15,
-          "draws": 5,
+          "draws": 6,
           "losses": 5,
           "goalsFor": 45,
           "goalsAgainst": 12,
           "goalDifference": 33,
-          "points": 50
+          "points": 51
         },
         {
           "rank": 6,
@@ -1128,10 +1128,10 @@
           "isOwnTeam": false,
           "wins": 16,
           "draws": 0,
-          "losses": 9,
+          "losses": 10,
           "goalsFor": 45,
-          "goalsAgainst": 33,
-          "goalDifference": 12,
+          "goalsAgainst": 35,
+          "goalDifference": 10,
           "points": 48
         },
         {
@@ -1141,13 +1141,13 @@
           "teamName": "はじめまして",
           "managedKey": "",
           "isOwnTeam": false,
-          "wins": 14,
+          "wins": 15,
           "draws": 2,
           "losses": 9,
-          "goalsFor": 45,
+          "goalsFor": 47,
           "goalsAgainst": 31,
-          "goalDifference": 14,
-          "points": 44
+          "goalDifference": 16,
+          "points": 47
         },
         {
           "rank": 8,
@@ -1156,13 +1156,13 @@
           "teamName": "なにてら",
           "managedKey": "",
           "isOwnTeam": false,
-          "wins": 14,
+          "wins": 15,
           "draws": 1,
           "losses": 10,
-          "goalsFor": 42,
+          "goalsFor": 43,
           "goalsAgainst": 34,
-          "goalDifference": 8,
-          "points": 43
+          "goalDifference": 9,
+          "points": 46
         },
         {
           "rank": 9,
@@ -1173,40 +1173,40 @@
           "isOwnTeam": false,
           "wins": 12,
           "draws": 1,
-          "losses": 12,
+          "losses": 13,
           "goalsFor": 33,
-          "goalsAgainst": 28,
-          "goalDifference": 5,
+          "goalsAgainst": 35,
+          "goalDifference": -2,
           "points": 37
         },
         {
           "rank": 10,
-          "previousRank": 11,
-          "rankChange": 1,
+          "previousRank": 10,
+          "rankChange": 0,
           "teamName": "ひあゆな",
           "managedKey": "",
           "isOwnTeam": false,
           "wins": 9,
           "draws": 2,
-          "losses": 14,
+          "losses": 15,
           "goalsFor": 35,
-          "goalsAgainst": 46,
-          "goalDifference": -11,
+          "goalsAgainst": 49,
+          "goalDifference": -14,
           "points": 29
         },
         {
           "rank": 11,
-          "previousRank": 10,
-          "rankChange": -1,
+          "previousRank": 11,
+          "rankChange": 0,
           "teamName": "やたら」",
           "managedKey": "",
           "isOwnTeam": false,
           "wins": 8,
           "draws": 3,
-          "losses": 14,
+          "losses": 15,
           "goalsFor": 27,
-          "goalsAgainst": 47,
-          "goalDifference": -20,
+          "goalsAgainst": 48,
+          "goalDifference": -21,
           "points": 27
         },
         {
@@ -1218,10 +1218,10 @@
           "isOwnTeam": false,
           "wins": 4,
           "draws": 1,
-          "losses": 20,
+          "losses": 21,
           "goalsFor": 11,
-          "goalsAgainst": 66,
-          "goalDifference": -55,
+          "goalsAgainst": 69,
+          "goalDifference": -58,
           "points": 13
         },
         {
@@ -1232,42 +1232,42 @@
           "managedKey": "",
           "isOwnTeam": false,
           "wins": 3,
-          "draws": 2,
+          "draws": 3,
           "losses": 20,
           "goalsFor": 4,
           "goalsAgainst": 51,
           "goalDifference": -47,
-          "points": 11
+          "points": 12
         },
         {
           "rank": 14,
+          "previousRank": 15,
+          "rankChange": 1,
+          "teamName": "にや」は",
+          "managedKey": "",
+          "isOwnTeam": false,
+          "wins": 3,
+          "draws": 3,
+          "losses": 20,
+          "goalsFor": 7,
+          "goalsAgainst": 67,
+          "goalDifference": -60,
+          "points": 12
+        },
+        {
+          "rank": 15,
           "previousRank": 14,
-          "rankChange": 0,
+          "rankChange": -1,
           "teamName": "最強さん",
           "managedKey": "",
           "isOwnTeam": false,
           "wins": 3,
-          "draws": 1,
+          "draws": 2,
           "losses": 21,
           "goalsFor": 13,
           "goalsAgainst": 89,
           "goalDifference": -76,
-          "points": 10
-        },
-        {
-          "rank": 15,
-          "previousRank": 15,
-          "rankChange": 0,
-          "teamName": "にや」は",
-          "managedKey": "",
-          "isOwnTeam": false,
-          "wins": 2,
-          "draws": 3,
-          "losses": 20,
-          "goalsFor": 4,
-          "goalsAgainst": 67,
-          "goalDifference": -63,
-          "points": 9
+          "points": 11
         },
         {
           "rank": 16,
@@ -1278,10 +1278,10 @@
           "isOwnTeam": false,
           "wins": 1,
           "draws": 1,
-          "losses": 23,
+          "losses": 24,
           "goalsFor": 9,
-          "goalsAgainst": 70,
-          "goalDifference": -61,
+          "goalsAgainst": 73,
+          "goalDifference": -64,
           "points": 4
         }
       ]
@@ -1295,7 +1295,7 @@
         "B",
         "R"
       ],
-      "targetMatchday": 25,
+      "targetMatchday": 26,
       "resultAdjusted": true,
       "rows": [
         {
@@ -1305,13 +1305,13 @@
           "teamName": "イタリアンサンドF",
           "managedKey": "",
           "isOwnTeam": true,
-          "wins": 25,
+          "wins": 26,
           "draws": 0,
           "losses": 0,
-          "goalsFor": 98,
+          "goalsFor": 105,
           "goalsAgainst": 4,
-          "goalDifference": 94,
-          "points": 75
+          "goalDifference": 101,
+          "points": 78
         },
         {
           "rank": 2,
@@ -1320,13 +1320,13 @@
           "teamName": "ベガルタシンキチU5",
           "managedKey": "B",
           "isOwnTeam": false,
-          "wins": 21,
+          "wins": 22,
           "draws": 1,
           "losses": 3,
-          "goalsFor": 88,
+          "goalsFor": 91,
           "goalsAgainst": 22,
-          "goalDifference": 66,
-          "points": 64
+          "goalDifference": 69,
+          "points": 67
         },
         {
           "rank": 3,
@@ -1337,10 +1337,10 @@
           "isOwnTeam": false,
           "wins": 20,
           "draws": 2,
-          "losses": 3,
+          "losses": 4,
           "goalsFor": 83,
-          "goalsAgainst": 20,
-          "goalDifference": 63,
+          "goalsAgainst": 27,
+          "goalDifference": 56,
           "points": 62
         },
         {
@@ -1350,13 +1350,13 @@
           "teamName": "Young",
           "managedKey": "",
           "isOwnTeam": false,
-          "wins": 19,
+          "wins": 20,
           "draws": 1,
           "losses": 5,
-          "goalsFor": 82,
-          "goalsAgainst": 23,
-          "goalDifference": 59,
-          "points": 58
+          "goalsFor": 85,
+          "goalsAgainst": 25,
+          "goalDifference": 60,
+          "points": 61
         },
         {
           "rank": 5,
@@ -1367,10 +1367,10 @@
           "isOwnTeam": false,
           "wins": 17,
           "draws": 0,
-          "losses": 8,
+          "losses": 9,
           "goalsFor": 55,
-          "goalsAgainst": 32,
-          "goalDifference": 23,
+          "goalsAgainst": 33,
+          "goalDifference": 22,
           "points": 51
         },
         {
@@ -1380,13 +1380,13 @@
           "teamName": "SAミラン",
           "managedKey": "",
           "isOwnTeam": false,
-          "wins": 14,
+          "wins": 15,
           "draws": 4,
           "losses": 7,
-          "goalsFor": 40,
+          "goalsFor": 41,
           "goalsAgainst": 25,
-          "goalDifference": 15,
-          "points": 46
+          "goalDifference": 16,
+          "points": 49
         },
         {
           "rank": 7,
@@ -1397,71 +1397,71 @@
           "isOwnTeam": false,
           "wins": 14,
           "draws": 3,
-          "losses": 8,
-          "goalsFor": 37,
-          "goalsAgainst": 19,
-          "goalDifference": 18,
+          "losses": 9,
+          "goalsFor": 39,
+          "goalsAgainst": 22,
+          "goalDifference": 17,
           "points": 45
         },
         {
           "rank": 8,
           "previousRank": 9,
           "rankChange": 1,
-          "teamName": "FC浦和武蔵小杉",
+          "teamName": "なわのCF",
           "managedKey": "",
           "isOwnTeam": false,
-          "wins": 13,
+          "wins": 14,
           "draws": 2,
           "losses": 10,
           "goalsFor": 49,
-          "goalsAgainst": 42,
-          "goalDifference": 7,
-          "points": 41
+          "goalsAgainst": 40,
+          "goalDifference": 9,
+          "points": 44
         },
         {
           "rank": 9,
           "previousRank": 8,
           "rankChange": -1,
-          "teamName": "なわのCF",
+          "teamName": "FC浦和武蔵小杉",
           "managedKey": "",
           "isOwnTeam": false,
           "wins": 13,
           "draws": 2,
-          "losses": 10,
-          "goalsFor": 45,
-          "goalsAgainst": 39,
-          "goalDifference": 6,
+          "losses": 11,
+          "goalsFor": 49,
+          "goalsAgainst": 45,
+          "goalDifference": 4,
           "points": 41
         },
         {
           "rank": 10,
+          "previousRank": 11,
+          "rankChange": 1,
+          "teamName": "そかなや",
+          "managedKey": "",
+          "isOwnTeam": false,
+          "wins": 10,
+          "draws": 1,
+          "losses": 15,
+          "goalsFor": 41,
+          "goalsAgainst": 63,
+          "goalDifference": -22,
+          "points": 31
+        },
+        {
+          "rank": 11,
           "previousRank": 10,
-          "rankChange": 0,
+          "rankChange": -1,
           "teamName": "なやなの",
           "managedKey": "",
           "isOwnTeam": false,
           "wins": 9,
-          "draws": 1,
+          "draws": 2,
           "losses": 15,
-          "goalsFor": 37,
-          "goalsAgainst": 54,
+          "goalsFor": 39,
+          "goalsAgainst": 56,
           "goalDifference": -17,
-          "points": 28
-        },
-        {
-          "rank": 11,
-          "previousRank": 11,
-          "rankChange": 0,
-          "teamName": "そかなや",
-          "managedKey": "",
-          "isOwnTeam": false,
-          "wins": 9,
-          "draws": 1,
-          "losses": 15,
-          "goalsFor": 37,
-          "goalsAgainst": 62,
-          "goalDifference": -25,
-          "points": 28
+          "points": 29
         },
         {
           "rank": 12,
@@ -1471,42 +1471,42 @@
           "managedKey": "",
           "isOwnTeam": false,
           "wins": 6,
-          "draws": 0,
+          "draws": 1,
           "losses": 19,
-          "goalsFor": 23,
-          "goalsAgainst": 75,
+          "goalsFor": 25,
+          "goalsAgainst": 77,
           "goalDifference": -52,
-          "points": 18
+          "points": 19
         },
         {
           "rank": 13,
           "previousRank": 14,
           "rankChange": 1,
-          "teamName": "あんぼち",
+          "teamName": "なふたや",
           "managedKey": "",
           "isOwnTeam": false,
           "wins": 3,
-          "draws": 3,
+          "draws": 4,
           "losses": 19,
-          "goalsFor": 15,
-          "goalsAgainst": 63,
-          "goalDifference": -48,
-          "points": 12
+          "goalsFor": 10,
+          "goalsAgainst": 70,
+          "goalDifference": -60,
+          "points": 13
         },
         {
           "rank": 14,
           "previousRank": 13,
           "rankChange": -1,
-          "teamName": "なふたや",
+          "teamName": "あんぼち",
           "managedKey": "",
           "isOwnTeam": false,
-          "wins": 2,
-          "draws": 4,
-          "losses": 19,
-          "goalsFor": 9,
-          "goalsAgainst": 70,
-          "goalDifference": -61,
-          "points": 10
+          "wins": 3,
+          "draws": 3,
+          "losses": 20,
+          "goalsFor": 16,
+          "goalsAgainst": 67,
+          "goalDifference": -51,
+          "points": 12
         },
         {
           "rank": 15,
@@ -1517,10 +1517,10 @@
           "isOwnTeam": false,
           "wins": 1,
           "draws": 3,
-          "losses": 21,
-          "goalsFor": 6,
-          "goalsAgainst": 69,
-          "goalDifference": -63,
+          "losses": 22,
+          "goalsFor": 7,
+          "goalsAgainst": 73,
+          "goalDifference": -66,
           "points": 6
         },
         {
@@ -1532,10 +1532,10 @@
           "isOwnTeam": false,
           "wins": 0,
           "draws": 1,
-          "losses": 24,
+          "losses": 25,
           "goalsFor": 3,
-          "goalsAgainst": 88,
-          "goalDifference": -85,
+          "goalsAgainst": 89,
+          "goalDifference": -86,
           "points": 1
         }
       ]
@@ -1549,7 +1549,7 @@
         "C",
         "U"
       ],
-      "targetMatchday": 25,
+      "targetMatchday": 26,
       "resultAdjusted": true,
       "rows": [
         {
@@ -1559,13 +1559,13 @@
           "teamName": "うしくんFC",
           "managedKey": "U",
           "isOwnTeam": false,
-          "wins": 23,
+          "wins": 24,
           "draws": 1,
           "losses": 1,
-          "goalsFor": 79,
+          "goalsFor": 81,
           "goalsAgainst": 18,
-          "goalDifference": 61,
-          "points": 70
+          "goalDifference": 63,
+          "points": 73
         },
         {
           "rank": 2,
@@ -1574,13 +1574,13 @@
           "teamName": "Chaud代表角田悠",
           "managedKey": "C",
           "isOwnTeam": false,
-          "wins": 22,
+          "wins": 23,
           "draws": 2,
           "losses": 1,
-          "goalsFor": 83,
-          "goalsAgainst": 12,
-          "goalDifference": 71,
-          "points": 68
+          "goalsFor": 86,
+          "goalsAgainst": 13,
+          "goalDifference": 73,
+          "points": 71
         },
         {
           "rank": 3,
@@ -1589,13 +1589,13 @@
           "teamName": "どんどん焼",
           "managedKey": "",
           "isOwnTeam": false,
-          "wins": 20,
+          "wins": 21,
           "draws": 3,
           "losses": 2,
-          "goalsFor": 71,
+          "goalsFor": 74,
           "goalsAgainst": 10,
-          "goalDifference": 61,
-          "points": 63
+          "goalDifference": 64,
+          "points": 66
         },
         {
           "rank": 4,
@@ -1606,10 +1606,10 @@
           "isOwnTeam": false,
           "wins": 18,
           "draws": 4,
-          "losses": 3,
-          "goalsFor": 79,
-          "goalsAgainst": 20,
-          "goalDifference": 59,
+          "losses": 4,
+          "goalsFor": 80,
+          "goalsAgainst": 23,
+          "goalDifference": 57,
           "points": 58
         },
         {
@@ -1621,10 +1621,10 @@
           "isOwnTeam": false,
           "wins": 14,
           "draws": 7,
-          "losses": 4,
+          "losses": 5,
           "goalsFor": 52,
-          "goalsAgainst": 17,
-          "goalDifference": 35,
+          "goalsAgainst": 19,
+          "goalDifference": 33,
           "points": 49
         },
         {
@@ -1634,43 +1634,43 @@
           "teamName": "香港FC",
           "managedKey": "",
           "isOwnTeam": false,
-          "wins": 14,
+          "wins": 15,
           "draws": 3,
           "losses": 8,
-          "goalsFor": 60,
+          "goalsFor": 62,
           "goalsAgainst": 32,
-          "goalDifference": 28,
-          "points": 45
+          "goalDifference": 30,
+          "points": 48
         },
         {
           "rank": 7,
+          "previousRank": 8,
+          "rankChange": 1,
+          "teamName": "やひひやみ",
+          "managedKey": "",
+          "isOwnTeam": false,
+          "wins": 15,
+          "draws": 1,
+          "losses": 10,
+          "goalsFor": 61,
+          "goalsAgainst": 33,
+          "goalDifference": 28,
+          "points": 46
+        },
+        {
+          "rank": 8,
           "previousRank": 7,
-          "rankChange": 0,
+          "rankChange": -1,
           "teamName": "FCガビシャン",
           "managedKey": "",
           "isOwnTeam": false,
           "wins": 13,
           "draws": 6,
-          "losses": 6,
+          "losses": 7,
           "goalsFor": 40,
-          "goalsAgainst": 25,
-          "goalDifference": 15,
+          "goalsAgainst": 27,
+          "goalDifference": 13,
           "points": 45
-        },
-        {
-          "rank": 8,
-          "previousRank": 8,
-          "rankChange": 0,
-          "teamName": "やひひやみ",
-          "managedKey": "",
-          "isOwnTeam": false,
-          "wins": 14,
-          "draws": 1,
-          "losses": 10,
-          "goalsFor": 56,
-          "goalsAgainst": 33,
-          "goalDifference": 23,
-          "points": 43
         },
         {
           "rank": 9,
@@ -1679,13 +1679,13 @@
           "teamName": "極悪ぱぐぱぐ団",
           "managedKey": "",
           "isOwnTeam": false,
-          "wins": 11,
+          "wins": 12,
           "draws": 2,
           "losses": 12,
-          "goalsFor": 57,
+          "goalsFor": 63,
           "goalsAgainst": 41,
-          "goalDifference": 16,
-          "points": 35
+          "goalDifference": 22,
+          "points": 38
         },
         {
           "rank": 10,
@@ -1694,13 +1694,13 @@
           "teamName": "らちり",
           "managedKey": "",
           "isOwnTeam": false,
-          "wins": 8,
+          "wins": 9,
           "draws": 3,
           "losses": 14,
-          "goalsFor": 34,
+          "goalsFor": 35,
           "goalsAgainst": 55,
-          "goalDifference": -21,
-          "points": 27
+          "goalDifference": -20,
+          "points": 30
         },
         {
           "rank": 11,
@@ -1711,10 +1711,10 @@
           "isOwnTeam": false,
           "wins": 8,
           "draws": 2,
-          "losses": 15,
+          "losses": 16,
           "goalsFor": 25,
-          "goalsAgainst": 61,
-          "goalDifference": -36,
+          "goalsAgainst": 62,
+          "goalDifference": -37,
           "points": 26
         },
         {
@@ -1724,13 +1724,13 @@
           "teamName": "ガナーズ",
           "managedKey": "",
           "isOwnTeam": false,
-          "wins": 5,
+          "wins": 6,
           "draws": 2,
           "losses": 18,
-          "goalsFor": 21,
+          "goalsFor": 25,
           "goalsAgainst": 66,
-          "goalDifference": -45,
-          "points": 17
+          "goalDifference": -41,
+          "points": 20
         },
         {
           "rank": 13,
@@ -1741,10 +1741,10 @@
           "isOwnTeam": false,
           "wins": 4,
           "draws": 1,
-          "losses": 20,
+          "losses": 21,
           "goalsFor": 22,
-          "goalsAgainst": 77,
-          "goalDifference": -55,
+          "goalsAgainst": 83,
+          "goalDifference": -61,
           "points": 13
         },
         {
@@ -1756,10 +1756,10 @@
           "isOwnTeam": false,
           "wins": 3,
           "draws": 2,
-          "losses": 20,
+          "losses": 21,
           "goalsFor": 10,
-          "goalsAgainst": 61,
-          "goalDifference": -51,
+          "goalsAgainst": 65,
+          "goalDifference": -55,
           "points": 11
         },
         {
@@ -1771,10 +1771,10 @@
           "isOwnTeam": false,
           "wins": 3,
           "draws": 1,
-          "losses": 21,
+          "losses": 22,
           "goalsFor": 8,
-          "goalsAgainst": 67,
-          "goalDifference": -59,
+          "goalsAgainst": 70,
+          "goalDifference": -62,
           "points": 10
         },
         {
@@ -1786,10 +1786,10 @@
           "isOwnTeam": false,
           "wins": 0,
           "draws": 0,
-          "losses": 25,
+          "losses": 26,
           "goalsFor": 4,
-          "goalsAgainst": 106,
-          "goalDifference": -102,
+          "goalsAgainst": 111,
+          "goalDifference": -107,
           "points": 0
         }
       ]
@@ -1802,7 +1802,7 @@
       "managedKeys": [
         "O"
       ],
-      "targetMatchday": 25,
+      "targetMatchday": 26,
       "resultAdjusted": true,
       "rows": [
         {
@@ -1812,13 +1812,13 @@
           "teamName": "鬼嫁の祟り棒読糞坊主",
           "managedKey": "O",
           "isOwnTeam": false,
-          "wins": 23,
+          "wins": 24,
           "draws": 1,
           "losses": 1,
-          "goalsFor": 88,
+          "goalsFor": 90,
           "goalsAgainst": 8,
-          "goalDifference": 80,
-          "points": 70
+          "goalDifference": 82,
+          "points": 73
         },
         {
           "rank": 2,
@@ -1827,13 +1827,13 @@
           "teamName": "クッキングパパ",
           "managedKey": "",
           "isOwnTeam": false,
-          "wins": 23,
+          "wins": 24,
           "draws": 1,
           "losses": 1,
-          "goalsFor": 83,
+          "goalsFor": 88,
           "goalsAgainst": 7,
-          "goalDifference": 76,
-          "points": 70
+          "goalDifference": 81,
+          "points": 73
         },
         {
           "rank": 3,
@@ -1842,13 +1842,13 @@
           "teamName": "馬頭ラッキー",
           "managedKey": "",
           "isOwnTeam": false,
-          "wins": 19,
+          "wins": 20,
           "draws": 2,
           "losses": 4,
-          "goalsFor": 60,
-          "goalsAgainst": 16,
-          "goalDifference": 44,
-          "points": 59
+          "goalsFor": 63,
+          "goalsAgainst": 17,
+          "goalDifference": 46,
+          "points": 62
         },
         {
           "rank": 4,
@@ -1857,13 +1857,13 @@
           "teamName": "スニーカー芸人",
           "managedKey": "",
           "isOwnTeam": false,
-          "wins": 19,
+          "wins": 20,
           "draws": 1,
           "losses": 5,
-          "goalsFor": 56,
+          "goalsFor": 57,
           "goalsAgainst": 17,
-          "goalDifference": 39,
-          "points": 58
+          "goalDifference": 40,
+          "points": 61
         },
         {
           "rank": 5,
@@ -1874,10 +1874,10 @@
           "isOwnTeam": false,
           "wins": 18,
           "draws": 2,
-          "losses": 5,
+          "losses": 6,
           "goalsFor": 73,
-          "goalsAgainst": 14,
-          "goalDifference": 59,
+          "goalsAgainst": 16,
+          "goalDifference": 57,
           "points": 56
         },
         {
@@ -1887,42 +1887,42 @@
           "teamName": "FCyokohama",
           "managedKey": "",
           "isOwnTeam": false,
-          "wins": 16,
+          "wins": 17,
           "draws": 2,
           "losses": 7,
-          "goalsFor": 58,
+          "goalsFor": 60,
           "goalsAgainst": 27,
-          "goalDifference": 31,
-          "points": 50
+          "goalDifference": 33,
+          "points": 53
         },
         {
           "rank": 7,
           "previousRank": 8,
           "rankChange": 1,
-          "teamName": "GAMBA大阪",
+          "teamName": "たあかひ",
           "managedKey": "",
           "isOwnTeam": false,
-          "wins": 12,
+          "wins": 13,
           "draws": 4,
           "losses": 9,
-          "goalsFor": 44,
-          "goalsAgainst": 32,
-          "goalDifference": 12,
-          "points": 40
+          "goalsFor": 40,
+          "goalsAgainst": 39,
+          "goalDifference": 1,
+          "points": 43
         },
         {
           "rank": 8,
           "previousRank": 7,
           "rankChange": -1,
-          "teamName": "たあかひ",
+          "teamName": "GAMBA大阪",
           "managedKey": "",
           "isOwnTeam": false,
           "wins": 12,
           "draws": 4,
-          "losses": 9,
-          "goalsFor": 37,
-          "goalsAgainst": 39,
-          "goalDifference": -2,
+          "losses": 10,
+          "goalsFor": 44,
+          "goalsAgainst": 33,
+          "goalDifference": 11,
           "points": 40
         },
         {
@@ -1934,10 +1934,10 @@
           "isOwnTeam": false,
           "wins": 11,
           "draws": 2,
-          "losses": 12,
-          "goalsFor": 39,
-          "goalsAgainst": 37,
-          "goalDifference": 2,
+          "losses": 13,
+          "goalsFor": 40,
+          "goalsAgainst": 40,
+          "goalDifference": 0,
           "points": 35
         },
         {
@@ -1949,10 +1949,10 @@
           "isOwnTeam": false,
           "wins": 9,
           "draws": 4,
-          "losses": 12,
+          "losses": 13,
           "goalsFor": 50,
-          "goalsAgainst": 57,
-          "goalDifference": -7,
+          "goalsAgainst": 62,
+          "goalDifference": -12,
           "points": 31
         },
         {
@@ -1962,13 +1962,13 @@
           "teamName": "Ijbxdgb",
           "managedKey": "",
           "isOwnTeam": false,
-          "wins": 7,
+          "wins": 8,
           "draws": 3,
           "losses": 15,
-          "goalsFor": 34,
+          "goalsFor": 38,
           "goalsAgainst": 62,
-          "goalDifference": -28,
-          "points": 24
+          "goalDifference": -24,
+          "points": 27
         },
         {
           "rank": 12,
@@ -1978,12 +1978,12 @@
           "managedKey": "",
           "isOwnTeam": false,
           "wins": 6,
-          "draws": 0,
+          "draws": 1,
           "losses": 19,
-          "goalsFor": 18,
-          "goalsAgainst": 56,
+          "goalsFor": 19,
+          "goalsAgainst": 57,
           "goalDifference": -38,
-          "points": 18
+          "points": 19
         },
         {
           "rank": 13,
@@ -1994,10 +1994,10 @@
           "isOwnTeam": false,
           "wins": 5,
           "draws": 0,
-          "losses": 20,
+          "losses": 21,
           "goalsFor": 21,
-          "goalsAgainst": 68,
-          "goalDifference": -47,
+          "goalsAgainst": 70,
+          "goalDifference": -49,
           "points": 15
         },
         {
@@ -2009,10 +2009,10 @@
           "isOwnTeam": false,
           "wins": 3,
           "draws": 2,
-          "losses": 20,
+          "losses": 21,
           "goalsFor": 16,
-          "goalsAgainst": 66,
-          "goalDifference": -50,
+          "goalsAgainst": 69,
+          "goalDifference": -53,
           "points": 11
         },
         {
@@ -2024,10 +2024,10 @@
           "isOwnTeam": false,
           "wins": 1,
           "draws": 2,
-          "losses": 22,
+          "losses": 23,
           "goalsFor": 2,
-          "goalsAgainst": 74,
-          "goalDifference": -72,
+          "goalsAgainst": 78,
+          "goalDifference": -76,
           "points": 5
         },
         {
@@ -2038,12 +2038,12 @@
           "managedKey": "",
           "isOwnTeam": false,
           "wins": 1,
-          "draws": 0,
+          "draws": 1,
           "losses": 24,
-          "goalsFor": 5,
-          "goalsAgainst": 104,
+          "goalsFor": 6,
+          "goalsAgainst": 105,
           "goalDifference": -99,
-          "points": 3
+          "points": 4
         }
       ]
     },
@@ -2056,38 +2056,38 @@
         "D",
         "M"
       ],
-      "targetMatchday": 25,
+      "targetMatchday": 26,
       "resultAdjusted": true,
       "rows": [
         {
           "rank": 1,
-          "previousRank": 2,
-          "rankChange": 1,
+          "previousRank": 1,
+          "rankChange": 0,
           "teamName": "真下美容室",
           "managedKey": "M",
           "isOwnTeam": false,
-          "wins": 23,
+          "wins": 24,
           "draws": 1,
           "losses": 1,
-          "goalsFor": 70,
+          "goalsFor": 76,
           "goalsAgainst": 14,
-          "goalDifference": 56,
-          "points": 70
+          "goalDifference": 62,
+          "points": 73
         },
         {
           "rank": 2,
-          "previousRank": 1,
-          "rankChange": -1,
+          "previousRank": 2,
+          "rankChange": 0,
           "teamName": "ドールマン香取",
           "managedKey": "D",
           "isOwnTeam": false,
-          "wins": 22,
+          "wins": 23,
           "draws": 1,
           "losses": 2,
-          "goalsFor": 77,
+          "goalsFor": 78,
           "goalsAgainst": 16,
-          "goalDifference": 61,
-          "points": 67
+          "goalDifference": 62,
+          "points": 70
         },
         {
           "rank": 3,
@@ -2096,13 +2096,13 @@
           "teamName": "Mukim 西宮",
           "managedKey": "",
           "isOwnTeam": false,
-          "wins": 21,
+          "wins": 22,
           "draws": 2,
           "losses": 2,
-          "goalsFor": 79,
+          "goalsFor": 81,
           "goalsAgainst": 7,
-          "goalDifference": 72,
-          "points": 65
+          "goalDifference": 74,
+          "points": 68
         },
         {
           "rank": 4,
@@ -2111,13 +2111,13 @@
           "teamName": "めぼむぎ",
           "managedKey": "",
           "isOwnTeam": false,
-          "wins": 19,
+          "wins": 20,
           "draws": 2,
           "losses": 4,
-          "goalsFor": 53,
+          "goalsFor": 58,
           "goalsAgainst": 12,
-          "goalDifference": 41,
-          "points": 59
+          "goalDifference": 46,
+          "points": 62
         },
         {
           "rank": 5,
@@ -2126,43 +2126,43 @@
           "teamName": "にうにうFC",
           "managedKey": "",
           "isOwnTeam": false,
-          "wins": 17,
+          "wins": 18,
           "draws": 2,
           "losses": 6,
-          "goalsFor": 68,
+          "goalsFor": 71,
           "goalsAgainst": 27,
-          "goalDifference": 41,
-          "points": 53
+          "goalDifference": 44,
+          "points": 56
         },
         {
           "rank": 6,
+          "previousRank": 7,
+          "rankChange": 1,
+          "teamName": "FC.TNOK",
+          "managedKey": "",
+          "isOwnTeam": false,
+          "wins": 15,
+          "draws": 5,
+          "losses": 6,
+          "goalsFor": 54,
+          "goalsAgainst": 36,
+          "goalDifference": 18,
+          "points": 50
+        },
+        {
+          "rank": 7,
           "previousRank": 6,
-          "rankChange": 0,
+          "rankChange": -1,
           "teamName": "GuratanFC",
           "managedKey": "",
           "isOwnTeam": false,
           "wins": 16,
           "draws": 0,
-          "losses": 9,
-          "goalsFor": 60,
-          "goalsAgainst": 46,
-          "goalDifference": 14,
+          "losses": 10,
+          "goalsFor": 62,
+          "goalsAgainst": 49,
+          "goalDifference": 13,
           "points": 48
-        },
-        {
-          "rank": 7,
-          "previousRank": 7,
-          "rankChange": 0,
-          "teamName": "FC.TNOK",
-          "managedKey": "",
-          "isOwnTeam": false,
-          "wins": 14,
-          "draws": 5,
-          "losses": 6,
-          "goalsFor": 51,
-          "goalsAgainst": 34,
-          "goalDifference": 17,
-          "points": 47
         },
         {
           "rank": 8,
@@ -2173,10 +2173,10 @@
           "isOwnTeam": false,
           "wins": 12,
           "draws": 3,
-          "losses": 10,
+          "losses": 11,
           "goalsFor": 33,
-          "goalsAgainst": 33,
-          "goalDifference": 0,
+          "goalsAgainst": 36,
+          "goalDifference": -3,
           "points": 39
         },
         {
@@ -2186,13 +2186,13 @@
           "teamName": "Elephant",
           "managedKey": "",
           "isOwnTeam": false,
-          "wins": 9,
+          "wins": 10,
           "draws": 4,
           "losses": 12,
-          "goalsFor": 53,
+          "goalsFor": 56,
           "goalsAgainst": 57,
-          "goalDifference": -4,
-          "points": 31
+          "goalDifference": -1,
+          "points": 34
         },
         {
           "rank": 10,
@@ -2202,12 +2202,12 @@
           "managedKey": "",
           "isOwnTeam": false,
           "wins": 9,
-          "draws": 3,
+          "draws": 4,
           "losses": 13,
-          "goalsFor": 38,
-          "goalsAgainst": 39,
+          "goalsFor": 40,
+          "goalsAgainst": 41,
           "goalDifference": -1,
-          "points": 30
+          "points": 31
         },
         {
           "rank": 11,
@@ -2217,12 +2217,12 @@
           "managedKey": "",
           "isOwnTeam": false,
           "wins": 8,
-          "draws": 2,
+          "draws": 3,
           "losses": 15,
-          "goalsFor": 34,
-          "goalsAgainst": 55,
+          "goalsFor": 36,
+          "goalsAgainst": 57,
           "goalDifference": -21,
-          "points": 26
+          "points": 27
         },
         {
           "rank": 12,
@@ -2233,10 +2233,10 @@
           "isOwnTeam": false,
           "wins": 7,
           "draws": 0,
-          "losses": 18,
+          "losses": 19,
           "goalsFor": 25,
-          "goalsAgainst": 48,
-          "goalDifference": -23,
+          "goalsAgainst": 50,
+          "goalDifference": -25,
           "points": 21
         },
         {
@@ -2248,10 +2248,10 @@
           "isOwnTeam": false,
           "wins": 5,
           "draws": 0,
-          "losses": 20,
+          "losses": 21,
           "goalsFor": 19,
-          "goalsAgainst": 66,
-          "goalDifference": -47,
+          "goalsAgainst": 71,
+          "goalDifference": -52,
           "points": 15
         },
         {
@@ -2263,40 +2263,40 @@
           "isOwnTeam": false,
           "wins": 2,
           "draws": 1,
-          "losses": 22,
+          "losses": 23,
           "goalsFor": 7,
-          "goalsAgainst": 73,
-          "goalDifference": -66,
+          "goalsAgainst": 79,
+          "goalDifference": -72,
           "points": 7
         },
         {
           "rank": 15,
-          "previousRank": 15,
-          "rankChange": 0,
-          "teamName": "やなかなやら",
-          "managedKey": "",
-          "isOwnTeam": false,
-          "wins": 1,
-          "draws": 1,
-          "losses": 23,
-          "goalsFor": 7,
-          "goalsAgainst": 77,
-          "goalDifference": -70,
-          "points": 4
-        },
-        {
-          "rank": 16,
           "previousRank": 16,
-          "rankChange": 0,
+          "rankChange": 1,
           "teamName": "yっjy",
           "managedKey": "",
           "isOwnTeam": false,
           "wins": 1,
           "draws": 1,
-          "losses": 23,
+          "losses": 24,
           "goalsFor": 3,
-          "goalsAgainst": 73,
-          "goalDifference": -70,
+          "goalsAgainst": 74,
+          "goalDifference": -71,
+          "points": 4
+        },
+        {
+          "rank": 16,
+          "previousRank": 15,
+          "rankChange": -1,
+          "teamName": "やなかなやら",
+          "managedKey": "",
+          "isOwnTeam": false,
+          "wins": 1,
+          "draws": 1,
+          "losses": 24,
+          "goalsFor": 7,
+          "goalsAgainst": 80,
+          "goalDifference": -73,
           "points": 4
         }
       ]
@@ -2309,7 +2309,7 @@
       "managedKeys": [
         "Q"
       ],
-      "targetMatchday": 25,
+      "targetMatchday": 26,
       "resultAdjusted": true,
       "rows": [
         {
@@ -2319,13 +2319,13 @@
           "teamName": "口臭のマツオカ",
           "managedKey": "Q",
           "isOwnTeam": false,
-          "wins": 23,
+          "wins": 24,
           "draws": 1,
           "losses": 1,
-          "goalsFor": 88,
+          "goalsFor": 91,
           "goalsAgainst": 14,
-          "goalDifference": 74,
-          "points": 70
+          "goalDifference": 77,
+          "points": 73
         },
         {
           "rank": 2,
@@ -2334,13 +2334,13 @@
           "teamName": "MSHY",
           "managedKey": "",
           "isOwnTeam": false,
-          "wins": 22,
+          "wins": 23,
           "draws": 1,
           "losses": 2,
-          "goalsFor": 89,
+          "goalsFor": 93,
           "goalsAgainst": 11,
-          "goalDifference": 78,
-          "points": 67
+          "goalDifference": 82,
+          "points": 70
         },
         {
           "rank": 3,
@@ -2349,13 +2349,13 @@
           "teamName": "伸びしろですねぇ！",
           "managedKey": "",
           "isOwnTeam": false,
-          "wins": 20,
+          "wins": 21,
           "draws": 2,
           "losses": 3,
-          "goalsFor": 66,
+          "goalsFor": 71,
           "goalsAgainst": 9,
-          "goalDifference": 57,
-          "points": 62
+          "goalDifference": 62,
+          "points": 65
         },
         {
           "rank": 4,
@@ -2364,13 +2364,13 @@
           "teamName": "ねきまあげます",
           "managedKey": "",
           "isOwnTeam": false,
-          "wins": 17,
+          "wins": 18,
           "draws": 3,
           "losses": 5,
-          "goalsFor": 76,
+          "goalsFor": 80,
           "goalsAgainst": 18,
-          "goalDifference": 58,
-          "points": 54
+          "goalDifference": 62,
+          "points": 57
         },
         {
           "rank": 5,
@@ -2380,12 +2380,12 @@
           "managedKey": "",
           "isOwnTeam": false,
           "wins": 18,
-          "draws": 0,
+          "draws": 1,
           "losses": 7,
-          "goalsFor": 65,
-          "goalsAgainst": 25,
+          "goalsFor": 67,
+          "goalsAgainst": 27,
           "goalDifference": 40,
-          "points": 54
+          "points": 55
         },
         {
           "rank": 6,
@@ -2395,12 +2395,12 @@
           "managedKey": "",
           "isOwnTeam": false,
           "wins": 15,
-          "draws": 2,
+          "draws": 3,
           "losses": 8,
-          "goalsFor": 52,
-          "goalsAgainst": 37,
+          "goalsFor": 54,
+          "goalsAgainst": 39,
           "goalDifference": 15,
-          "points": 47
+          "points": 48
         },
         {
           "rank": 7,
@@ -2411,10 +2411,10 @@
           "isOwnTeam": false,
           "wins": 12,
           "draws": 5,
-          "losses": 8,
+          "losses": 9,
           "goalsFor": 35,
-          "goalsAgainst": 34,
-          "goalDifference": 1,
+          "goalsAgainst": 38,
+          "goalDifference": -3,
           "points": 41
         },
         {
@@ -2424,43 +2424,43 @@
           "teamName": "Jbxfhj",
           "managedKey": "",
           "isOwnTeam": false,
-          "wins": 10,
+          "wins": 11,
           "draws": 3,
           "losses": 12,
-          "goalsFor": 31,
+          "goalsFor": 32,
           "goalsAgainst": 37,
-          "goalDifference": -6,
-          "points": 33
+          "goalDifference": -5,
+          "points": 36
         },
         {
           "rank": 9,
+          "previousRank": 10,
+          "rankChange": 1,
+          "teamName": "あめ1",
+          "managedKey": "",
+          "isOwnTeam": false,
+          "wins": 11,
+          "draws": 1,
+          "losses": 14,
+          "goalsFor": 39,
+          "goalsAgainst": 56,
+          "goalDifference": -17,
+          "points": 34
+        },
+        {
+          "rank": 10,
           "previousRank": 9,
-          "rankChange": 0,
+          "rankChange": -1,
           "teamName": "さははらま",
           "managedKey": "",
           "isOwnTeam": false,
           "wins": 10,
           "draws": 2,
-          "losses": 13,
-          "goalsFor": 38,
-          "goalsAgainst": 54,
-          "goalDifference": -16,
-          "points": 32
-        },
-        {
-          "rank": 10,
-          "previousRank": 10,
-          "rankChange": 0,
-          "teamName": "あめ1",
-          "managedKey": "",
-          "isOwnTeam": false,
-          "wins": 10,
-          "draws": 1,
           "losses": 14,
-          "goalsFor": 36,
-          "goalsAgainst": 54,
-          "goalDifference": -18,
-          "points": 31
+          "goalsFor": 40,
+          "goalsAgainst": 57,
+          "goalDifference": -17,
+          "points": 32
         },
         {
           "rank": 11,
@@ -2469,13 +2469,13 @@
           "teamName": "ほのーー",
           "managedKey": "",
           "isOwnTeam": false,
-          "wins": 8,
+          "wins": 9,
           "draws": 3,
           "losses": 14,
-          "goalsFor": 39,
+          "goalsFor": 41,
           "goalsAgainst": 59,
-          "goalDifference": -20,
-          "points": 27
+          "goalDifference": -18,
+          "points": 30
         },
         {
           "rank": 12,
@@ -2486,10 +2486,10 @@
           "isOwnTeam": false,
           "wins": 6,
           "draws": 4,
-          "losses": 15,
+          "losses": 16,
           "goalsFor": 33,
-          "goalsAgainst": 55,
-          "goalDifference": -22,
+          "goalsAgainst": 59,
+          "goalDifference": -26,
           "points": 22
         },
         {
@@ -2501,10 +2501,10 @@
           "isOwnTeam": false,
           "wins": 5,
           "draws": 5,
-          "losses": 15,
+          "losses": 16,
           "goalsFor": 25,
-          "goalsAgainst": 49,
-          "goalDifference": -24,
+          "goalsAgainst": 50,
+          "goalDifference": -25,
           "points": 20
         },
         {
@@ -2516,10 +2516,10 @@
           "isOwnTeam": false,
           "wins": 5,
           "draws": 1,
-          "losses": 19,
+          "losses": 20,
           "goalsFor": 15,
-          "goalsAgainst": 54,
-          "goalDifference": -39,
+          "goalsAgainst": 56,
+          "goalDifference": -41,
           "points": 16
         },
         {
@@ -2531,10 +2531,10 @@
           "isOwnTeam": false,
           "wins": 1,
           "draws": 1,
-          "losses": 23,
+          "losses": 24,
           "goalsFor": 1,
-          "goalsAgainst": 85,
-          "goalDifference": -84,
+          "goalsAgainst": 88,
+          "goalDifference": -87,
           "points": 4
         },
         {
@@ -2546,10 +2546,10 @@
           "isOwnTeam": false,
           "wins": 1,
           "draws": 0,
-          "losses": 24,
+          "losses": 25,
           "goalsFor": 2,
-          "goalsAgainst": 96,
-          "goalDifference": -94,
+          "goalsAgainst": 101,
+          "goalDifference": -99,
           "points": 3
         }
       ]
@@ -2562,7 +2562,7 @@
       "managedKeys": [
         "H"
       ],
-      "targetMatchday": 25,
+      "targetMatchday": 26,
       "resultAdjusted": true,
       "rows": [
         {
@@ -2572,13 +2572,13 @@
           "teamName": "はしばっちUTD",
           "managedKey": "",
           "isOwnTeam": true,
-          "wins": 25,
+          "wins": 26,
           "draws": 0,
           "losses": 0,
-          "goalsFor": 98,
+          "goalsFor": 102,
           "goalsAgainst": 3,
-          "goalDifference": 95,
-          "points": 75
+          "goalDifference": 99,
+          "points": 78
         },
         {
           "rank": 2,
@@ -2587,13 +2587,13 @@
           "teamName": "屁こいでけんのり",
           "managedKey": "H",
           "isOwnTeam": false,
-          "wins": 21,
+          "wins": 22,
           "draws": 1,
           "losses": 3,
-          "goalsFor": 81,
+          "goalsFor": 82,
           "goalsAgainst": 15,
-          "goalDifference": 66,
-          "points": 64
+          "goalDifference": 67,
+          "points": 67
         },
         {
           "rank": 3,
@@ -2602,13 +2602,13 @@
           "teamName": "ダークナイト",
           "managedKey": "",
           "isOwnTeam": false,
-          "wins": 20,
+          "wins": 21,
           "draws": 1,
           "losses": 4,
-          "goalsFor": 76,
+          "goalsFor": 79,
           "goalsAgainst": 18,
-          "goalDifference": 58,
-          "points": 61
+          "goalDifference": 61,
+          "points": 64
         },
         {
           "rank": 4,
@@ -2617,58 +2617,58 @@
           "teamName": "氷帝学園",
           "managedKey": "",
           "isOwnTeam": false,
-          "wins": 17,
+          "wins": 18,
           "draws": 5,
           "losses": 3,
-          "goalsFor": 56,
+          "goalsFor": 58,
           "goalsAgainst": 9,
-          "goalDifference": 47,
-          "points": 56
+          "goalDifference": 49,
+          "points": 59
         },
         {
           "rank": 5,
-          "previousRank": 6,
-          "rankChange": 1,
-          "teamName": "ブラザーズ",
+          "previousRank": 7,
+          "rankChange": 2,
+          "teamName": "AssistWing",
           "managedKey": "",
           "isOwnTeam": false,
           "wins": 17,
           "draws": 2,
-          "losses": 6,
-          "goalsFor": 63,
-          "goalsAgainst": 25,
-          "goalDifference": 38,
+          "losses": 7,
+          "goalsFor": 64,
+          "goalsAgainst": 27,
+          "goalDifference": 37,
           "points": 53
         },
         {
           "rank": 6,
           "previousRank": 5,
           "rankChange": -1,
+          "teamName": "ブラザーズ",
+          "managedKey": "",
+          "isOwnTeam": false,
+          "wins": 17,
+          "draws": 2,
+          "losses": 7,
+          "goalsFor": 63,
+          "goalsAgainst": 26,
+          "goalDifference": 37,
+          "points": 53
+        },
+        {
+          "rank": 7,
+          "previousRank": 6,
+          "rankChange": -1,
           "teamName": "ヒロジェルマン",
           "managedKey": "",
           "isOwnTeam": false,
           "wins": 17,
           "draws": 1,
-          "losses": 7,
+          "losses": 8,
           "goalsFor": 54,
-          "goalsAgainst": 21,
-          "goalDifference": 33,
+          "goalsAgainst": 24,
+          "goalDifference": 30,
           "points": 52
-        },
-        {
-          "rank": 7,
-          "previousRank": 7,
-          "rankChange": 0,
-          "teamName": "AssistWing",
-          "managedKey": "",
-          "isOwnTeam": false,
-          "wins": 16,
-          "draws": 2,
-          "losses": 7,
-          "goalsFor": 58,
-          "goalsAgainst": 27,
-          "goalDifference": 31,
-          "points": 50
         },
         {
           "rank": 8,
@@ -2679,10 +2679,10 @@
           "isOwnTeam": false,
           "wins": 12,
           "draws": 2,
-          "losses": 11,
-          "goalsFor": 44,
-          "goalsAgainst": 43,
-          "goalDifference": 1,
+          "losses": 12,
+          "goalsFor": 46,
+          "goalsAgainst": 46,
+          "goalDifference": 0,
           "points": 38
         },
         {
@@ -2692,13 +2692,13 @@
           "teamName": "源ちゃんと愉快な仲間",
           "managedKey": "",
           "isOwnTeam": false,
-          "wins": 11,
+          "wins": 12,
           "draws": 0,
           "losses": 14,
-          "goalsFor": 43,
-          "goalsAgainst": 48,
-          "goalDifference": -5,
-          "points": 33
+          "goalsFor": 46,
+          "goalsAgainst": 50,
+          "goalDifference": -4,
+          "points": 36
         },
         {
           "rank": 10,
@@ -2707,13 +2707,13 @@
           "teamName": "odXgzfsN",
           "managedKey": "",
           "isOwnTeam": false,
-          "wins": 9,
+          "wins": 10,
           "draws": 1,
           "losses": 15,
-          "goalsFor": 33,
+          "goalsFor": 37,
           "goalsAgainst": 60,
-          "goalDifference": -27,
-          "points": 28
+          "goalDifference": -23,
+          "points": 31
         },
         {
           "rank": 11,
@@ -2722,42 +2722,42 @@
           "teamName": "うっjっk",
           "managedKey": "",
           "isOwnTeam": false,
-          "wins": 8,
+          "wins": 9,
           "draws": 1,
           "losses": 16,
-          "goalsFor": 23,
+          "goalsFor": 29,
           "goalsAgainst": 63,
-          "goalDifference": -40,
-          "points": 25
+          "goalDifference": -34,
+          "points": 28
         },
         {
           "rank": 12,
-          "previousRank": 13,
-          "rankChange": 1,
+          "previousRank": 12,
+          "rankChange": 0,
           "teamName": "びわこ箱館山1",
           "managedKey": "",
           "isOwnTeam": false,
           "wins": 6,
           "draws": 2,
-          "losses": 17,
+          "losses": 18,
           "goalsFor": 21,
-          "goalsAgainst": 45,
-          "goalDifference": -24,
+          "goalsAgainst": 49,
+          "goalDifference": -28,
           "points": 20
         },
         {
           "rank": 13,
-          "previousRank": 12,
-          "rankChange": -1,
+          "previousRank": 13,
+          "rankChange": 0,
           "teamName": "ねりなやら",
           "managedKey": "",
           "isOwnTeam": false,
           "wins": 6,
           "draws": 2,
-          "losses": 17,
+          "losses": 18,
           "goalsFor": 22,
-          "goalsAgainst": 73,
-          "goalDifference": -51,
+          "goalsAgainst": 79,
+          "goalDifference": -57,
           "points": 20
         },
         {
@@ -2769,10 +2769,10 @@
           "isOwnTeam": false,
           "wins": 3,
           "draws": 0,
-          "losses": 22,
+          "losses": 23,
           "goalsFor": 12,
-          "goalsAgainst": 77,
-          "goalDifference": -65,
+          "goalsAgainst": 79,
+          "goalDifference": -67,
           "points": 9
         },
         {
@@ -2784,10 +2784,10 @@
           "isOwnTeam": false,
           "wins": 1,
           "draws": 0,
-          "losses": 24,
+          "losses": 25,
           "goalsFor": 6,
-          "goalsAgainst": 83,
-          "goalDifference": -77,
+          "goalsAgainst": 89,
+          "goalDifference": -83,
           "points": 3
         },
         {
@@ -2799,10 +2799,10 @@
           "isOwnTeam": false,
           "wins": 1,
           "draws": 0,
-          "losses": 24,
+          "losses": 25,
           "goalsFor": 8,
-          "goalsAgainst": 88,
-          "goalDifference": -80,
+          "goalsAgainst": 92,
+          "goalDifference": -84,
           "points": 3
         }
       ]
@@ -2816,38 +2816,38 @@
         "G",
         "L"
       ],
-      "targetMatchday": 25,
+      "targetMatchday": 26,
       "resultAdjusted": true,
       "rows": [
         {
           "rank": 1,
-          "previousRank": 2,
-          "rankChange": 1,
+          "previousRank": 1,
+          "rankChange": 0,
           "teamName": "ジャイアンズ監督",
           "managedKey": "G",
           "isOwnTeam": false,
-          "wins": 23,
+          "wins": 24,
           "draws": 2,
           "losses": 0,
-          "goalsFor": 88,
+          "goalsFor": 91,
           "goalsAgainst": 1,
-          "goalDifference": 87,
-          "points": 71
+          "goalDifference": 90,
+          "points": 74
         },
         {
           "rank": 2,
-          "previousRank": 1,
-          "rankChange": -1,
+          "previousRank": 2,
+          "rankChange": 0,
           "teamName": "李忠成",
           "managedKey": "L",
           "isOwnTeam": false,
-          "wins": 23,
+          "wins": 24,
           "draws": 0,
           "losses": 2,
-          "goalsFor": 79,
+          "goalsFor": 80,
           "goalsAgainst": 11,
-          "goalDifference": 68,
-          "points": 69
+          "goalDifference": 69,
+          "points": 72
         },
         {
           "rank": 3,
@@ -2856,13 +2856,13 @@
           "teamName": "エテコブラFC",
           "managedKey": "",
           "isOwnTeam": false,
-          "wins": 21,
+          "wins": 22,
           "draws": 2,
           "losses": 2,
-          "goalsFor": 66,
+          "goalsFor": 70,
           "goalsAgainst": 10,
-          "goalDifference": 56,
-          "points": 65
+          "goalDifference": 60,
+          "points": 68
         },
         {
           "rank": 4,
@@ -2873,56 +2873,56 @@
           "isOwnTeam": false,
           "wins": 17,
           "draws": 3,
-          "losses": 5,
+          "losses": 6,
           "goalsFor": 62,
-          "goalsAgainst": 18,
-          "goalDifference": 44,
+          "goalsAgainst": 21,
+          "goalDifference": 41,
           "points": 54
         },
         {
           "rank": 5,
-          "previousRank": 6,
-          "rankChange": 1,
+          "previousRank": 5,
+          "rankChange": 0,
           "teamName": "（株）東京EG",
           "managedKey": "",
           "isOwnTeam": false,
-          "wins": 15,
+          "wins": 16,
           "draws": 5,
           "losses": 5,
-          "goalsFor": 54,
+          "goalsFor": 56,
           "goalsAgainst": 23,
-          "goalDifference": 31,
-          "points": 50
+          "goalDifference": 33,
+          "points": 53
         },
         {
           "rank": 6,
           "previousRank": 7,
           "rankChange": 1,
+          "teamName": "暴走機関車",
+          "managedKey": "",
+          "isOwnTeam": false,
+          "wins": 16,
+          "draws": 3,
+          "losses": 7,
+          "goalsFor": 57,
+          "goalsAgainst": 20,
+          "goalDifference": 37,
+          "points": 51
+        },
+        {
+          "rank": 7,
+          "previousRank": 6,
+          "rankChange": -1,
           "teamName": "ロクちゃん2356",
           "managedKey": "",
           "isOwnTeam": false,
           "wins": 16,
           "draws": 1,
-          "losses": 8,
+          "losses": 9,
           "goalsFor": 57,
-          "goalsAgainst": 33,
-          "goalDifference": 24,
+          "goalsAgainst": 37,
+          "goalDifference": 20,
           "points": 49
-        },
-        {
-          "rank": 7,
-          "previousRank": 5,
-          "rankChange": -2,
-          "teamName": "暴走機関車",
-          "managedKey": "",
-          "isOwnTeam": false,
-          "wins": 15,
-          "draws": 3,
-          "losses": 7,
-          "goalsFor": 52,
-          "goalsAgainst": 20,
-          "goalDifference": 32,
-          "points": 48
         },
         {
           "rank": 8,
@@ -2933,10 +2933,10 @@
           "isOwnTeam": false,
           "wins": 13,
           "draws": 2,
-          "losses": 10,
+          "losses": 11,
           "goalsFor": 43,
-          "goalsAgainst": 40,
-          "goalDifference": 3,
+          "goalsAgainst": 42,
+          "goalDifference": 1,
           "points": 41
         },
         {
@@ -2946,42 +2946,42 @@
           "teamName": "たるなまま",
           "managedKey": "",
           "isOwnTeam": false,
-          "wins": 11,
+          "wins": 12,
           "draws": 1,
           "losses": 13,
-          "goalsFor": 30,
-          "goalsAgainst": 43,
-          "goalDifference": -13,
-          "points": 34
+          "goalsFor": 34,
+          "goalsAgainst": 44,
+          "goalDifference": -10,
+          "points": 37
         },
         {
           "rank": 10,
-          "previousRank": 11,
-          "rankChange": 1,
+          "previousRank": 10,
+          "rankChange": 0,
           "teamName": "よ。や",
           "managedKey": "",
           "isOwnTeam": false,
-          "wins": 9,
+          "wins": 10,
           "draws": 2,
           "losses": 14,
-          "goalsFor": 39,
+          "goalsFor": 46,
           "goalsAgainst": 47,
-          "goalDifference": -8,
-          "points": 29
+          "goalDifference": -1,
+          "points": 32
         },
         {
           "rank": 11,
-          "previousRank": 10,
-          "rankChange": -1,
+          "previousRank": 11,
+          "rankChange": 0,
           "teamName": "アイハブアペー",
           "managedKey": "",
           "isOwnTeam": false,
           "wins": 9,
           "draws": 0,
-          "losses": 16,
+          "losses": 17,
           "goalsFor": 27,
-          "goalsAgainst": 56,
-          "goalDifference": -29,
+          "goalsAgainst": 57,
+          "goalDifference": -30,
           "points": 27
         },
         {
@@ -2991,13 +2991,13 @@
           "teamName": "ZzGYe",
           "managedKey": "",
           "isOwnTeam": false,
-          "wins": 6,
+          "wins": 7,
           "draws": 0,
           "losses": 19,
-          "goalsFor": 19,
+          "goalsFor": 22,
           "goalsAgainst": 60,
-          "goalDifference": -41,
-          "points": 18
+          "goalDifference": -38,
+          "points": 21
         },
         {
           "rank": 13,
@@ -3008,40 +3008,40 @@
           "isOwnTeam": false,
           "wins": 2,
           "draws": 3,
-          "losses": 20,
+          "losses": 21,
           "goalsFor": 7,
-          "goalsAgainst": 58,
-          "goalDifference": -51,
+          "goalsAgainst": 61,
+          "goalDifference": -54,
           "points": 9
         },
         {
           "rank": 14,
-          "previousRank": 15,
-          "rankChange": 1,
+          "previousRank": 14,
+          "rankChange": 0,
           "teamName": "かわか。",
           "managedKey": "",
           "isOwnTeam": false,
           "wins": 2,
           "draws": 3,
-          "losses": 20,
-          "goalsFor": 5,
-          "goalsAgainst": 60,
-          "goalDifference": -55,
+          "losses": 21,
+          "goalsFor": 6,
+          "goalsAgainst": 64,
+          "goalDifference": -58,
           "points": 9
         },
         {
           "rank": 15,
-          "previousRank": 14,
-          "rankChange": -1,
+          "previousRank": 15,
+          "rankChange": 0,
           "teamName": "222",
           "managedKey": "",
           "isOwnTeam": false,
           "wins": 2,
           "draws": 1,
-          "losses": 22,
+          "losses": 23,
           "goalsFor": 7,
-          "goalsAgainst": 80,
-          "goalDifference": -73,
+          "goalsAgainst": 85,
+          "goalDifference": -78,
           "points": 7
         },
         {
@@ -3053,10 +3053,10 @@
           "isOwnTeam": false,
           "wins": 1,
           "draws": 2,
-          "losses": 22,
+          "losses": 23,
           "goalsFor": 2,
-          "goalsAgainst": 77,
-          "goalDifference": -75,
+          "goalsAgainst": 84,
+          "goalDifference": -82,
           "points": 5
         }
       ]
@@ -3070,7 +3070,7 @@
         "I",
         "N"
       ],
-      "targetMatchday": 25,
+      "targetMatchday": 26,
       "resultAdjusted": true,
       "rows": [
         {
@@ -3080,13 +3080,13 @@
           "teamName": "2階のドア裏のコロ",
           "managedKey": "N",
           "isOwnTeam": false,
-          "wins": 24,
+          "wins": 25,
           "draws": 0,
           "losses": 1,
-          "goalsFor": 90,
+          "goalsFor": 93,
           "goalsAgainst": 8,
-          "goalDifference": 82,
-          "points": 72
+          "goalDifference": 85,
+          "points": 75
         },
         {
           "rank": 2,
@@ -3097,10 +3097,10 @@
           "isOwnTeam": false,
           "wins": 23,
           "draws": 1,
-          "losses": 1,
-          "goalsFor": 91,
-          "goalsAgainst": 10,
-          "goalDifference": 81,
+          "losses": 2,
+          "goalsFor": 92,
+          "goalsAgainst": 12,
+          "goalDifference": 80,
           "points": 70
         },
         {
@@ -3110,13 +3110,13 @@
           "teamName": "あんぼち",
           "managedKey": "",
           "isOwnTeam": false,
-          "wins": 22,
+          "wins": 23,
           "draws": 0,
           "losses": 3,
-          "goalsFor": 77,
-          "goalsAgainst": 10,
-          "goalDifference": 67,
-          "points": 66
+          "goalsFor": 79,
+          "goalsAgainst": 11,
+          "goalDifference": 68,
+          "points": 69
         },
         {
           "rank": 4,
@@ -3125,13 +3125,13 @@
           "teamName": " スタリオンズ",
           "managedKey": "",
           "isOwnTeam": false,
-          "wins": 19,
+          "wins": 20,
           "draws": 2,
           "losses": 4,
-          "goalsFor": 75,
+          "goalsFor": 80,
           "goalsAgainst": 30,
-          "goalDifference": 45,
-          "points": 59
+          "goalDifference": 50,
+          "points": 62
         },
         {
           "rank": 5,
@@ -3140,13 +3140,13 @@
           "teamName": "ぱんだ軍団",
           "managedKey": "",
           "isOwnTeam": false,
-          "wins": 18,
+          "wins": 19,
           "draws": 2,
           "losses": 5,
-          "goalsFor": 89,
+          "goalsFor": 92,
           "goalsAgainst": 20,
-          "goalDifference": 69,
-          "points": 56
+          "goalDifference": 72,
+          "points": 59
         },
         {
           "rank": 6,
@@ -3156,12 +3156,12 @@
           "managedKey": "",
           "isOwnTeam": false,
           "wins": 15,
-          "draws": 4,
+          "draws": 5,
           "losses": 6,
           "goalsFor": 43,
           "goalsAgainst": 22,
           "goalDifference": 21,
-          "points": 49
+          "points": 50
         },
         {
           "rank": 7,
@@ -3170,13 +3170,13 @@
           "teamName": "ナイトキッズ1",
           "managedKey": "",
           "isOwnTeam": false,
-          "wins": 14,
+          "wins": 15,
           "draws": 1,
           "losses": 10,
-          "goalsFor": 65,
-          "goalsAgainst": 45,
-          "goalDifference": 20,
-          "points": 43
+          "goalsFor": 69,
+          "goalsAgainst": 46,
+          "goalDifference": 23,
+          "points": 46
         },
         {
           "rank": 8,
@@ -3187,10 +3187,10 @@
           "isOwnTeam": false,
           "wins": 10,
           "draws": 3,
-          "losses": 12,
+          "losses": 13,
           "goalsFor": 46,
-          "goalsAgainst": 56,
-          "goalDifference": -10,
+          "goalsAgainst": 59,
+          "goalDifference": -13,
           "points": 33
         },
         {
@@ -3200,13 +3200,13 @@
           "teamName": "はたゆた",
           "managedKey": "",
           "isOwnTeam": false,
-          "wins": 8,
+          "wins": 9,
           "draws": 3,
           "losses": 14,
-          "goalsFor": 21,
+          "goalsFor": 23,
           "goalsAgainst": 52,
-          "goalDifference": -31,
-          "points": 27
+          "goalDifference": -29,
+          "points": 30
         },
         {
           "rank": 10,
@@ -3216,12 +3216,12 @@
           "managedKey": "",
           "isOwnTeam": false,
           "wins": 8,
-          "draws": 2,
+          "draws": 3,
           "losses": 15,
           "goalsFor": 31,
           "goalsAgainst": 56,
           "goalDifference": -25,
-          "points": 26
+          "points": 27
         },
         {
           "rank": 11,
@@ -3232,10 +3232,10 @@
           "isOwnTeam": false,
           "wins": 7,
           "draws": 4,
-          "losses": 14,
-          "goalsFor": 23,
-          "goalsAgainst": 45,
-          "goalDifference": -22,
+          "losses": 15,
+          "goalsFor": 24,
+          "goalsAgainst": 49,
+          "goalDifference": -25,
           "points": 25
         },
         {
@@ -3247,10 +3247,10 @@
           "isOwnTeam": false,
           "wins": 8,
           "draws": 1,
-          "losses": 16,
+          "losses": 17,
           "goalsFor": 40,
-          "goalsAgainst": 65,
-          "goalDifference": -25,
+          "goalsAgainst": 68,
+          "goalDifference": -28,
           "points": 25
         },
         {
@@ -3260,13 +3260,13 @@
           "teamName": "あやらのり",
           "managedKey": "",
           "isOwnTeam": false,
-          "wins": 5,
+          "wins": 6,
           "draws": 3,
           "losses": 17,
-          "goalsFor": 20,
+          "goalsFor": 21,
           "goalsAgainst": 54,
-          "goalDifference": -34,
-          "points": 18
+          "goalDifference": -33,
+          "points": 21
         },
         {
           "rank": 14,
@@ -3277,10 +3277,10 @@
           "isOwnTeam": false,
           "wins": 3,
           "draws": 2,
-          "losses": 20,
+          "losses": 21,
           "goalsFor": 15,
-          "goalsAgainst": 68,
-          "goalDifference": -53,
+          "goalsAgainst": 73,
+          "goalDifference": -58,
           "points": 11
         },
         {
@@ -3292,10 +3292,10 @@
           "isOwnTeam": false,
           "wins": 1,
           "draws": 0,
-          "losses": 24,
+          "losses": 25,
           "goalsFor": 2,
-          "goalsAgainst": 92,
-          "goalDifference": -90,
+          "goalsAgainst": 94,
+          "goalDifference": -92,
           "points": 3
         },
         {
@@ -3307,10 +3307,10 @@
           "isOwnTeam": false,
           "wins": 1,
           "draws": 0,
-          "losses": 24,
+          "losses": 25,
           "goalsFor": 8,
-          "goalsAgainst": 103,
-          "goalDifference": -95,
+          "goalsAgainst": 104,
+          "goalDifference": -96,
           "points": 3
         }
       ]
@@ -3323,7 +3323,7 @@
       "managedKeys": [
         "A"
       ],
-      "targetMatchday": 25,
+      "targetMatchday": 26,
       "resultAdjusted": true,
       "rows": [
         {
@@ -3333,13 +3333,13 @@
           "teamName": "Black St.",
           "managedKey": "",
           "isOwnTeam": false,
-          "wins": 23,
+          "wins": 24,
           "draws": 2,
           "losses": 0,
-          "goalsFor": 89,
+          "goalsFor": 90,
           "goalsAgainst": 4,
-          "goalDifference": 85,
-          "points": 71
+          "goalDifference": 86,
+          "points": 74
         },
         {
           "rank": 2,
@@ -3348,13 +3348,13 @@
           "teamName": "あつひろまじサンキュ",
           "managedKey": "A",
           "isOwnTeam": false,
-          "wins": 22,
+          "wins": 23,
           "draws": 3,
           "losses": 0,
-          "goalsFor": 104,
-          "goalsAgainst": 7,
-          "goalDifference": 97,
-          "points": 69
+          "goalsFor": 108,
+          "goalsAgainst": 10,
+          "goalDifference": 98,
+          "points": 72
         },
         {
           "rank": 3,
@@ -3365,10 +3365,10 @@
           "isOwnTeam": false,
           "wins": 21,
           "draws": 2,
-          "losses": 2,
-          "goalsFor": 95,
-          "goalsAgainst": 15,
-          "goalDifference": 80,
+          "losses": 3,
+          "goalsFor": 98,
+          "goalsAgainst": 19,
+          "goalDifference": 79,
           "points": 65
         },
         {
@@ -3378,13 +3378,13 @@
           "teamName": "タスクFC",
           "managedKey": "",
           "isOwnTeam": false,
-          "wins": 19,
+          "wins": 20,
           "draws": 2,
           "losses": 4,
-          "goalsFor": 60,
+          "goalsFor": 64,
           "goalsAgainst": 14,
-          "goalDifference": 46,
-          "points": 59
+          "goalDifference": 50,
+          "points": 62
         },
         {
           "rank": 5,
@@ -3395,10 +3395,10 @@
           "isOwnTeam": false,
           "wins": 19,
           "draws": 1,
-          "losses": 5,
+          "losses": 6,
           "goalsFor": 63,
-          "goalsAgainst": 16,
-          "goalDifference": 47,
+          "goalsAgainst": 17,
+          "goalDifference": 46,
           "points": 58
         },
         {
@@ -3410,10 +3410,10 @@
           "isOwnTeam": false,
           "wins": 16,
           "draws": 1,
-          "losses": 8,
+          "losses": 9,
           "goalsFor": 43,
-          "goalsAgainst": 23,
-          "goalDifference": 20,
+          "goalsAgainst": 27,
+          "goalDifference": 16,
           "points": 49
         },
         {
@@ -3423,13 +3423,13 @@
           "teamName": "さなな",
           "managedKey": "",
           "isOwnTeam": false,
-          "wins": 14,
+          "wins": 15,
           "draws": 1,
           "losses": 10,
-          "goalsFor": 48,
+          "goalsFor": 51,
           "goalsAgainst": 37,
-          "goalDifference": 11,
-          "points": 43
+          "goalDifference": 14,
+          "points": 46
         },
         {
           "rank": 8,
@@ -3438,13 +3438,13 @@
           "teamName": "ゆかや",
           "managedKey": "",
           "isOwnTeam": false,
-          "wins": 13,
+          "wins": 14,
           "draws": 1,
           "losses": 11,
-          "goalsFor": 42,
+          "goalsFor": 46,
           "goalsAgainst": 39,
-          "goalDifference": 3,
-          "points": 40
+          "goalDifference": 7,
+          "points": 43
         },
         {
           "rank": 9,
@@ -3455,10 +3455,10 @@
           "isOwnTeam": false,
           "wins": 11,
           "draws": 2,
-          "losses": 12,
+          "losses": 13,
           "goalsFor": 47,
-          "goalsAgainst": 53,
-          "goalDifference": -6,
+          "goalsAgainst": 57,
+          "goalDifference": -10,
           "points": 35
         },
         {
@@ -3468,13 +3468,13 @@
           "teamName": "Ijhgred",
           "managedKey": "",
           "isOwnTeam": false,
-          "wins": 10,
+          "wins": 11,
           "draws": 1,
           "losses": 14,
-          "goalsFor": 42,
+          "goalsFor": 46,
           "goalsAgainst": 56,
-          "goalDifference": -14,
-          "points": 31
+          "goalDifference": -10,
+          "points": 34
         },
         {
           "rank": 11,
@@ -3485,10 +3485,10 @@
           "isOwnTeam": false,
           "wins": 4,
           "draws": 2,
-          "losses": 19,
-          "goalsFor": 18,
-          "goalsAgainst": 69,
-          "goalDifference": -51,
+          "losses": 20,
+          "goalsFor": 19,
+          "goalsAgainst": 72,
+          "goalDifference": -53,
           "points": 14
         },
         {
@@ -3500,41 +3500,41 @@
           "isOwnTeam": false,
           "wins": 4,
           "draws": 2,
-          "losses": 19,
-          "goalsFor": 16,
-          "goalsAgainst": 71,
-          "goalDifference": -55,
+          "losses": 20,
+          "goalsFor": 17,
+          "goalsAgainst": 73,
+          "goalDifference": -56,
           "points": 14
         },
         {
           "rank": 13,
+          "previousRank": 14,
+          "rankChange": 1,
+          "teamName": "tfm",
+          "managedKey": "",
+          "isOwnTeam": false,
+          "wins": 4,
+          "draws": 2,
+          "losses": 20,
+          "goalsFor": 11,
+          "goalsAgainst": 81,
+          "goalDifference": -70,
+          "points": 14
+        },
+        {
+          "rank": 14,
           "previousRank": 13,
-          "rankChange": 0,
+          "rankChange": -1,
           "teamName": "ゆおや、",
           "managedKey": "",
           "isOwnTeam": false,
           "wins": 3,
           "draws": 4,
-          "losses": 18,
+          "losses": 19,
           "goalsFor": 12,
-          "goalsAgainst": 61,
-          "goalDifference": -49,
+          "goalsAgainst": 64,
+          "goalDifference": -52,
           "points": 13
-        },
-        {
-          "rank": 14,
-          "previousRank": 14,
-          "rankChange": 0,
-          "teamName": "tfm",
-          "managedKey": "",
-          "isOwnTeam": false,
-          "wins": 3,
-          "draws": 2,
-          "losses": 20,
-          "goalsFor": 9,
-          "goalsAgainst": 80,
-          "goalDifference": -71,
-          "points": 11
         },
         {
           "rank": 15,
@@ -3545,10 +3545,10 @@
           "isOwnTeam": false,
           "wins": 2,
           "draws": 4,
-          "losses": 19,
+          "losses": 20,
           "goalsFor": 10,
-          "goalsAgainst": 65,
-          "goalDifference": -55,
+          "goalsAgainst": 69,
+          "goalDifference": -59,
           "points": 10
         },
         {
@@ -3558,13 +3558,13 @@
           "teamName": "やとやたやな",
           "managedKey": "",
           "isOwnTeam": false,
-          "wins": 0,
+          "wins": 1,
           "draws": 2,
           "losses": 23,
-          "goalsFor": 7,
-          "goalsAgainst": 95,
-          "goalDifference": -88,
-          "points": 2
+          "goalsFor": 10,
+          "goalsAgainst": 96,
+          "goalDifference": -86,
+          "points": 5
         }
       ]
     },
@@ -3578,7 +3578,7 @@
         "P",
         "X"
       ],
-      "targetMatchday": 25,
+      "targetMatchday": 26,
       "resultAdjusted": true,
       "rows": [
         {
@@ -3588,13 +3588,13 @@
           "teamName": "えなりかずり",
           "managedKey": "E",
           "isOwnTeam": false,
-          "wins": 23,
+          "wins": 24,
           "draws": 0,
           "losses": 2,
-          "goalsFor": 88,
+          "goalsFor": 89,
           "goalsAgainst": 5,
-          "goalDifference": 83,
-          "points": 69
+          "goalDifference": 84,
+          "points": 72
         },
         {
           "rank": 2,
@@ -3603,13 +3603,13 @@
           "teamName": "ピッ！トゥトゥトゥ栄",
           "managedKey": "P",
           "isOwnTeam": false,
-          "wins": 23,
+          "wins": 24,
           "draws": 0,
           "losses": 2,
-          "goalsFor": 83,
+          "goalsFor": 86,
           "goalsAgainst": 11,
-          "goalDifference": 72,
-          "points": 69
+          "goalDifference": 75,
+          "points": 72
         },
         {
           "rank": 3,
@@ -3618,13 +3618,13 @@
           "teamName": "どんかご",
           "managedKey": "",
           "isOwnTeam": false,
-          "wins": 20,
+          "wins": 21,
           "draws": 2,
           "losses": 3,
-          "goalsFor": 62,
+          "goalsFor": 67,
           "goalsAgainst": 16,
-          "goalDifference": 46,
-          "points": 62
+          "goalDifference": 51,
+          "points": 65
         },
         {
           "rank": 4,
@@ -3633,13 +3633,13 @@
           "teamName": "くさぁくんさぁ",
           "managedKey": "X",
           "isOwnTeam": false,
-          "wins": 19,
+          "wins": 20,
           "draws": 2,
           "losses": 4,
-          "goalsFor": 64,
+          "goalsFor": 68,
           "goalsAgainst": 21,
-          "goalDifference": 43,
-          "points": 59
+          "goalDifference": 47,
+          "points": 62
         },
         {
           "rank": 5,
@@ -3648,13 +3648,13 @@
           "teamName": "アーセナル",
           "managedKey": "",
           "isOwnTeam": false,
-          "wins": 17,
+          "wins": 18,
           "draws": 1,
           "losses": 7,
-          "goalsFor": 62,
+          "goalsFor": 64,
           "goalsAgainst": 25,
-          "goalDifference": 37,
-          "points": 52
+          "goalDifference": 39,
+          "points": 55
         },
         {
           "rank": 6,
@@ -3663,42 +3663,42 @@
           "teamName": "KSMタイタンズ",
           "managedKey": "",
           "isOwnTeam": false,
-          "wins": 15,
+          "wins": 16,
           "draws": 1,
           "losses": 9,
-          "goalsFor": 60,
+          "goalsFor": 63,
           "goalsAgainst": 38,
-          "goalDifference": 22,
-          "points": 46
+          "goalDifference": 25,
+          "points": 49
         },
         {
           "rank": 7,
-          "previousRank": 8,
-          "rankChange": 1,
+          "previousRank": 7,
+          "rankChange": 0,
           "teamName": "サマー代表",
           "managedKey": "",
           "isOwnTeam": false,
           "wins": 14,
           "draws": 2,
-          "losses": 9,
+          "losses": 10,
           "goalsFor": 47,
-          "goalsAgainst": 28,
-          "goalDifference": 19,
+          "goalsAgainst": 32,
+          "goalDifference": 15,
           "points": 44
         },
         {
           "rank": 8,
-          "previousRank": 7,
-          "rankChange": -1,
+          "previousRank": 8,
+          "rankChange": 0,
           "teamName": "大野浜FC",
           "managedKey": "",
           "isOwnTeam": false,
           "wins": 13,
           "draws": 3,
-          "losses": 9,
+          "losses": 10,
           "goalsFor": 43,
-          "goalsAgainst": 29,
-          "goalDifference": 14,
+          "goalsAgainst": 31,
+          "goalDifference": 12,
           "points": 42
         },
         {
@@ -3710,10 +3710,10 @@
           "isOwnTeam": false,
           "wins": 13,
           "draws": 1,
-          "losses": 11,
+          "losses": 12,
           "goalsFor": 42,
-          "goalsAgainst": 25,
-          "goalDifference": 17,
+          "goalsAgainst": 28,
+          "goalDifference": 14,
           "points": 40
         },
         {
@@ -3725,71 +3725,71 @@
           "isOwnTeam": false,
           "wins": 10,
           "draws": 2,
-          "losses": 13,
+          "losses": 14,
           "goalsFor": 39,
-          "goalsAgainst": 56,
-          "goalDifference": -17,
+          "goalsAgainst": 57,
+          "goalDifference": -18,
           "points": 32
         },
         {
           "rank": 11,
+          "previousRank": 12,
+          "rankChange": 1,
+          "teamName": "草刈安房守正雄",
+          "managedKey": "",
+          "isOwnTeam": false,
+          "wins": 6,
+          "draws": 3,
+          "losses": 17,
+          "goalsFor": 35,
+          "goalsAgainst": 69,
+          "goalDifference": -34,
+          "points": 21
+        },
+        {
+          "rank": 12,
           "previousRank": 11,
-          "rankChange": 0,
+          "rankChange": -1,
           "teamName": "はこやら",
           "managedKey": "",
           "isOwnTeam": false,
           "wins": 6,
           "draws": 1,
-          "losses": 18,
+          "losses": 19,
           "goalsFor": 28,
-          "goalsAgainst": 84,
-          "goalDifference": -56,
+          "goalsAgainst": 87,
+          "goalDifference": -59,
           "points": 19
         },
         {
-          "rank": 12,
-          "previousRank": 12,
-          "rankChange": 0,
-          "teamName": "草刈安房守正雄",
+          "rank": 13,
+          "previousRank": 14,
+          "rankChange": 1,
+          "teamName": "さなはなま",
           "managedKey": "",
           "isOwnTeam": false,
           "wins": 5,
-          "draws": 3,
-          "losses": 17,
-          "goalsFor": 31,
-          "goalsAgainst": 68,
-          "goalDifference": -37,
-          "points": 18
+          "draws": 1,
+          "losses": 20,
+          "goalsFor": 27,
+          "goalsAgainst": 86,
+          "goalDifference": -59,
+          "points": 16
         },
         {
-          "rank": 13,
+          "rank": 14,
           "previousRank": 13,
-          "rankChange": 0,
+          "rankChange": -1,
           "teamName": "capeta3",
           "managedKey": "",
           "isOwnTeam": false,
           "wins": 4,
           "draws": 3,
-          "losses": 18,
+          "losses": 19,
           "goalsFor": 25,
-          "goalsAgainst": 70,
-          "goalDifference": -45,
+          "goalsAgainst": 75,
+          "goalDifference": -50,
           "points": 15
-        },
-        {
-          "rank": 14,
-          "previousRank": 14,
-          "rankChange": 0,
-          "teamName": "さなはなま",
-          "managedKey": "",
-          "isOwnTeam": false,
-          "wins": 4,
-          "draws": 1,
-          "losses": 20,
-          "goalsFor": 25,
-          "goalsAgainst": 86,
-          "goalDifference": -61,
-          "points": 13
         },
         {
           "rank": 15,
@@ -3800,10 +3800,10 @@
           "isOwnTeam": false,
           "wins": 1,
           "draws": 3,
-          "losses": 21,
+          "losses": 22,
           "goalsFor": 7,
-          "goalsAgainst": 71,
-          "goalDifference": -64,
+          "goalsAgainst": 73,
+          "goalDifference": -66,
           "points": 6
         },
         {
@@ -3815,10 +3815,10 @@
           "isOwnTeam": false,
           "wins": 0,
           "draws": 1,
-          "losses": 24,
-          "goalsFor": 5,
-          "goalsAgainst": 78,
-          "goalDifference": -73,
+          "losses": 25,
+          "goalsFor": 6,
+          "goalsAgainst": 82,
+          "goalDifference": -76,
           "points": 1
         }
       ]
